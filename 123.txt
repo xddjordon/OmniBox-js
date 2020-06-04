@@ -13,3 +13,6 @@ MTV,http://116.199.5.52:8114/index.m3u8?3Fsv_chan_hls_se_idx=202&FvSeid=1&Fsv_ct
 星空卫视,http://116.199.5.52:8114/index.m3u8?3Fsv_chan_hls_se_idx=233&FvSeid=1&Fsv_ctype=LIVES&Fsv_otype=1&Provider_id=&Pcontent_id=.m3u8
 澳亚卫视,http://116.199.5.52:8114/index.m3u8?3Fsv_chan_hls_se_idx=192&FvSeid=1&Fsv_ctype=LIVES&Fsv_otype=1&Provider_id=&Pcontent_id=.m3u8
 CHC动作电影,http://116.199.5.52:8114/index.m3u8?3Fsv_chan_hls_se_idx=119&FvSeid=1&Fsv_ctype=LIVES&Fsv_otype=1&Provider_id=&Pcontent_id=.m3u8
+香港
+有线新闻,https://ottproxy2.mott.tv/livehls:cmi/MOB-SCC/index.m3u8
+无线新闻,http://520574.xyz/dl/tvb.php?id=inewshd
