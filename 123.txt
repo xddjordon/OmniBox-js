@@ -35,5 +35,5 @@ TVB星河,P2p://190.2.146.92:18912/5d65048c0003e9ae43db80dad0a1af9d.t
 TVBJ1,P2p://190.2.146.92:18912/5cf559f800003d1bbad176332c9de847.ts
 TVB US,P2p://190.2.146.92:18912/5cffd79b00082246191a57dc4d96d59c.ts
 TVB DRAMA US,P2p://190.2.146.92:18912/5cffd79d0004cbb6963999f7dee45612.ts
-粤语电影，http://baiducdnct.inter.ptqy.gitv.tv/tslive/c15_lb_jingdianguangpian_1080p_t10/c15_lb_jingdianguangpian_1080p_t10.m3u8
+粤语电影,http://baiducdnct.inter.ptqy.gitv.tv/tslive/c15_lb_jingdianguangpian_1080p_t10/c15_lb_jingdianguangpian_1080p_t10.m3u8
 
