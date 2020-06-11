@@ -15,6 +15,7 @@ MTV,http://116.199.5.52:8114/index.m3u8?3Fsv_chan_hls_se_idx=202&FvSeid=1&Fsv_ct
 CHC动作电影,http://116.199.5.52:8114/index.m3u8?3Fsv_chan_hls_se_idx=119&FvSeid=1&Fsv_ctype=LIVES&Fsv_otype=1&Provider_id=&Pcontent_id=.m3u8
 有线新闻,https://ottproxy2.mott.tv/livehls:cmi/MOB-SCC/index.m3u8
 无线新闻,http://520574.xyz/dl/tvb.php?id=inewshd
+tvb news,http://315600.xyz/dl/tvb.php?id=inewshd
 香港有线新闻台,http://mrw.so/5djJNa?DSJTV/HKNews/HD.m3u8
 AEC,P2p://190.2.146.92:18912/5e649e1c000aa68affe80c9ee5e10372.ts
 AEC(备1),P2p://190.2.146.92:18912/5cbd60a3000c7aa1cfc1431f7c3a5e0a.ts
@@ -34,5 +35,5 @@ TVB星河,P2p://190.2.146.92:18912/5d65048c0003e9ae43db80dad0a1af9d.t
 TVBJ1,P2p://190.2.146.92:18912/5cf559f800003d1bbad176332c9de847.ts
 TVB US,P2p://190.2.146.92:18912/5cffd79b00082246191a57dc4d96d59c.ts
 TVB DRAMA US,P2p://190.2.146.92:18912/5cffd79d0004cbb6963999f7dee45612.ts
-
+粤语电影，http://baiducdnct.inter.ptqy.gitv.tv/tslive/c15_lb_jingdianguangpian_1080p_t10/c15_lb_jingdianguangpian_1080p_t10.m3u8
 
