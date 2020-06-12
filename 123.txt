@@ -120,3 +120,51 @@ TVB娱乐 (2),P2p://fccsovh.pvbox.live:18912/5b140a99000c97f5656b4fa5d6c2533b.ts
 NOW 新闻 (1),P2p://fccseuro.pvbox.live:18912/5b20e3ae00008df97885a3942ae271db.ts
 NOW 新闻 (2),http://playlive.558888888.xyz:10013/db.php?id=nowxw&t=1591516964&sign=1386841921
 NOW 新闻 (3),P2p://fccsovh.pvbox.live:18912/5b20e3ae00008df97885a3942ae271db.ts
+pv弯弯,#genre#
+國家地理野生 (1),P2p://fccsovh.pvbox.live:18912/5b1409170007d3427577583c60df8661.ts
+國家地理野生 (2),P2p://fccseuro.pvbox.live:18912/5c7249fb000db88c1d5885e333974925.ts
+國家地理野生 (3),P2p://fccseuro.pvbox.live:18912/5b1409170007d3427577583c60df8661.ts
+國家地理HD (1),P2p://fccseuro.pvbox.live:18912/5c724a010005e9d11d589b4f1fc54b2b.ts
+TLC (1),P2p://fccsovh.pvbox.live:18912/5b13f6f10002d2ef9b9d5ab37df052ce.ts
+TLC (2),P2p://fccseuro.pvbox.live:18912/5b13f6f10002d2ef9b9d5ab37df052ce.ts
+動物星球 (1),P2p://fccsovh.pvbox.live:18912/5b14096100006f33573def4a3329b20b.ts
+動物星球 (2),P2p://fccseuro.pvbox.live:18912/5b14096100006f33573def4a3329b20b.ts
+TVBS新聞 (1),P2p://fccsovh.pvbox.live:18912/5c2dd76300095ef4b443ea412ea53efe.ts
+TVBS新聞 (2),P2p://fccsovh.pvbox.live:18912/5b1409600008c73bd46bfb2af1f5ae94.ts
+TVBS新聞 (3),P2p://fccseuro.pvbox.live:18912/5c7249c2000e510f1d57a75a30592ee2.ts
+TVBS新聞 (4),P2p://fccseuro.pvbox.live:18912/5c2dd76300095ef4b443ea412ea53efe.ts
+衛視電影 (1),P2p://fccseuro.pvbox.live:18912/5c2dd76a000ca6147907f534891ef65e.ts
+衛視電影 (2)P2p://fccsovh.pvbox.live:18912/5b140960000aafcc36b95a967eb896e8.ts
+衛視電影 (3),P2p://fccseuro.pvbox.live:18912/5c7249cf00095b611d57d8da587f1c48.ts
+衛視電影 (4),P2p://fccsovh.pvbox.live:18912/5c2dd76a000ca6147907f534891ef65e.ts
+東森電影 (1),P2p://fccsovh.pvbox.live:18912/5b1409f20009bbe281ffe7b699b8ccda.ts
+東森電影 (2),P2p://fccseuro.pvbox.live:18912/5c7249d3000cb8ea1d57e9650d7148b7.ts
+東森電影 (3),P2p://fccseuro.pvbox.live:18912/5b1409f20009bbe281ffe7b699b8ccda.ts
+偉來電影 (1),P2p://fccsovh.pvbox.live:18912/5b140922000ebd5b65820c35557c54ec.ts
+偉來電影 (2),P2p://fccseuro.pvbox.live:18912/5c7249d80003096d1d57fa6c33601be9.ts
+偉來電影 (3),P2p://fccseuro.pvbox.live:18912/5b140922000ebd5b65820c35557c54ec.ts
+HBO (1),P2p://fccsovh.pvbox.live:18912/5b140969000be13c0cfc86fe60fae30e.ts
+HBO (2),P2p://fccseuro.pvbox.live:18912/5c7249dd000ca2101d58106551ff3ed4.ts
+HBO (3),P2p://fccseuro.pvbox.live:18912/5b140969000be13c0cfc86fe60fae30e.ts
+東森洋片 (1),P2p://fccsovh.pvbox.live:18912/5b14092300021ad1076b0d328d567031.ts
+東森洋片 (2),P2p://fccseuro.pvbox.live:18912/5b14092300021ad1076b0d328d567031.ts
+好萊塢電影 (1),P2p://fccsovh.pvbox.live:18912/5b1409f3000c1df53f7ba0012d829cba.ts
+好萊塢電影 (2),P2p://fccseuro.pvbox.live:18912/5c7249e2000125281d5820ff23a165d1.ts
+好萊塢電影 (3),P2p://fccsovh.pvbox.live:18912/5b1409f3000c1df53f7ba0012d829cba.ts
+好萊塢電影 (4),P2p://fccseuro.pvbox.live:18912/5b1409f3000c1df53f7ba0012d829cba.ts
+衛視洋片HD (1),P2p://fccsovh.pvbox.live:18912/5b14098f00030ea40538018022108897.ts
+衛視洋片HD (2),P2p://fccseuro.pvbox.live:18912/5b14098f00030ea40538018022108897.ts
+HBO強檔 (1),P2p://fccsovh.pvbox.live:18912/5b14096900084dd9c11cc16c5611eb76.ts
+HBO強檔 (2),P2p://fccseuro.pvbox.live:18912/5c7249ee000f145b1d5853691cf1378b.ts
+HBO強檔 (3),P2p://fccseuro.pvbox.live:18912/5b14096900084dd9c11cc16c5611eb76.ts
+HBO原創 (1),P2p://fccsovh.pvbox.live:18912/5b14096a000a35a18cfea51d3f86d8c2.ts
+HBO原創 (2),P2p://fccseuro.pvbox.live:18912/5c7249f30006ed2f1d5864de52e5054e.ts
+HBO原創 (3),P2p://fccseuro.pvbox.live:18912/5b14096a000a35a18cfea51d3f86d8c2.ts
+美亞電影 (1),P2p://fccsovh.pvbox.live:18912/5b14098f0007961555aceecec68bb109.ts
+美亞電影 (2),P2p://fccseuro.pvbox.live:18912/5c724a0e000442831d58cdaa6a2c5c52.ts
+美亞電影 (3),P2p://fccseuro.pvbox.live:18912/5b14098f0007961555aceecec68bb109.ts
+星衛電影 (1),P2p://fccsovh.pvbox.live:18912/5b140940000a727a1de978c32eaafddd.ts
+星衛電影 (2),P2p://fccseuro.pvbox.live:18912/5b140940000a727a1de978c32eaafddd.ts
+環宇新聞 (1),P2p://fccsovh.pvbox.live:18912/5b1408f30005adec5f7f531e0d42a29f.ts
+環宇新聞 (2),http://pili-live-hdl.qhmywl.com/dsdtv/4677cf6625ce01b236bbb58f99094d51.flv
+環宇新聞 (3),P2p://fccseuro.pvbox.live:18912/5b1408f30005adec5f7f531e0d42a29f.ts
