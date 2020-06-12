@@ -38,7 +38,7 @@ TVBJ1,P2p://190.2.146.92:18912/5cf559f800003d1bbad176332c9de847.ts
 TVB US,P2p://190.2.146.92:18912/5cffd79b00082246191a57dc4d96d59c.ts
 TVB DRAMA US,P2p://190.2.146.92:18912/5cffd79d0004cbb6963999f7dee45612.ts
 电影,#genre#
-电影|粤语电影,http://aldirect.hls.huya.com/huyalive/1448686695-1448686695-6222061977175326720-2847687574-10057-A-0-1.flv
+电影|粤语电影,http://522.win86.top/hy.php?id=11352894
 粤语原声,http://tx2play1.douyucdn.cn/live/6566671r3jcXo8gN.flv?uuid=
 粤语影片,https://cn-jssz-cmcc-live-01.bilivideo.com/live-bvc/614163/live_342827840_74242052.m3u8
 粤语电影,http://baiducdnct.inter.ptqy.gitv.tv/tslive/c15_lb_jingdianguangpian_1080p_t10/c15_lb_jingdianguangpian_1080p_t10.m3u8
