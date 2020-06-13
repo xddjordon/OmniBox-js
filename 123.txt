@@ -14,6 +14,17 @@ MTV,http://116.199.5.52:8114/index.m3u8?3Fsv_chan_hls_se_idx=202&FvSeid=1&Fsv_ct
 星空卫视,http://116.199.5.52:8114/index.m3u8?3Fsv_chan_hls_se_idx=233&FvSeid=1&Fsv_ctype=LIVES&Fsv_otype=1&Provider_id=&Pcontent_id=.m3u8
 澳亚卫视,http://116.199.5.52:8114/index.m3u8?3Fsv_chan_hls_se_idx=192&FvSeid=1&Fsv_ctype=LIVES&Fsv_otype=1&Provider_id=&Pcontent_id=.m3u8
 CHC动作电影,http://116.199.5.52:8114/index.m3u8?3Fsv_chan_hls_se_idx=119&FvSeid=1&Fsv_ctype=LIVES&Fsv_otype=1&Provider_id=&Pcontent_id=.m3u8
+本地,#genre#
+广州综合,https://aplay.gztv.com/sec/zhonghe.m3u8
+广州新闻,https://aplay.gztv.com/sec/xinwen.m3u8
+广州经济,https://aplay.gztv.com/sec/jingji.m3u8
+广州生活,https://aplay.gztv.com/sec/shenghuo.m3u8
+南方卫视,http://nclive.grtn.cn/tvs2/sd/live.m3u8
+珠江频道,http://nclive.grtn.cn/zjpd/sd/live.m3u8
+广东新闻,http://nclive.grtn.cn/xwpd/sd/live.m3u8
+广东公共,http://nclive.grtn.cn/ggpd/sd/live.m3u8
+广东综艺4K,http://nclive.grtn.cn/4K/sd/live.m3u8
+广东影视,http://nclive.grtn.cn/tvs4/sd/live.m3u8
 港台,#genre#
 有线新闻,https://ottproxy2.mott.tv/livehls:cmi/MOB-SCC/index.m3u8
 无线新闻,http://520574.xyz/dl/tvb.php?id=inewshd
