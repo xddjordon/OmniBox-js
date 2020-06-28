@@ -229,3 +229,16 @@ TVBS HD,mitv://190.2.149.54:18912/5b140960000c982b95a632f68cb7873d.ts
 东森呦呦,mitv://190.2.149.54:18912/5c724866000564111d5255b84de26a1c.ts
 东森综合,mitv://190.2.149.54:18912/5c724877000e7b2d1d529a721b487255.ts
 东森戏剧,mitv://190.2.149.54:18912/5c724882000704081d52c386798d
+测试,#genre#
+凤凰中文,mitv://fccseuro.pvbox.live:18912/5b14092b00075956b021861efc75b7ed.ts
+凤凰中文,mitv://fccsovh.pvbox.live:18912/5b14092b00075956b021861efc75b7ed.ts
+凤凰资讯,mitv://fccseuro.pvbox.live:18912/5b14092b00090483328819f2db8ecad0.ts
+凤凰资讯,mitv://fccsovh.pvbox.live:18912/5b14092b00090483328819f2db8ecad0.ts
+凤凰香港,mitv://fccseuro.pvbox.live:18912/5b14092b000ab058aba6213c0ddec4b0.ts
+凤凰香港,mitv://fccsovh.pvbox.live:18912/5b14092b000ab058aba6213c0ddec4b0.ts
+无线翡翠,mitv://fccseuro.pvbox.live:18912/5d1220350000ba27f9471ccdeb9a8058.ts
+无线翡翠,mitv://fccsovh.pvbox.live:18912/5d1220350000ba27f9471ccdeb9a8058.ts
+无线翡翠2,mitv://fccseuro.pvbox.live:18912/5dbeb1c60000e0465bf4890714f16176.ts
+无线翡翠2,mitv://fccsovh.pvbox.live:18912/5dbeb1c60000e0465bf4890714f16176.ts
+无线明珠,mitv://fccseuro.pvbox.live:18912/5dbeb1ca000ccc5031839eb645936fa4.ts
+无线明珠,mitv://fccsovh.pvbox.live:18912/5dbeb1ca000ccc5031839eb645936fa4.ts
