@@ -254,3 +254,4 @@ ELTA影劇,mitv://fccseuro.pvbox.live:18912/5b1409dc0006a1ca305641ab9696976b.ts
 天映频道,mitv://fccsovh.pvbox.live:18912/5d650486000c7ef46a640da928dbefc1.ts
 天映经典,mitv://fccseuro.pvbox.live:18912/5d650488000e67a1df9eba9288b40109.ts
 天映经典,mitv://fccsovh.pvbox.live:18912/5d650488000e67a1df9eba9288b40109.ts
+测试,P2p://fccsovh.pvbox.live:18912/5d650488000e67a1df9eba9288b40109.ts
