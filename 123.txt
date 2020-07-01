@@ -84,7 +84,7 @@ now新闻台,P2p://51.79.41.138:18912/5b20e3ae00008df97885a3942ae271db.ts
 RTHK31,P2p://51.79.41.138:18912/5badd38d000891c4eae9d5c75d67c494.ts
 RTHK32,P2p://51.79.41.138:18912/5badd3910003a73de8a59da1504a2464.ts
 电影,#genre#
-电影|粤语电影,http://522.win86.top/hy.php?id=11352894
+电影|粤语电影,http://45.93.217.106/jiuban/huya.php?id=11352894
 粤语原声,http://tx2play1.douyucdn.cn/live/6566671r3jcXo8gN.flv?uuid=
 粤语影片,https://cn-jssz-cmcc-live-01.bilivideo.com/live-bvc/614163/live_342827840_74242052.m3u8
 粤语电影,http://baiducdnct.inter.ptqy.gitv.tv/tslive/c15_lb_jingdianguangpian_1080p_t10/c15_lb_jingdianguangpian_1080p_t10.m3u8
@@ -100,6 +100,9 @@ RTHK32,P2p://51.79.41.138:18912/5badd3910003a73de8a59da1504a2464.ts
 蓝光影视10台,http://112.17.40.145/PLTV/88888888/224/3221226360/index.m3u8
 蓝光影视11台,http://stream.guihet.com/migu/index.php?id=625542369
 蓝光影视12台,http://39.134.52.206/wh7f454c46tw2522585283_-1736190513/hwottcdn.ln.chinamobile.com/PLTV/88888890/224/3221226752/index.m3u8?icpid=88888890&RTS=1575014274&from=1&ocs=2_39.134.52.206_80&hms_devid=835&vqe=3
+高清HD大众影视,http://39.134.52.207/hwottcdn.ln.chinamobile.com/PLTV/88888890/224/3221226752/index.m3u8 
+高清HD家庭剧场,http://39.134.52.197/hwottcdn.ln.chinamobile.com/PLTV/88888890/224/3221226740/index.m3u8 
+高清HD家庭影院,http://39.134.52.169/hwottcdn.ln.chinamobile.com/PLTV/88888890/224/3221226723/index.m3u8 
 海爷TV 2号厅,https://cn-hbyc2-dx-live-05.live-play.acgvideo.com/live-bvc/live_52370715_1734265.m3u8
 海爷TV 4号厅,https://cn-hbyc2-dx-live-05.live-play.acgvideo.com/live-bvc/live_189986442_7728008.m3u8
 海爷TV 6号厅,https://cn-hbyc2-dx-live-05.live-play.acgvideo.com/live-bvc/live_255137759_7132099.m3u8
