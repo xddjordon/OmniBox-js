@@ -52,37 +52,20 @@
 无线新闻,http://520574.xyz/dl/tvb.php?id=inewshd
 tvb news,http://315600.xyz/dl/tvb.php?id=inewshd
 香港有线新闻台,http://mrw.so/5djJNa?DSJTV/HKNews/HD.m3u8
-AEC,P2p://190.2.149.92:18912/5e649e1c000aa68affe80c9ee5e10372.ts
-AEC(备1),P2p://190.2.149.92:18912/5cbd60a3000c7aa1cfc1431f7c3a5e0a.ts
-AEC(备2),P2p://190.2.149.92:18912/5d65046a0003ac636e49af018f7fe169.ts
-AOD,P2p://190.2.146.92:18912/5e649e1e0005e1a7d73736fc46288df1.ts
-AOD(备1),P2p://190.2.146.92:18912/5b3c4fa4000612361293fdaa606af3b2.ts
-AOD(备2),P2p://190.2.146.92:18912/5d66315100033ff6d13347691aec4636.ts
-p2p翡翠台,P2p://190.2.149.92:18912/5e649e20000e77475449fc9201cd428d.ts
-全佳,P2p://190.2.146.92:18912/5e649e220009754d4384bbb792209988.ts
-双星,P2p://190.2.146.92:18912/5e649e230009b284029b65996ffda7b5.ts
-欢喜台,P2p://190.2.146.92:18912/5d650431000dec1fbf393dee64581a71.ts
-爱奇艺,P2p://190.2.146.92:18912/5e64a26d000826390a29110ffc7ef0a0.ts
-小太阳,P2p://190.2.146.92:18912/5d6504530000188b14dee327e7376d4f.ts
-天映頻道,P2p://190.2.146.92:18912/5d650486000c7ef469a1d747fa43ffe4.ts
-天映经典,P2p://190.2.146.92:18912/5d650488000e67a1569d3d90dd5f5f88.ts
-TVB星河,P2p://190.2.146.92:18912/5d65048c0003e9ae43db80dad0a1af9d.t
-TVBJ1,P2p://190.2.146.92:18912/5cf559f800003d1bbad176332c9de847.ts
-TVB US,P2p://190.2.146.92:18912/5cffd79b00082246191a57dc4d96d59c.ts
-TVB DRAMA US,P2p://190.2.146.92:18912/5cffd79d0004cbb6963999f7dee45612.ts
-翡翠台,P2p://51.79.41.138:18912/5dbeb1c60000e0463cdaf50554c93804.ts
-無綫新聞台,P2p://51.79.41.138:18912/5dbeb1c40003f9a410a2565a7d8d92d4.ts
-無綫財經資訊台,P2p://51.79.41.138:18912/5b14095400047cf53e3473d9c02ef381.ts
-無綫財經資訊台,P2p://51.79.41.138:18912/5b1409fd0000321517d49fa47bea1ace.ts
-明珠台,P2p://51.79.41.138:18912/5dbeb1ca000ccc503cdb07b23a321f0c.ts
-有線新聞台,P2p://51.79.41.138:18912/5b13f6f100047cdec664b8a653e56a48.ts
-香港開電視,"playUrl":"P2p://51.79.41.138:18912/5b140a990002d1a8902262fc5a9c23d2.ts
-TVB河,P2p://51.79.41.138:18912/5d65048c0003e9ae43db80dad0a1af9d.ts
-ViuTV6,P2p://51.79.41.138:18912/5dbeb1c9000305c43cdb0149358f3a61.ts
-ViuTV,P2p://51.79.41.138:18912/5dbeb1c7000938683cdafb0f5bd34044.ts
-now新闻台,P2p://51.79.41.138:18912/5b20e3ae00008df97885a3942ae271db.ts
-RTHK31,P2p://51.79.41.138:18912/5badd38d000891c4eae9d5c75d67c494.ts
-RTHK32,P2p://51.79.41.138:18912/5badd3910003a73de8a59da1504a2464.ts
+TVB 翡翠,http://103.140.229.13/zbtv/zxxg.php?id=1&xl=1
+TVB 翡翠,http://103.140.229.13/zbtv/zxxg.php?id=1&xl=2
+TVB 明珠,http://103.140.229.13/zbtv/zxxg.php?id=13&xl=1
+TVB 明珠,http://103.140.229.13/zbtv/zxxg.php?id=13&xl=2
+无线新闻,http://103.140.229.13/zbtv/zxxg.php?id=9&xl=1
+无线新闻,http://103.140.229.13/zbtv/zxxg.php?id=9&xl=2
+有线新闻,http://103.140.229.13/zbtv/zxxg.php?id=31&xl=1
+TVB J2,http://103.140.229.13/zbtv/zxxg.php?id=12&xl=1
+TVB J2,http://103.140.229.13/zbtv/zxxg.php?id=12&xl=2
+TVB 星河,http://103.140.229.13/zbtv/zxxg.php?id=17&xl=1
+无线财经,http://103.140.229.13/zbtv/zxxg.php?id=10&xl=1
+无线财经,http://103.140.229.13/zbtv/zxxg.php?id=10&xl=2
+ViuTV6,http://61.238.6.49:8000/bysid/96
+ViuTV,http://61.238.6.49:8000/bysid/99
 电影,#genre#
 电影|粤语电影,http://45.93.217.106/jiuban/huya.php?id=11352894
 粤语原声,http://tx2play1.douyucdn.cn/live/6566671r3jcXo8gN.flv?uuid=
