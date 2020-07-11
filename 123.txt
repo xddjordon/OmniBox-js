@@ -427,3 +427,9 @@ FASHIONTVHD,P2p://fccseuro.pvbox.live:18912/5b1409dc00021a611a60a4af158b465d.ts
 國際|History2 HD,P2p://198.255.74.57:12196/5f0601c500002534b978a5569b53d711.ts
 國際|動物星球,P2p://198.255.74.57:12196/5f0601c1000b3e03b978988d7819a674.ts
 國際|亞洲美食 HD,P2p://198.255.74.57:12196/5f0601c1000a6827b97898563be939f4.ts
+测试港台
+开电视,http://tx.pull.yximgs.com/live/kds_MTU5NDQwNDQ4MQ.flv?txSecret=d15c79a00add63670e6e0d2a30b97985&txTime=5F0901D0
+TVB翡翠,http://tx.pull.yximgs.com/live/tvbfc_MTU5NDQxMTkyMQ.flv?txSecret=eaff6c4f492715ef2c41e8f4e07caad5&txTime=5F0901D1
+TVBj2,http://tx.pull.yximgs.com/live/tvbj2_MTU5NDM5ODMwMQ.flv?txSecret=0f5f03db2ceb8fe83d04ff7a7ef9d9ef&txTime=5F0901D5
+RTHK32,http://tx.pull.yximgs.com/live/rthk32_MTU5NDMzOTUwMw.flv?txSecret=99968e86b5d1f4799fe5d8745d042ed3&txTime=5F0901E3
+壹新闻,http://tx.pull.yximgs.com/live/twyxw_MTU5NDQxMjE2Mg.flv?txSecret=78512b4b94053ba3e24f0987d77ec5d1&txTime=5F0901C2
