@@ -433,7 +433,7 @@ TVB翡翠,http://tx.pull.yximgs.com/live/tvbfc_MTU5NDQxMTkyMQ.flv?txSecret=eaff6
 TVBj2,http://tx.pull.yximgs.com/live/tvbj2_MTU5NDM5ODMwMQ.flv?txSecret=0f5f03db2ceb8fe83d04ff7a7ef9d9ef&txTime=5F0901D5
 RTHK32,http://tx.pull.yximgs.com/live/rthk32_MTU5NDMzOTUwMw.flv?txSecret=99968e86b5d1f4799fe5d8745d042ed3&txTime=5F0901E3
 壹新闻,http://tx.pull.yximgs.com/live/twyxw_MTU5NDQxMjE2Mg.flv?txSecret=78512b4b94053ba3e24f0987d77ec5d1&txTime=5F0901C2
-无线翡翠,p5p://47.244.180.114:9906/5db936db000013d85398f76670fe6bd7&link=am01Ofj0r
+无线翡翠,p4p://47.244.180.114:9906/5db936db000013d85398f76670fe6bd7&link=am01Ofj0r
 TVB-J2,p5p://47.244.180.114:9906/5db91fbc000f116e533eaa26694811ae&link=am01Ofj0r
 TVB-J2,p5p://47.244.180.114:9906/5e7ecdf20002e9aa661bdf3212f01918&link=am01Ofj0r
 TVB-J5,p5p://47.244.180.114:9906/5db91fad0006b933533e6d6b6e211fbc&link=am01Ofj0r
