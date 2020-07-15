@@ -118,6 +118,32 @@ HBO,http://111.229.73.84/dl/xg235.php?id=27&xl=2
 國際|History2 HD,P2p://198.255.74.57:12196/5f0e0c94000c946cd8e2e11d9a0d4f38.ts
 國際|動物星球,P2p://198.255.74.57:12196/5f0e0c8e000192a8d8e2c6dc6533a84c.ts
 國際|亞洲美食 HD,P2p://198.255.74.57:12196/5f0e0c8e0000bc51d8e2c6a5f9c099b6.ts
+谷豆本地,#genre#
+广东珠江,http://tkhz.vip/gd.php?id=gdzhujiang_1500
+广东公共,http://tkhz.vip/gd.php?id=gdpublic_1500
+广东新闻,http://tkhz.vip/gd.php?id=gdnews_1500
+广东体育,http://tkhz.vip/gd.php?id=gdsports_1500
+南方卫视,http://tkhz.vip/gd.php?id=gdnanfang_1500
+广东经视,http://tkhz.vip/gd.php?id=GDjingjikejiaoHD_3000
+广东综艺,http://tkhz.vip/gd.php?id=gdzongyi_1500
+广东影视,http://tkhz.vip/gd.php?id=gdyingshi_1500
+广东少儿,http://tkhz.vip/gd.php?id=gdshaoer_1500
+广东房产,http://tkhz.vip/gd.php?id=fangchan_1500
+珠江电影,http://tkhz.vip/gd.php?id=zjfilms_1500
+现代教育,http://tkhz.vip/gd.php?id=xiandaijiaoyu_1500
+岭南戏曲,http://tkhz.vip/gd.php?id=lingnanxiqu_1500
+广州综合,http://tkhz.vip/gd.php?id=guangzhou_1500
+广州新闻,http://tkhz.vip/gd.php?id=gznews_1500
+广州经济,http://tkhz.vip/gd.php?id=gzeconomic_1500
+广州生活,http://tkhz.vip/gd.php?id=gzlife_1500
+广州竞赛,http://tkhz.vip/gd.php?id=gzcompetition_1500
+广州影视,http://tkhz.vip/gd.php?id=gzfilms_1500
+广州少儿,http://tkhz.vip/gd.php?id=gzchild_1500
+TVB明珠台,http://tkhz.vip/gd.php?id=xgmingzhu_1500
+TVB翡翠台,http://tkhz.vip/gd.php?id=xgfeicui_1500
+CHC高清电影HD,http://tkhz.vip/gd.php?id=CHCHD_7000
+CHC家庭影院,http://tkhz.vip/gd.php?id=CHChometheatre_1500
+CHC动作电影,http://tkhz.vip/gd.php?id=CHCactionmovie_1500
 电影,#genre#
 电影|粤语电影,http://45.93.217.106/jiuban/huya.php?id=11352894
 粤语原声,http://tx2play1.douyucdn.cn/live/6566671r3jcXo8gN.flv?uuid=
