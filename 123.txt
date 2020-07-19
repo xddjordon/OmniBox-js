@@ -51,6 +51,8 @@
 广东南方卫视,http://www.dszbdq.cn/play/gd.php?id=7#http://shaonian123.yixuedh.com/2020/gdtv.php?id=CHTVPtvs2
 广东影视,http://www.dszbdq.cn/play/gd.php?id=37#http://shaonian123.yixuedh.com/2020/gdtv.php?id=CHTVPtvs4
 港台,#genre#
+TVB无线财经资讯台(HD),http://96.45.185.192/tv.php?vid=wxcjzx
+TVB无线新闻台(HD),http://96.45.185.192/tv.php?vid=wxxw
 星河,P2p://147.135.39.171:9906/5ea53a9a000d39fddb01fd3f19aa567e.ts
 有线新闻,http://liveicm.utvlive.top/live/4cc64fb362004798b222978935590b2c/1980ba5c365e4f049f99aced1277303c-3.m3u8 
 无线新闻,http://520574.xyz/dl/tvb.php?id=inewshd
