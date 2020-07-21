@@ -73,53 +73,21 @@ HBO,http://111.229.73.84/dl/xg235.php?id=27&xl=2
 有线新闻2,http://danielwu.gz01.bdysite.com/iptv/?id=yxxw
 有线财经,http://111.229.73.84/dl/xg235.php?id=35&xl=2
 有线娱乐,http://111.229.73.84/dl/xg235.php?id=34&xl=2
-198港台,#genre#
-港澳|J2,P2p://198.255.74.57:12196/5f0e0cde000ddb3ad8e402819c0c7224.ts
-港澳|無線新聞臺,P2p://198.255.74.57:12196/5f0e0cde000cfe77d8e40248a0a268ea.ts
-港澳|翡翠臺,P2p://198.255.74.57:12196/5f0e0cde000c19efd8e4020e3cef940c.ts
-港澳|奇妙電視,P2p://198.255.74.57:12196/5f0e0cde000bd8b8d8e401fd9da2d839.ts
-港澳|明珠臺,P2p://198.255.74.57:12196/5f0e0c9b000b58e3d8e2fc24b3b62eea.ts
-港澳|RHK32,P2p://198.255.74.57:12196/5f0e0c9b000a85fdd8e2fbeedd4cb653.ts
-港澳|ViuTu,P2p://198.255.74.57:12196/5f0e0c9b0009af91d8e2fbb7e3d543cb.ts
-港澳|ViuTu_6,P2p://198.255.74.57:12196/5f0e0c9b0008daa6d8e2fb81360279ab.ts
-港澳|無線財經資訊臺,P2p://198.255.74.57:12196/5f0e0c9b000804e2d8e2fb4ae6276722.ts
-港澳|星空衛視,P2p://198.255.74.57:12196/5f0e0c9b00070ed0d8e2fb0bed237d95.ts
-港澳|澳門蓮花,P2p://198.255.74.57:12196/5f0e0c9b00062d71d8e2fad188f029fd.ts
-港澳|香港有线新闻,P2p://198.255.74.57:12196/5f0e0c9b0002c1ded8e2f9f18d126a2a.ts
-港澳|电影一台,P2p://198.255.74.57:12196/5f0e0c9b0001e81ad8e2f9b96e55cee0.ts
-港澳|TVB-星河,P2p://198.255.74.57:12196/5f0e0ca30004b61dd8e319b16e727be0.ts
-臺灣|衛視電影臺,P2p://198.255.74.57:12196/5f0e0cd20008341dd8e3d22e032313f9.ts
-臺灣|衛視中文臺,P2p://198.255.74.57:12196/5f0e0cd200068f2dd8e3d1c236e0b6b4.ts
-臺灣|衛視西片 HD,P2p://198.255.74.57:12196/5f0e0cd20005bf52d8e3d18d24e3b406.ts
-臺灣|龍祥時代,P2p://198.255.74.57:12196/5f0e0cd20004d670d8e3d151565884c6.ts
-臺灣|天映頻道,P2p://198.255.74.57:12196/5f0e0cd2000332c9d8e3d0e660d21f10.ts
-臺灣|好萊塢電影臺,P2p://198.255.74.57:12196/5f0e0cd200025bb4d8e3d0af80f15d4e.ts
-臺灣|CinemaWorld,P2p://198.255.74.57:12196/5f0e0cd2000182f2d8e3d07747b7b9b9.ts
-臺灣|美亞電影臺 HD,P2p://198.255.74.57:12196/5f0e0cd20000ae37d8e3d0414d5a69d6.ts
-臺灣|星衛電影臺 HD,P2p://198.255.74.57:12196/5f0e0cd1000f1df8d8e3d00bf16282da.ts
-臺灣|星衛娛樂臺,P2p://198.255.74.57:12196/5f0e0cd1000e4e72d8e3cfd6a07ea01d.ts
-國際|HBO HD,P2p://198.255.74.57:12196/5f0e0cd1000e0dafd8e3cfc51eeba6ff.ts
-國際|HBO Hits,P2p://198.255.74.57:12196/5f0e0cd9000171e6d8e3ebcb0622a8ae.ts
-國際|HBO Signature HD,P2p://198.255.74.57:12196/5f0e0cd9000099bcd8e3eb9419c76a20.ts
-國際|FX HD,P2p://198.255.74.57:12196/5f0e0cd8000f098fd8e3eb5eab08e400.ts
-國際|FOX HD,P2p://198.255.74.57:12196/5f0e0cd8000e26fed8e3eb2486f1fbab.ts
-國際|FOX MOVIES HD,P2p://198.255.74.57:12196/5f0e0cd8000d49d1d8e3eaeb0e1bd365.ts
-國際|FOX家庭影院HD,P2p://198.255.74.57:12196/5f0e0cd8000c75a0d8e3eab533d23b95.ts
-國際|FOX CRIME HD,P2p://198.255.74.57:12196/5f0e0cd8000b96a9d8e3ea7c7e8fc930.ts
-國際|FOX NEWS,P2p://198.255.74.57:12196/5f0e0cd8000ab97ad8e3ea4335fb1e83.ts
-國際|CINEMAX,P2p://198.255.74.57:12196/5f0e0cd80009e44dd8e3ea0d15539c02.ts
-國際|探索頻道高清,P2p://198.255.74.57:12196/5f0e0cd80009145fd8e3e9d7881935c7.ts
-國際|探索(臺灣),P2p://198.255.74.57:12196/5f0e0cd800077495d8e3e96d569bb38c.ts
-國際|Discovery 動力頻道 HD,P2p://198.255.74.57:12196/5f0e0c9500032901d8e2e29ca43cecec.ts
-國際|Discovery 科學頻道 HD,P2p://198.255.74.57:12196/5f0e0c9500025387d8e2e26566d83dcc.ts
-國際|Discovery EVE HD,P2p://198.255.74.57:12196/5f0e0c9500017bc0d8e2e22e58283818.ts
-國際|國家地理 HD,P2p://198.255.74.57:12196/5f0e0c950000a8c5d8e2e1f81a2b6fae.ts
-國際|國家地理People HD,P2p://198.255.74.57:12196/5f0e0c94000f1791d8e2e1c275b229ec.ts
-國際|國家地理野生頻道 HD,P2p://198.255.74.57:12196/5f0e0c94000e431dd8e2e18b5fd85056.ts
-國際|History HD,P2p://198.255.74.57:12196/5f0e0c94000d6783d8e2e153c99fcf8d.ts
-國際|History2 HD,P2p://198.255.74.57:12196/5f0e0c94000c946cd8e2e11d9a0d4f38.ts
-國際|動物星球,P2p://198.255.74.57:12196/5f0e0c8e000192a8d8e2c6dc6533a84c.ts
-國際|亞洲美食 HD,P2p://198.255.74.57:12196/5f0e0c8e0000bc51d8e2c6a5f9c099b6.ts
+新港台,#genre#
+翡翠台,http://nb.iptv88888.xyz/hls/feicui.m3u8 
+J2,http://nb.iptv88888.xyz/hls/longtvj2.m3u8 
+J5,http://nb.iptv88888.xyz/hls/longj5.m3u8 
+pearl,http://nb.iptv88888.xyz/hls/pearl.m3u8 
+互动新闻,http://nb.iptv88888.xyz/hls/inews.m3u8 
+有线新闻,http://nb.iptv88888.xyz/hls/hkcxw.m3u8 
+有线娱乐,http://nb.iptv88888.xyz/hls/hkcyule.m3u8 
+有线财经,http://nb.iptv88888.xyz/hls/hkccj.m3u8 
+卫视卡式台,http://nb.iptv88888.xyz/hls/wskst.m3u8 
+华丽台,http://nb.iptv88888.xyz/hls/huali.m3u8 
+VIUTV,http://nb.iptv88888.xyz/hls/viutv.m3u8 
+VIUTV6,http://nb.iptv88888.xyz/hls/viutv6.m3u8 
+澳亚卫视,http://nb.iptv88888.xyz/hls/aoyws.m3u8 
+澳门卫视,http://nb.iptv88888.xyz/hls/aomws.m3u8 
 谷豆本地,#genre#
 广东珠江,http://tkhz.vip/gd.php?id=gdzhujiang_1500
 广东公共,http://tkhz.vip/gd.php?id=gdpublic_1500
