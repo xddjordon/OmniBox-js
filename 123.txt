@@ -115,7 +115,7 @@ CHC高清电影HD,http://tkhz.vip/gd.php?id=CHCHD_7000
 CHC家庭影院,http://tkhz.vip/gd.php?id=CHChometheatre_1500
 CHC动作电影,http://tkhz.vip/gd.php?id=CHCactionmovie_1500
 电影,#genre#
-电影|粤语电影,http://45.93.217.106/jiuban/huya.php?id=11352894
+电影|粤语电影,http://106.13.168.120/huya/11352894
 粤语原声,http://tx2play1.douyucdn.cn/live/6566671r3jcXo8gN.flv?uuid=
 粤语影片,https://cn-jssz-cmcc-live-01.bilivideo.com/live-bvc/614163/live_342827840_74242052.m3u8
 粤语,https://cn-jssz-cmcc-live-01.bilivideo.com/live-bvc/933996/live_88547185_8335137.m3u8
