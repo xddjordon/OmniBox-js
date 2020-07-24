@@ -79,7 +79,7 @@ HBO,http://111.229.73.84/dl/xg235.php?id=27&xl=2
 TVBS新闻,http://111.13.111.192/60.199.188.66/HLS/WG_TVBS-N/01.m3u8
 俄罗斯时尚频道,http://95.67.47.115/hls/hdfashion_ua_hi/index.m3u8
 HD Fashion & LifeStyle,http://95.67.47.115/hls/hdfashion_ua_hi/index.m3u8
-法国时装，http://lb.streaming.sk/fashiontv/stream/chunklist_w1936393025.m3u8
+法国时装,http://lb.streaming.sk/fashiontv/stream/chunklist_w1936393025.m3u8
 谷豆本地,#genre#
 广东珠江,http://tkhz.vip/gd.php?id=gdzhujiang_1500
 广东公共,http://tkhz.vip/gd.php?id=gdpublic_1500
