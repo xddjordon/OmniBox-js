@@ -75,21 +75,10 @@ HBO,http://111.229.73.84/dl/xg235.php?id=27&xl=2
 有线新闻2,http://danielwu.gz01.bdysite.com/iptv/?id=yxxw
 有线财经,http://111.229.73.84/dl/xg235.php?id=35&xl=2
 有线娱乐,http://111.229.73.84/dl/xg235.php?id=34&xl=2
-新港台,#genre#
-翡翠台,http://nb.iptv88888.xyz/hls/feicui.m3u8 
-J2,http://nb.iptv88888.xyz/hls/longtvj2.m3u8 
-J5,http://nb.iptv88888.xyz/hls/longj5.m3u8 
-pearl,http://nb.iptv88888.xyz/hls/pearl.m3u8 
-互动新闻,http://nb.iptv88888.xyz/hls/inews.m3u8 
-有线新闻,http://nb.iptv88888.xyz/hls/hkcxw.m3u8 
-有线娱乐,http://nb.iptv88888.xyz/hls/hkcyule.m3u8 
-有线财经,http://nb.iptv88888.xyz/hls/hkccj.m3u8 
-卫视卡式台,http://nb.iptv88888.xyz/hls/wskst.m3u8 
-华丽台,http://nb.iptv88888.xyz/hls/huali.m3u8 
-VIUTV,http://nb.iptv88888.xyz/hls/viutv.m3u8 
-VIUTV6,http://nb.iptv88888.xyz/hls/viutv6.m3u8 
-澳亚卫视,http://nb.iptv88888.xyz/hls/aoyws.m3u8 
-澳门卫视,http://nb.iptv88888.xyz/hls/aomws.m3u8 
+台湾国际,#genre#
+TVBS新闻,http://111.13.111.192/60.199.188.66/HLS/WG_TVBS-N/01.m3u8
+俄罗斯时尚频道,http://95.67.47.115/hls/hdfashion_ua_hi/index.m3u8
+HD Fashion & LifeStyle,http://95.67.47.115/hls/hdfashion_ua_hi/index.m3u8
 谷豆本地,#genre#
 广东珠江,http://tkhz.vip/gd.php?id=gdzhujiang_1500
 广东公共,http://tkhz.vip/gd.php?id=gdpublic_1500
