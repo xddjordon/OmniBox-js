@@ -41,6 +41,7 @@
 广州生活,http://www.dszbdq.cn/play/gztv.php?id=gzsh
 广东移动,http://szlive.grtn.cn/ydpd/sd/live.m3u8
 广东综艺,http://www.dszbdq.cn/play/gd.php?id=166
+广东南方卫视卫星,http://183.207.248.71/gitv/live1/G_NANFANG/G_NANFANG
 广东珠江,http://www.dszbdq.cn/play/gd.php?id=26#http://shaonian123.yixuedh.com/2020/gdtv.php?id=CHTVB26
 广东新闻,http://www.dszbdq.cn/play/gd.php?id=28#http://shaonian123.yixuedh.com/2020/gdtv.php?id=CHTVB28
 广东公共,http://www.dszbdq.cn/play/gd.php?id=31#http://shaonian123.yixuedh.com/2020/gdtv.php?id=CHTVB31
@@ -49,6 +50,7 @@
 广东经济科教,http://www.dszbdq.cn/play/gd.php?id=93#http://shaonian123.yixuedh.com/2020/gdtv.php?id=CHTVPtvs1hd
 广东南方卫视,http://www.dszbdq.cn/play/gd.php?id=7#http://shaonian123.yixuedh.com/2020/gdtv.php?id=CHTVPtvs2
 广东影视,http://www.dszbdq.cn/play/gd.php?id=37#http://shaonian123.yixuedh.com/2020/gdtv.php?id=CHTVPtvs4
+佛山戏曲,http://szlive.grtn.cn/lnxq/sd/live.m3u8
 港台,#genre#
 凤凰香港,http://183.207.249.35/PLTV/3/224/3221226975/index.m3u8
 凤凰中文HD,http://183.207.249.35/PLTV/3/224/3221226922/index.m3u8#http://112.17.40.196/PLTV/88888888/224/3221226368/index.m3u8
@@ -67,6 +69,8 @@ tvb news,http://315600.xyz/dl/tvb.php?id=inewshd
 有线财经资讯台,http://liveicm2.utvlive.top/live/5bcdb730f6be41868ac15afffbb67152/3d27db5ab65942eda36b25374669990d-3.m3u8
 台湾国际,#genre#
 TVBS新闻,http://111.13.111.192/60.199.188.66/HLS/WG_TVBS-N/01.m3u8
+澳亚卫视,http://stream.mastvnet.com/MASTV/sd/live.m3u8
+澳亚卫视2,http://stream.mastvnet.com/MSTV/playlist.m3u8
 新加坡8频道,https://d34e90s3s13i7n.cloudfront.net/hls/ch8ctv/master02.m3u8
 新加坡5频道,https://dlau142f16b92.cloudfront.net/hls/ch5ctv/master02.m3u8
 新加坡U频道,https://d3inlz9elsutjl.cloudfront.net/hls/chuctv/master02.m3u8
