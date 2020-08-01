@@ -67,6 +67,8 @@ MTV,http://116.199.5.51:8114/00000000/2e368e04c76446bc9d30ca7a9f934dae/index.m3u
 凤凰中文HD,http://otttv.bj.chinamobile.com/PLTV/88888888/224/3221225948/1.m3u8
 凤凰咨询HD,http://111.13.111.242/otttv.bj.chinamobile.com/PLTV/88888888/224/3221225949/1.m3u8
 翡翠台1,http://www.aclive.live/dvr/2ee368c0/5tg7hf6c/index.m3u8
+J2台,http://www.aclive.live/dvr/2ee368c0/xmj3kp59/index.m3u8
+ATV,https://15813114727637862976168173814320.live.prod.hkatv.com/a1_cbr_lo.m3u8
 TVB无线财经资讯台(HD),http://96.45.185.192/tv.php?vid=wxcjzx
 TVB无线新闻台(HD),http://96.45.185.192/tv.php?vid=wxxw
 寰宇新聞頻道,mitv://198.255.74.57:12196/5f134384000c8947ed417a9a9f6d90b8.ts
