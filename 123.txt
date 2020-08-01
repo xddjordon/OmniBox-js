@@ -163,12 +163,12 @@ CHC动作电影,http://tkhz.vip/gd234.php?id=CHCactionmovie_1500
 高清HD大众影视,http://39.134.52.207/hwottcdn.ln.chinamobile.com/PLTV/88888890/224/3221226752/index.m3u8 
 高清HD家庭剧场,http://39.134.52.197/hwottcdn.ln.chinamobile.com/PLTV/88888890/224/3221226740/index.m3u8 
 高清HD家庭影院,http://39.134.52.169/hwottcdn.ln.chinamobile.com/PLTV/88888890/224/3221226723/index.m3u8 
-海爷TV 2号厅,https://cn-hbyc2-dx-live-05.live-play.acgvideo.com/live-bvc/live_52370715_1734265.m3u8
-海爷TV 4号厅,https://cn-hbyc2-dx-live-05.live-play.acgvideo.com/live-bvc/live_189986442_7728008.m3u8
-海爷TV 6号厅,https://cn-hbyc2-dx-live-05.live-play.acgvideo.com/live-bvc/live_255137759_7132099.m3u8
-海爷TV 7号厅,https://cn-hbyc2-dx-live-05.live-play.acgvideo.com/live-bvc/live_261831479_8429255.m3u8
-海爷TV 8号厅,https://cn-hbyc2-dx-live-05.live-play.acgvideo.com/live-bvc/live_280698572_9101071.m3u8
-海爷TV 9号厅,https://cn-hbyc2-dx-live-05.live-play.acgvideo.com/live-bvc/live_82436982_2406441.m3u8
+海爷TV 2号厅,https://cn-jswx2-cmcc-live-01.bilivideo.com/live-bvc/live_52370715_1734265.m3u8
+海爷TV 4号厅,https://cn-jswx2-cmcc-live-01.bilivideo.com/live_189986442_7728008.m3u8
+海爷TV 6号厅,https://cn-jswx2-cmcc-live-01.bilivideo.com/live-bvc/live_255137759_7132099.m3u8
+海爷TV 7号厅,https://cn-jswx2-cmcc-live-01.bilivideo.com/live-bvc/live_261831479_8429255.m3u8
+海爷TV 8号厅,https://cn-jswx2-cmcc-live-01.bilivideo.com/live-bvc/live_280698572_9101071.m3u8
+海爷TV 9号厅,https://cn-jswx2-cmcc-live-01.bilivideo.com/live-bvc/live_82436982_2406441.m3u8
 电影|荒野求生,http://aldirect.hls.huya.com/huyalive/30765679-2523417602-10837996074740744192-2847699224-10057-A-0-1.flv
 电影|德叔单挑荒野·贝爷偶像的男人,http://aldirect.hls.huya.com/huyalive/28466698-2689656358-11551986095088467968-3048959616-10057-A-1525510878-1.flv
 电影|速度与激情 激情漂移,http://aldirect.hls.huya.com/huyalive/29169025-2686219962-11537226886652362752-2710080226-10057-A-0-1.flv
