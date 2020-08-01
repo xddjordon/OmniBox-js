@@ -67,6 +67,8 @@ MTV,http://116.199.5.51:8114/00000000/2e368e04c76446bc9d30ca7a9f934dae/index.m3u
 凤凰中文HD,http://otttv.bj.chinamobile.com/PLTV/88888888/224/3221225948/1.m3u8
 凤凰咨询HD,http://111.13.111.242/otttv.bj.chinamobile.com/PLTV/88888888/224/3221225949/1.m3u8
 翡翠台1,http://www.aclive.live/dvr/2ee368c0/5tg7hf6c/index.m3u8
+翡翠卫星台,https://prdsecurelive.ainemo.com/live/638878d42fe5416780ed9ea73d6082f3.flv
+TVB 无线翡翠,http://danielwu.gz01.bdysite.com/iptv/?id=tvb
 J2台,http://www.aclive.live/dvr/2ee368c0/xmj3kp59/index.m3u8
 ATV,https://15813114727637862976168173814320.live.prod.hkatv.com/a1_cbr_lo.m3u8
 TVB无线财经资讯台(HD),http://96.45.185.192/tv.php?vid=wxcjzx
@@ -150,6 +152,15 @@ CHC动作电影,http://tkhz.vip/gd234.php?id=CHCactionmovie_1500
 欧美英雄电影,http://1009.jilu8.cn/yk.php?id=omyx
 奥斯卡电影,http://1009.jilu8.cn/yk.php?id=ask
 贝爷影厅斗鱼,https://tx2play1.douyucdn.cn/live/252802rbQGaZXUQi_900p.xs?uuid=web-h5-0-252802-536492a84fc6fe0ce31e1f5fc195c66af8ba94f64e83f4fa
+yy欧美电影,http://103.107.189.51:26935/tv/yy.php?id=14503914
+yy经典电影,http://103.107.189.51:26935/tv/yy.php?id=1349575181
+yy港片http://103.107.189.51:26935/tv/yy.php?id=30532977
+yy欧美电影,http://103.107.189.51:26935/tv/yy.php?id=1331053117
+yy科幻电影,http://103.107.189.51:26935/tv/yy.php?id=35133142
+yy欧美科幻,http://103.107.189.51:26935/tv/yy.php?id=29460894
+yy高分好电影,http://103.107.189.51:26935/tv/yy.php?id=38650266
+yy海外,http://103.107.189.51:26935/tv/yy.php?id=1353426319
+yy欧美科幻2,http://103.107.189.51:26935/tv/yy.php?id=1353281165
 蓝光影视1台,http://112.50.243.8/PLTV/88888888/224/3221226736/1.m3u8
 蓝光影视2台,http://112.50.243.8/PLTV/88888888/224/3221225881/1.m3u8
 蓝光影视3台,http://112.50.243.8/PLTV/88888888/224/3221226708/1.m3u8
