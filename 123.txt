@@ -75,6 +75,7 @@ TVB无线财经资讯台(HD),http://96.45.185.192/tv.php?vid=wxcjzx
 TVB无线新闻台(HD),http://96.45.185.192/tv.php?vid=wxxw
 NOW直播,http://a.315600.xyz/dl/gt.php?id=nowtvlive
 NOW新闻,http://a.315600.xyz/dl/gt.php?id=nowtvnews
+NOW新闻,http://ewcdnsite02.nowe.com/session/09-9e7338e25eaff7d387134050e8e95/Content/HLS/LIVE/Channel(HLS_CH331)/index.m3u8?token=b6e3ae8eda486df8948b12a90f16d224_1596357079
 寰宇新聞頻道,mitv://198.255.74.57:12196/5f134384000c8947ed417a9a9f6d90b8.ts
 星河,P2p://147.135.39.171:9906/5ea53a9a000d39fddb01fd3f19aa567e.ts
 星河（梯子）,http://cdn.zbbh.xyz:8080/ZZ_xinghe/ZZ_xinghe.m3u8
