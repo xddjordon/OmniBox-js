@@ -73,8 +73,11 @@ J2台,http://www.aclive.live/dvr/2ee368c0/xmj3kp59/index.m3u8
 ATV,https://15813114727637862976168173814320.live.prod.hkatv.com/a1_cbr_lo.m3u8
 TVB无线财经资讯台(HD),http://96.45.185.192/tv.php?vid=wxcjzx
 TVB无线新闻台(HD),http://96.45.185.192/tv.php?vid=wxxw
+NOW直播,http://a.315600.xyz/dl/gt.php?id=nowtvlive
+NOW新闻,http://a.315600.xyz/dl/gt.php?id=nowtvnews
 寰宇新聞頻道,mitv://198.255.74.57:12196/5f134384000c8947ed417a9a9f6d90b8.ts
 星河,P2p://147.135.39.171:9906/5ea53a9a000d39fddb01fd3f19aa567e.ts
+星河（梯子）http://cdn.zbbh.xyz:8080/ZZ_xinghe/ZZ_xinghe.m3u8
 有线新闻台(梯子）,http://liveicm2.utvlive.top/live/4cc64fb362004798b222978935590b2c/1980ba5c365e4f049f99aced1277303c-2.m3u8
 无线新闻,http://520574.xyz/dl/tvb.php?id=inewshd
 tvb news,http://315600.xyz/dl/tvb.php?id=inewshd
