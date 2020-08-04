@@ -264,7 +264,7 @@ CCTV-1蓝光,http://112.50.243.8/PLTV/88888888/224/3221225922/1.m3u8
 CCTV-2蓝光,http://112.50.243.8/PLTV/88888888/224/3221225923/1.m3u8
 CCTV-3蓝光,http://101.71.255.229:6610/zjhs/2/10069/index.m3u8?virtualDomain=zjhs.live_hls.zte.com
 CCTV-4蓝光,http://112.50.243.8/PLTV/88888888/224/3221225802/1.m3u8
-CCTV-5蓝光,http://120.241.133.167/live-cnc-cdn.ysp.cctv.cn/ysp/2000205103.m3u8  
+CCTV-5蓝光,http://111.13.111.242/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226256/1.m3u8  
 CCTV-5+蓝光,http://111.13.111.242/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226225/1.m3u8
 CCTV-6蓝光,http://101.71.255.229:6610/zjhs/2/10066/index.m3u8?virtualDomain=zjhs.live_hls.zte.com
 CCTV-7蓝光,http://112.50.243.8/PLTV/88888888/224/3221225927/1.m3u8
