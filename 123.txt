@@ -167,11 +167,11 @@ CHC动作电影,http://tkhz.vip/gd234.php?id=CHCactionmovie_1500
 粤语,https://cn-jssz-cmcc-live-01.bilivideo.com/live-bvc/933996/live_88547185_8335137.m3u8
 粤语动作大片,http://1009.jilu8.cn/yk.php?id=yueyudz
 粤语电影,http://1009.jilu8.cn/yk.php?id=yueyu
-b站1，https://cn-zjwz-cmcc-live-01.live-play.acgvideo.com/live-bvc/691419/live_252582133_1552126.m3u8
-b站5，https://cn-zjwz-cmcc-live-01.live-play.acgvideo.com/live-bvc/278070/live_102569357_4797059_1500.m3u8
-b站恐怖，https://cn-zjwz-cmcc-live-01.live-play.acgvideo.com/live-bvc/277178/live_416544064_58389145_1500.m3u8
-b站4，https://cn-zjwz-cmcc-live-01.live-play.acgvideo.com/live-bvc/315108/live_13968204_1723089.m3u8
-b站3，https://cn-zjwz-cmcc-live-01.live-play.acgvideo.com/live-bvc/691419/live_252582133_1552126.m3u8
+b站1,https://cn-zjwz-cmcc-live-01.live-play.acgvideo.com/live-bvc/691419/live_252582133_1552126.m3u8
+b站5,https://cn-zjwz-cmcc-live-01.live-play.acgvideo.com/live-bvc/278070/live_102569357_4797059_1500.m3u8
+b站恐怖,https://cn-zjwz-cmcc-live-01.live-play.acgvideo.com/live-bvc/277178/live_416544064_58389145_1500.m3u8
+b站4,https://cn-zjwz-cmcc-live-01.live-play.acgvideo.com/live-bvc/315108/live_13968204_1723089.m3u8
+b站3,https://cn-zjwz-cmcc-live-01.live-play.acgvideo.com/live-bvc/691419/live_252582133_1552126.m3u8
 优酷-警匪电影,http://520574.xyz/dl/youku.php?id=8019691
 优酷-末世硬核,http://520574.xyz/dl/youku.php?id=8019690
 欧美英雄电影,http://1009.jilu8.cn/yk.php?id=omyx
