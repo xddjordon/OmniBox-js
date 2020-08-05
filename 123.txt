@@ -94,7 +94,9 @@ tvb news,http://315600.xyz/dl/tvb.php?id=inewshd
 TVBS新闻,http://111.13.111.192/60.199.188.66/HLS/WG_TVBS-N/01.m3u8
 天映频道,http://210.210.155.35/session/31580704-c313-11e8-86db-c81f66f89318/qwr9ew/s/s33/01.m3u8
 澳视卫星,http://61.244.22.4/ch3/ch3.live/index.m3u8
-钠加|澳亚卫视,vjms://58.215.133.189:8500:3502/live/cid=337
+钠加|翡翠台,vjms://58.215.133.154:8500:3502/live/cid=362
+钠加|明珠台,vjms://58.215.133.154:8500:3502/live/cid=367
+钠加|澳亚卫视,vjms://58.215.133.154:8500:3502/live/cid=337
 钠加|爱尔达体育HD,vjms://58.215.133.189:8500:3502/live/cid=266
 钠加|动物星球,vjms://58.215.133.189:8500:3502/live/cid=3
 钠加|探索科学,vjms://58.215.133.189:8500:3502/live/cid=457
@@ -268,6 +270,7 @@ CETV1,http://112.17.40.138/PLTV/88888888/224/3221226132/index.m3u8
 CCTV1 4M1080,http://39.134.66.66/PLTV/88888888/224/3221225601/index.m3u8
 CCTV2 4M1080,http://39.134.66.66/PLTV/88888888/224/3221225691/index.m3u8
 CCTV3 3.5M1080,http://39.134.66.66/PLTV/88888888/224/3221225490/index.m3u8
+CCTV-4蓝光,http://112.50.243.8/PLTV/88888888/224/3221225802/1.m3u8
 CCTV5 4M1080,http://39.134.66.66/PLTV/88888888/224/3221225606/index.m3u8
 CCTV5+ 4M1080,http://39.134.66.66/PLTV/88888888/224/3221225590/index.m3u8
 CCTV6 3.5M1080,http://39.134.66.66/PLTV/88888888/224/3221225488/index.m3u8
@@ -275,24 +278,14 @@ CCTV7 4M1080,http://39.134.66.66/PLTV/88888888/224/3221225671/index.m3u8
 CCTV8 4M1080,http://39.134.66.66/PLTV/88888888/224/3221225485/index.m3u8
 CCTV9 4M1080,http://39.134.66.66/PLTV/88888888/224/3221225676/index.m3u8
 CCTV10 2.5M1080,http://39.134.66.66/PLTV/88888888/224/3221225677/index.m3u8
-CCTV12 2.5M1080,http://39.134.66.66/PLTV/88888888/224/3221225669/index.m3u8
-CCTV14 2.5M1080,http://39.134.66.66/PLTV/88888888/224/3221225674/index.m3u8
-CCTV17 4M1080,http://39.134.66.66/PLTV/88888888/224/3221225708/index.m3u8
-CCTV-4蓝光,http://112.50.243.8/PLTV/88888888/224/3221225802/1.m3u8
 CCTV-11蓝光,http://111.13.111.242/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226315/1.m3u8
+CCTV12 2.5M1080,http://39.134.66.66/PLTV/88888888/224/3221225669/index.m3u8
+CCTV-13,http://111.40.205.87/PLTV/88888888/224/3221225599/index.m3u8
+CCTV13 576,http://39.130.206.213:6410/gitv_live/CCTV-13/CCTV-13.m3u8
+CCTV14 2.5M1080,http://39.134.66.66/PLTV/88888888/224/3221225674/index.m3u8
 CCTV-15蓝光,http://101.71.255.229:6610/zjhs/2/10088/index.m3u8?virtualDomain=zjhs.live_hls.zte.com
+CCTV17 4M1080,http://39.134.66.66/PLTV/88888888/224/3221225708/index.m3u8
 CCTV-17蓝光,http://111.13.111.242/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226318/1.m3u8
-高清13台,http://36.152.7.33/tlivecloud-cdn.ysp.cctv.cn/ysp/2000204603.m3u8
-娜迦,#genre#
-壹新闻,vjms://58.215.133.154:8500:3502/live/cid=445
-翡翠台,vjms://58.215.133.154:8500:3502/live/cid=362
-无线新闻,vjms://58.215.133.154:8500:3502/live/cid=366
-无线财经,vjms://58.215.133.154:8500:3502/live/cid=363
-明珠台,vjms://58.215.133.154:8500:3502/live/cid=367
-J2,vjms://58.215.133.154:8500:3502/live/cid=368
-凤凰中文,vjms://58.215.133.154:8500:3502/live/cid=400
-凤凰资讯,vjms://58.215.133.154:8500:3502/live/cid=401
-澳亚卫视,vjms://58.215.133.154:8500:3502/live/cid=337
 怀旧电影,#genre#
 地雷战,http://hls.cntv.myalicdn.com/asp/hls/850/0303000a/3/default/a90c788a458e40508615d711b8aae1af/850.m3u8
 地道战,http://hls.cntv.myalicdn.com/asp/hls/850/0303000a/3/default/312e39c68cc441feb79d1c2d7e16cbbd/850.m3u8
@@ -393,11 +386,4 @@ P8,#genre#
 J2台,p8p://0198.02686.cc:16871/5d1a6990000c457811bd52c53e48f6b9.ts
 无线新闻,http://danielwu.gz01.bdysite.com/iptv/?id=wxxw2
 無線財經,p8p://0198.02686.cc:16871/5d6000ef00075fa1eddd111e1452c6bc.ts
-功夫台,tvbus://3UDxSDBsNf7wbYsxBLm5SuD3ZRXLavzGGRseREr62WmGuxBPUr
-香港開電視,tvbus://4tEWVwazfYxEPmrqU5Xhr9GNDF7a9LR3JXhDKX2MFWRwoJYTDN
-有線體育,tvbus://4i5jLEWEzxnQbezFuJRwgJTuVnRnAniDYC7WxeJLdskPhCTYvE
-有線18臺,tvbus://4JxHjvQYy8ejrj2dJYMurugKF1VV418b4k5yrSB2C4JNdVVMv1
-有線財經,tvbus://3WLtb7Fwsr5CRigDf6uK3mX83q3QXFXh6pBXum8Ebq58u1327W
-有線娛樂,tvbus://3CrMPFZqaFxTGeDtQX2E5gkF6ZdVKk2bj72ff3RTSwJdYWwhg6
-電影第一,tvbus://4f5jNLdAYjb6hn5rU9HCA8atb5cJwx9PK41ZDunEG66ymTVyXE
-有線體育2,tvbus://3VVyGVyQB7hhcuRxWDKb7nxgCqJcBSkZCd9qBnWGp3k5hH74uf
+
