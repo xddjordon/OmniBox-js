@@ -73,8 +73,8 @@ MTV,http://116.199.5.51:8114/00000000/2e368e04c76446bc9d30ca7a9f934dae/index.m3u
 TVB 无线翡翠,http://danielwu.gz01.bdysite.com/iptv/?id=tvb
 J2台,http://www.aclive.live/dvr/2ee368c0/xmj3kp59/index.m3u8
 ATV,https://15813114727637862976168173814320.live.prod.hkatv.com/a1_cbr_lo.m3u8
-TVB无线财经资讯台(HD),http://96.45.185.192/tv.php?vid=wxcjzx
-TVB无线新闻台(HD),http://96.45.185.192/tv.php?vid=wxxw
+TVB无线财经资讯台(HD),http://lifei2672540.freevar.com/lifei2.php?id=wxcj
+TVB无线新闻台(HD),http://lifei2672540.freevar.com/lifei2.php?id=wxxw
 NOW直播,http://a.315600.xyz/dl/gt.php?id=nowtvlive
 NOW新闻,http://a.315600.xyz/dl/gt.php?id=nowtvnews
 NOW新闻2,http://ewcdnsite02.nowe.com/session/09-9e7338e25eaff7d387134050e8e95/Content/HLS/LIVE/Channel(HLS_CH331)/index.m3u8?token=b6e3ae8eda486df8948b12a90f16d224_1596357079
