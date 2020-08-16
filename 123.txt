@@ -129,8 +129,7 @@ HD Fashion & LifeStyle,http://95.67.47.115/hls/hdfashion_ua_hi/index.m3u8
 广东公共,http://qz.yuniptv.cn:9090/itv/utv/?id=gdpublic_1500
 广东新闻,http://qz.yuniptv.cn:9090/itv/utv/?id=gdnews_1500
 广东体育HD,http://qz.yuniptv.cn:9090/itv/utv/?id=gdsportsHD_7000
-南方卫视,http://qz.yuniptv.cn:9090/itv/utv/?id=
-gdnanfang_1500
+南方卫视,http://qz.yuniptv.cn:9090/itv/utv/?id=gdnanfang_1500
 广东经视,http://qz.yuniptv.cn:9090/itv/utv/?id=GDjingjikejiaoHD_3000
 广东综艺,http://qz.yuniptv.cn:9090/itv/utv/?id=gdzongyi_1500
 广东影视,http://qz.yuniptv.cn:9090/itv/utv/?id=gdyingshi_1500
