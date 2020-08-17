@@ -418,3 +418,4 @@ viutv,p5p://47.244.180.114:9906/5f23f1b8000237feeb2fd55623664931&link=aim7810Ir1
 广东|广东新闻,http://livefunctest.herokuapp.com/tvdo/c/lst?cname=gdtv.45
 广东|广东公共,http://livefunctest.herokuapp.com/tvdo/c/lst?cname=gdtv.48
 广东|广东体育,http://livefunctest.herokuapp.com/tvdo/c/lst?cname=gdtv.47
+广东体育高清,http://35.241.104.45/xiaoqi/pyyx.php?id=4200851602
