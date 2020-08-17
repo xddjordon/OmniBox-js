@@ -412,11 +412,17 @@ viutv,p5p://47.244.180.114:9906/5f23f1b8000237feeb2fd55623664931&link=aim7810Ir1
 翡翠台,http://danielwu.gz01.bdysite.com/iptv/?id=tvb
 明珠台,http://danielwu.gz01.bdysite.com/iptv/?id=pearl
 有线新闻台,http://danielwu.gz01.bdysite.com/iptv/?id=yxxw
+翡翠台,http://ltv5.98spi.com/js.php?id=1
+明珠台,http://ltv5.98spi.com/js.php?id=2
+TVB J2,http://ltv5.98spi.com/js.php?id=3
+無線新聞,http://ltv5.98spi.com/js.php?id=4
+無線財經,http://ltv5.98spi.com/js.php?id=5
+TVB星河,http://ltv5.98spi.com/js.php?id=6
+亞視ATV,http://ltv5.98spi.com/js.php?id=7
 测试,#genre#
 广东|广东卫视,http://livefunctest.herokuapp.com/tvdo/c/lst?cname=gdtv.43
 广东|广东珠江,http://livefunctest.herokuapp.com/tvdo/c/lst?cname=gdtv.44
 广东|广东新闻,http://livefunctest.herokuapp.com/tvdo/c/lst?cname=gdtv.45
 广东|广东公共,http://livefunctest.herokuapp.com/tvdo/c/lst?cname=gdtv.48
 广东|广东体育,http://livefunctest.herokuapp.com/tvdo/c/lst?cname=gdtv.47
-广东体育高清,http://35.241.104.45/xiaoqi/pyyx.php?id=4200851602
 广东体育 HD,http://ikands.xyz/tv/pyyx?id=602&token=2020.08.16:00.01.24
