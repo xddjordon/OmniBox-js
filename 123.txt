@@ -91,7 +91,6 @@ TVB星河台,http://v.exdnd.com/dl/proxy.php?vid=iptv805&tid=gt&id=17
 无线新闻,http://520574.xyz/dl/tvb.php?id=inewshd
 tvb news,http://315600.xyz/dl/tvb.php?id=inewshd
 无线新闻3http://tv.sason.xyz/proxy/tvb.php?id=xw
-
 台湾国际,#genre#
 TVBS新闻,http://111.13.111.192/60.199.188.66/HLS/WG_TVBS-N/01.m3u8
 天映频道,http://210.210.155.35/session/31580704-c313-11e8-86db-c81f66f89318/qwr9ew/s/s33/01.m3u8
@@ -482,3 +481,6 @@ VuiTV,http://103.140.229.13/zztv/xgdlTv.php?qq625336209&play&vkeys=dmlkJTNEZm1pd
 港台电视31,http://103.140.229.13/zztv/xgdlTv.php?qq625336209&play&vkeys=dmlkJTNEZm1pdHYlMjNpZCUzRHJ0aGszMQ__
 港台电视32,http://103.140.229.13/zztv/xgdlTv.php?qq625336209&play&vkeys=dmlkJTNEZm1pdHYlMjNpZCUzRHJ0aGszMg__
 C+頻道,http://103.140.229.13/zztv/xgdlTv.php?qq625336209&play&vkeys=dmlkJTNEZm1pdHYlMjNpZCUzRGNwbHVz
+寰宇新闻,http://103.140.229.13/zztv/xgdlTv.php?qq625336209&play&vkeys=dmlkJTNEZm1pdHYlMjNpZCUzRGh5eHc_
+TVS新闻,http://103.140.229.13/zztv/xgdlTv.php?qq625336209&play&vkeys=dmlkJTNEZm1pdHYlMjNpZCUzRHR2YnN4dw__
+
