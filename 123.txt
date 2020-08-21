@@ -504,3 +504,10 @@ TVB-J2(备),mitv://fccseuro.pvbox.live:18912/5d122036000a0661d2e59906fed8fd3c.ts
 TVB-J2(备),mitv://fccsovh.pvbox.live:18912/5d122036000a0661d2e59906fed8fd3c.ts
 有线新闻,mitv://fccsovh.pvbox.live:18912/5cb870e80007bd8518bd664dc725ad75.ts
 有线新闻,mitv://fccseuro.pvbox.live:18912/5cb870e80007bd8518bd664dc725ad75.ts
+vjms23,#genre#
+TVB翡翠,vjms://23.237.115.18:8500:3502/live/cid=341
+TVB翡翠臺,vjms://23.237.115.18:8500:3502/live/cid=362
+TVB J2,vjms://23.237.115.18:8500:3502/live/cid=368
+TVB J5,vjms://23.237.115.18:8500:3502/live/cid=363
+TVB明珠臺,vjms://23.237.115.18:8500:3502/live/cid=367
+TVB无线新闻臺,vjms://23.237.115.18:8500:3502/live/cid=366
