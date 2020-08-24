@@ -506,7 +506,7 @@ TVB-J2(备),mitv://fccsovh.pvbox.live:18912/5d122036000a0661d2e59906fed8fd3c.ts
 有线新闻,mitv://fccsovh.pvbox.live:18912/5cb870e80007bd8518bd664dc725ad75.ts
 有线新闻,mitv://fccseuro.pvbox.live:18912/5cb870e80007bd8518bd664dc725ad75.ts
 pvP2P,#genre#
-寰宇新闻频道,p2p://fccsovh.pvbox.live:18912/5b1408f30005adec057583980131e1ee.ts
+寰宇新闻频道,P2p://fccsovh.pvbox.live:18912/5b1408f30005adec057583980131e1ee.ts
 爱奇艺,#genre#
 爱奇艺_收视冠军,http://baiducdncmn-gd.inter.ptqy.gitv.tv/tslive/c16_lb_shoushiguanjun_720p_t5/c16_lb_shoushiguanjun_720p_t5.m3u8 
 爱奇艺_经典港片,http://120.233.49.41/r/baiducdncmn-gd.inter.ptqy.gitv.tv/tslive/c18_lb_jingdianguangpian_720p_t5/c18_lb_jingdianguangpian_720p_t5.m3u8 
