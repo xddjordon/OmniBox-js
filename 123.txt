@@ -505,13 +505,5 @@ TVB-J2(备),mitv://fccseuro.pvbox.live:18912/5d122036000a0661d2e59906fed8fd3c.ts
 TVB-J2(备),mitv://fccsovh.pvbox.live:18912/5d122036000a0661d2e59906fed8fd3c.ts
 有线新闻,mitv://fccsovh.pvbox.live:18912/5cb870e80007bd8518bd664dc725ad75.ts
 有线新闻,mitv://fccseuro.pvbox.live:18912/5cb870e80007bd8518bd664dc725ad75.ts
-vjms23,#genre#
-TVB翡翠,vjms://61.216.1.24:8500:3502/live/cid==341
-TVB翡翠臺,vjms://61.216.1.24:8500:3502/live/cid==362
-TVB J2,vjms://61.216.1.24:8500:3502/live/cid==368
-TVB J5,vjms://61.216.1.24:8500:3502/live/cid==363
-TVB明珠臺,vjms://61.216.1.24:8500:3502/live/cid==367
-TVB无线新闻臺,vjms://61.216.1.24:8500:3502/live/cid==366
-动物星球,vjms://61.216.1.24:8500:3502/live/cid=3
-动物星球2,vjms://153.99.180.70:8500:3507/live/cid=3
-动物星球3,vjms://14.102.154.164:8500:3502:3502/live/cid=3
+pvP2P,#genre#
+寰宇新闻频道,p2p://fccsovh.pvbox.live:18912/5b1408f30005adec057583980131e1ee.ts
