@@ -530,3 +530,9 @@ pvP2P,#genre#
 爱奇艺_经典重温,http://120.241.39.41/r/baiducdncmn-gd.inter.ptqy.gitv.tv/tslive/c16_lb_jingdianchongwen_720p_t5/c16_lb_jingdianchongwen_720p_t5.m3u8 
 爱奇艺_军事观察,http://120.241.39.41/r/baiducdncmn-gd.inter.ptqy.gitv.tv/tslive/c20_lb_junshiguancha_720P_t5/c20_lb_junshiguancha_720P_t5.m3u8 
 爱奇艺_历史秘闻,http://120.233.49.41/r/baiducdncmn-gd.inter.ptqy.gitv.tv/tslive/c18_lb_lishimiwen_720P_t5/c18_lb_lishimiwen_720P_t5.m3u8
+车,#genre#
+日本无码频道,http://www.51kds.vip/proxys_http/19hd_proxy_test.html?id=10&proxy=http
+蜜桃亚洲台,http://www.51kds.vip/proxys_http/os_proxy_test.html?id=1&proxy=http_ts
+香蕉亚洲台,http://www.51kds.vip/proxys_http/os_proxy_test.html?id=2&proxy=http_ts
+极限台,http://www.51kds.vip/proxys_http/os_proxy_test.html?id=3&proxy=http_ts
+惊艳亚洲台,http://www.51kds.vip/proxys_http/os_proxy_test.html?id=4&proxy=http_ts
