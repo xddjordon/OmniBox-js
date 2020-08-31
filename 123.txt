@@ -533,3 +533,6 @@ pvP2P,#genre#
 TVB翡翠台,vjms://user.shusongw.mobi:8500:3502/live/cid=362
 1,http://kean-hoe.ga/dl/tvb/tvb.php?id=wxxwsd
 2,http://kean-hoe.ga/dl/tvb/tvb.php?id=wxcj
+钠加|明珠台,vjms://user.shusongw.mobi:8500:3502/live/cid=367
+钠加|澳亚卫视,vjms://user.shusongw.mobi:8500:3502/live/cid=337
+动物星球,vjms://61.216.1.24:8500:3502/live/cid=3
