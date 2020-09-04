@@ -424,23 +424,6 @@ viutv,p5p://47.244.180.114:9906/5f23f1b8000237feeb2fd55623664931&link=aim7810Ir1
 翡翠台,http://danielwu.gz01.bdysite.com/iptv/?id=tvb
 明珠台,http://danielwu.gz01.bdysite.com/iptv/?id=pearl
 有线新闻台,http://danielwu.gz01.bdysite.com/iptv/?id=yxxw
-翡翠台,http://ltv5.98spi.com/js.php?id=1
-明珠台,http://ltv5.98spi.com/js.php?id=2
-TVB J2,http://ltv5.98spi.com/js.php?id=3
-無線新聞,http://ltv5.98spi.com/js.php?id=4
-無線財經,http://ltv5.98spi.com/js.php?id=5
-TVB星河,http://ltv5.98spi.com/js.php?id=6
-亞視ATV,http://ltv5.98spi.com/js.php?id=7
-测试,#genre#
-广东|广东卫视,http://livefunctest.herokuapp.com/tvdo/c/lst?cname=gdtv.43
-广东|广东珠江,http://livefunctest.herokuapp.com/tvdo/c/lst?cname=gdtv.44
-广东|广东新闻,http://livefunctest.herokuapp.com/tvdo/c/lst?cname=gdtv.45
-广东|广东公共,http://livefunctest.herokuapp.com/tvdo/c/lst?cname=gdtv.48
-广东|广东体育,http://livefunctest.herokuapp.com/tvdo/c/lst?cname=gdtv.47
-广东体育 HD,http://ikands.xyz/tv/pyyx?id=602&token=2020.08.16:00.01.24
-广东珠江,https://ez.wangweizhushou.com/lxtv.php?lxtv733&play&vkeys=dmlkJTNEeWZ5JTIzaWQlM0Q2NQ__
-广东体育,https://ez.wangweizhushou.com/lxtv.php?lxtv733&play&vkeys=dmlkJTNEeWZ5JTIzaWQlM0QzNA__
-广东公共,https://ez.wangweizhushou.com/lxtv.php?lxtv733&play&vkeys=dmlkJTNEeWZ5JTIzaWQlM0Q0NQ__
 147mitv,#genre#
 TVB翡翠,mitv://147.135.39.171:9906/5ea51995000ec10eda81021569fa53dc.ts
 TVB翡翠(备),mitv://147.135.39.171:9906/5e9e8063000969abc0ba831e7a0351c1.ts
@@ -506,7 +489,7 @@ TVB-J2(备),mitv://fccsovh.pvbox.live:18912/5d122036000a0661d2e59906fed8fd3c.ts
 有线新闻,mitv://fccsovh.pvbox.live:18912/5cb870e80007bd8518bd664dc725ad75.ts
 有线新闻,mitv://fccseuro.pvbox.live:18912/5cb870e80007bd8518bd664dc725ad75.ts
 pvP2P,#genre#
-寰宇新闻频道,P2p://fccsovh.pvbox.live:18912/5b1408f30005adec057583980131e1ee.ts
+寰宇新闻频道,2p://fccsovh.pvbox.live:18912/5b1408f30005adec057583980131e1ee.ts
 爱奇艺,#genre#
 爱奇艺_收视冠军,http://baiducdncmn-gd.inter.ptqy.gitv.tv/tslive/c16_lb_shoushiguanjun_720p_t5/c16_lb_shoushiguanjun_720p_t5.m3u8 
 爱奇艺_经典港片,http://120.233.49.41/r/baiducdncmn-gd.inter.ptqy.gitv.tv/tslive/c18_lb_jingdianguangpian_720p_t5/c18_lb_jingdianguangpian_720p_t5.m3u8 
@@ -530,9 +513,3 @@ pvP2P,#genre#
 爱奇艺_经典重温,http://120.241.39.41/r/baiducdncmn-gd.inter.ptqy.gitv.tv/tslive/c16_lb_jingdianchongwen_720p_t5/c16_lb_jingdianchongwen_720p_t5.m3u8 
 爱奇艺_军事观察,http://120.241.39.41/r/baiducdncmn-gd.inter.ptqy.gitv.tv/tslive/c20_lb_junshiguancha_720P_t5/c20_lb_junshiguancha_720P_t5.m3u8 
 爱奇艺_历史秘闻,http://120.233.49.41/r/baiducdncmn-gd.inter.ptqy.gitv.tv/tslive/c18_lb_lishimiwen_720P_t5/c18_lb_lishimiwen_720P_t5.m3u8
-TVB翡翠台,vjms://user.shusongw.mobi:8500:3502/live/cid=362
-1,http://kean-hoe.ga/dl/tvb/tvb.php?id=wxxwsd
-2,http://kean-hoe.ga/dl/tvb/tvb.php?id=wxcj
-钠加|明珠台,vjms://user.shusongw.mobi:8500:3502/live/cid=367
-钠加|澳亚卫视,vjms://user.shusongw.mobi:8500:3502/live/cid=337
-动物星球,vjms://61.216.1.24:8500:3502/live/cid=3
