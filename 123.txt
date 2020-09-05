@@ -394,8 +394,8 @@ now直播,p8p://user3.shusongw.mobi:16871/5f2cb8a50005cce1172a735005454a58
 无线新闻,p8p://user3.shusongw.mobi:16871/5d1a69dc000d64b611be7bef5757286e
 TVB-J2,p8p://user3.shusongw.mobi:16871/5d1a6990000c457811bd52c53e48f6b9
 无线新闻,http://danielwu.gz01.bdysite.com/iptv/?id=wxxw2
-無線財經,p8p://0198.02686.cc:16871/5d6000ef00075fa1eddd111e1452c6bc.ts
-寰宇新聞臺,p8p://0198.02686.cc:16871/5d1a69ba0007750411bdf59a5aa4b66d.ts
+环宇新闻,p8p://user3.shusongw.mobi:16871/5f37f9150000be1a431e27852b683e83
+环宇台湾,p8p://user3.shusongw.mobi:16871/5f37fc2300084aea432a1823161b739d
 147mitv,#genre#
 有线直播,mitv://147.135.39.171:9906/5ef4ecd400015d191252b914239a34f8.ts
 寰宇新闻,mitv://147.135.39.171:9906/5cc68d1700042feefadeb4a262de7324.ts
