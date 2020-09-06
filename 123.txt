@@ -75,7 +75,7 @@ NOW新闻2,http://ewcdnsite02.nowe.com/session/09-9e7338e25eaff7d387134050e8e95/
 星河mitv,mitv://147.135.39.171:9906/5ea53a9a000d39fddb01fd3f19aa567e.ts
 星河（梯子）,http://cdn.zbbh.xyz:8080/ZZ_xinghe/ZZ_xinghe.m3u8
 TVB星河台,http://v.exdnd.com/dl/proxy.php?vid=iptv805&tid=gt&id=17
-有线新闻,http://danielwu.gz01.bdysite.com/iptv/?id=yxxw2
+有线新闻，http://liveicm12.utvlive.top/live/97609933ef744f008e19a6e0d5ef9f2b/edd34677cc9548539d36b10c1c594b94-1.m3u8
 无线新闻,http://520574.xyz/dl/tvb.php?id=inewshd
 tvb news,http://315600.xyz/dl/tvb.php?id=inewshd
 无线新闻3http://tv.sason.xyz/proxy/tvb.php?id=xw
@@ -656,5 +656,3 @@ Y Y 153,http://sousou2.top/dl/yy1.php?t=1351459730
 Y Y 154,http://sousou2.top/dl/yy1.php?t=88229675
 Y Y 155,http://sousou2.top/dl/yy1.php?t=1351433593
 Y Y 156,http://sousou2.top/dl/yy1.php?t=1351461341
-無線新聞臺,mitv://198.255.74.57:12396/5f4d56f1000b1a55e2d953e57f1cf400.ts
-翡翠臺,mitv://198.255.74.57:12396/5f4d56f1000a34d5e2d953aacf148d0f.ts
