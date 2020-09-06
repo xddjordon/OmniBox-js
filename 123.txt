@@ -656,3 +656,8 @@ Y Y 153,http://sousou2.top/dl/yy1.php?t=1351459730
 Y Y 154,http://sousou2.top/dl/yy1.php?t=88229675
 Y Y 155,http://sousou2.top/dl/yy1.php?t=1351433593
 Y Y 156,http://sousou2.top/dl/yy1.php?t=1351461341
+八大戏剧,mitv://198.255.74.57:11196/5f4fc8620003a57dec647364c82099b9
+八大娱乐台,mitv://198.255.74.57:11196/5f4fc8620002ce9cec64732d28220eea
+八大综合,mitv://198.255.74.57:11196/5f4fc8620001ef7aec6472f41a6b2f39
+TVBS新闻台HD,mitv://198.255.74.57:11196/5f4fc86200011923ec6472bd5465304a
+TVBS欢乐HD,mitv://198.255.74.57:11196/5f4fc86200003ebeec647285a0a9e193
