@@ -80,7 +80,7 @@ TVB星河台,http://v.exdnd.com/dl/proxy.php?vid=iptv805&tid=gt&id=17
 tvb news,http://315600.xyz/dl/tvb.php?id=inewshd
 无线新闻3http://tv.sason.xyz/proxy/tvb.php?id=xw
 台湾国际,#genre#
-TVBS新闻，http://60.199.188.65/HLS/WG_TVBS-N/02.m3u8
+TVBS新闻,http://60.199.188.65/HLS/WG_TVBS-N/02.m3u8
 天映频道,http://210.210.155.35/session/31580704-c313-11e8-86db-c81f66f89318/qwr9ew/s/s33/01.m3u8
 澳视卫星,http://61.244.22.4/ch3/ch3.live/index.m3u8
 钠加|翡翠台,vjms://58.215.133.154:8500:3502/live/cid=362
