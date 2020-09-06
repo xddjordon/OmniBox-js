@@ -656,4 +656,5 @@ Y Y 153,http://sousou2.top/dl/yy1.php?t=1351459730
 Y Y 154,http://sousou2.top/dl/yy1.php?t=88229675
 Y Y 155,http://sousou2.top/dl/yy1.php?t=1351433593
 Y Y 156,http://sousou2.top/dl/yy1.php?t=1351461341
-动物星球,vjms://153.99.180.75:8500:5021/live/cid=3
+無線新聞臺,mitv://198.255.74.57:12396/5f4d56f1000b1a55e2d953e57f1cf400.ts
+翡翠臺,mitv://198.255.74.57:12396/5f4d56f1000a34d5e2d953aacf148d0f.ts
