@@ -57,7 +57,7 @@ MTV,http://116.199.5.51:8114/00000000/2e368e04c76446bc9d30ca7a9f934dae/index.m3u
 广东影视,http://kean-hoe.ga/dl/guangdong_negeri/guangdong_negeri.php?id=tvs4
 广东国际,http://kean-hoe.ga/dl/guangdong_negeri/guangdong_negeri.php?id=gjpd
 港台,#genre#
-凤凰香港,http://183.207.249.35/PLTV/3/224/3221226975/index.m3u8
+凤凰香港,http://183.207.248.36/PLTV/3/224/3221226975/index.m3u8?servicetype=1&icpid=88888888&from=1&hms_devid=3484
 凤凰中文HD,http://otttv.bj.chinamobile.com/PLTV/88888888/224/3221225948/1.m3u8
 凤凰咨询HD,http://111.13.111.242/otttv.bj.chinamobile.com/PLTV/88888888/224/3221225949/1.m3u8
 翡翠台1,http://www.aclive.live/dvr/2ee368c0/5tg7hf6c/index.m3u8
