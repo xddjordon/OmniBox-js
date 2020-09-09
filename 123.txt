@@ -44,6 +44,10 @@ CHC动作电影,http://116.199.5.51:8114/00000000/2e368e04c76446bc9d30ca7a9f934d
 MTV,http://116.199.5.51:8114/00000000/2e368e04c76446bc9d30ca7a9f934dae/index.m3u8?Fsv_cid=1034&Fsv_chan_hls_se_idx=202&Fsv_ctype=LIVES&version=9&Fsv_rate_id=1&Fsv_otype=1&FvSeid=5abd1660af1babb4&Pcontent_id=7f88be5fb6fd426494f6aa240f1dc7a9&Provider_id=00000000&Fsv_filetype=1&Fsv_ShiftEnable=0&Fsv_SV_PARAM1=0&Fsv_ShiftTsp=240&Fsv_CMSID=00000000&AuthInfo=P2ZSH2gNMZ8aiVfV%2BjCYczoGsAYoDo4KY5I3eHfJhGTKdSzgLwCHoSet9it9fXrMLwehJxh9gmO%2F%0AOFrWyxI%2BtteLTJnZKT7Lg8BRYQNXMQU%3D%0A
 星空卫视,http://116.199.5.51:8114/00000000/2e368e04c76446bc9d30ca7a9f934dae/index.m3u8?Fsv_cid=1034&Fsv_chan_hls_se_idx=233&Fsv_ctype=LIVES&version=9&Fsv_rate_id=1&Fsv_otype=1&FvSeid=5abd1660af1babb4&Pcontent_id=7f88be5fb6fd426494f6aa240f1dc7a9&Provider_id=00000000&Fsv_filetype=1&Fsv_ShiftEnable=0&Fsv_SV_PARAM1=0&Fsv_ShiftTsp=240&Fsv_CMSID=00000000&AuthInfo=P2ZSH2gNMZ8aiVfV%2BjCYczoGsAYoDo4KY5I3eHfJhGTKdSzgLwCHoS
 本地,#genre#
+亦飞云珠江,http://player.tzjo.com/all/yfy.php?id=65
+亦飞云南方卫视,http://player.tzjo.com/all/yfy.php?id=58
+亦飞云广东体育,http://player.tzjo.com/all/yfy.php?id=34
+亦飞云广东公共,http://player.tzjo.com/all/yfy.php?id=45
 广东珠江广西移动,http://39.135.38.13/PLTV/88888888/224/3221226515/index.m3u8
 广东移动,http://szlive.grtn.cn/ydpd/sd/live.m3u8
 广东综艺,http://www.dszbdq.cn/play/gd.php?id=166
