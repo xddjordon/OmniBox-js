@@ -410,8 +410,8 @@ TVBS新闻,p8p://user3.shusongw.mobi:16871/5db05ca40003699da50b30c835589bf5
 CatchPay电影,p8p://user3.shusongw.mobi:16871/5f37c90a00050b3042627da756dbe5ab
 147mitv,#genre#
 有线直播,mitv://147.135.39.171:9906/5ef4ecd400015d191252b914239a34f8.ts
-寰宇新闻,mitv://147.135.39.171:9906/5cc68d1700042feefadeb4a262de7324.ts
-TVB星河,mitv://147.135.39.171:9906/5ea53a9a000d39fddb01fd3f19aa567e.ts
+寰宇新闻,mitv://147.135.39.171:9906/5cc68d1700042feefadeb4a262de7324.ts.ts
+TVB星河,mitv://147.135.39.171:9906/5ea53a9a000d39fddb01fd3f19aa567e.ts.ts
 P5P,#genre#
 TVB翡翠,p5p://47.244.180.114:9906/5f23df69000eb4b5eae853ea3ede62c1&link=aim7810Ir1
 TVB无线新闻台,p5p://47.244.180.114:9906/5f23e0ed0000a3a2eaee3bf064bd5142&link=aim7810Ir1
