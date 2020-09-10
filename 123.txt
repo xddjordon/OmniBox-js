@@ -44,10 +44,6 @@ CHC动作电影,http://116.199.5.51:8114/00000000/2e368e04c76446bc9d30ca7a9f934d
 MTV,http://116.199.5.51:8114/00000000/2e368e04c76446bc9d30ca7a9f934dae/index.m3u8?Fsv_cid=1034&Fsv_chan_hls_se_idx=202&Fsv_ctype=LIVES&version=9&Fsv_rate_id=1&Fsv_otype=1&FvSeid=5abd1660af1babb4&Pcontent_id=7f88be5fb6fd426494f6aa240f1dc7a9&Provider_id=00000000&Fsv_filetype=1&Fsv_ShiftEnable=0&Fsv_SV_PARAM1=0&Fsv_ShiftTsp=240&Fsv_CMSID=00000000&AuthInfo=P2ZSH2gNMZ8aiVfV%2BjCYczoGsAYoDo4KY5I3eHfJhGTKdSzgLwCHoSet9it9fXrMLwehJxh9gmO%2F%0AOFrWyxI%2BtteLTJnZKT7Lg8BRYQNXMQU%3D%0A
 星空卫视,http://116.199.5.51:8114/00000000/2e368e04c76446bc9d30ca7a9f934dae/index.m3u8?Fsv_cid=1034&Fsv_chan_hls_se_idx=233&Fsv_ctype=LIVES&version=9&Fsv_rate_id=1&Fsv_otype=1&FvSeid=5abd1660af1babb4&Pcontent_id=7f88be5fb6fd426494f6aa240f1dc7a9&Provider_id=00000000&Fsv_filetype=1&Fsv_ShiftEnable=0&Fsv_SV_PARAM1=0&Fsv_ShiftTsp=240&Fsv_CMSID=00000000&AuthInfo=P2ZSH2gNMZ8aiVfV%2BjCYczoGsAYoDo4KY5I3eHfJhGTKdSzgLwCHoS
 本地,#genre#
-亦飞云珠江,http://player.tzjo.com/all/yfy.php?id=65
-亦飞云南方卫视,http://player.tzjo.com/all/yfy.php?id=58
-亦飞云广东体育,http://player.tzjo.com/all/yfy.php?id=34
-亦飞云广东公共,http://player.tzjo.com/all/yfy.php?id=45
 广东珠江广西移动,http://39.135.38.13/PLTV/88888888/224/3221226515/index.m3u8
 广东移动,http://szlive.grtn.cn/ydpd/sd/live.m3u8
 广东综艺,http://www.dszbdq.cn/play/gd.php?id=166
@@ -64,6 +60,8 @@ MTV,http://116.199.5.51:8114/00000000/2e368e04c76446bc9d30ca7a9f934dae/index.m3u
 凤凰香港,http://183.207.248.36/PLTV/3/224/3221226975/index.m3u8?servicetype=1&icpid=88888888&from=1&hms_devid=3484
 凤凰中文HD,http://otttv.bj.chinamobile.com/PLTV/88888888/224/3221225948/1.m3u8
 凤凰咨询HD,http://111.13.111.242/otttv.bj.chinamobile.com/PLTV/88888888/224/3221225949/1.m3u8
+凤凰资讯蓝光2,http://117.169.124.37:6610/ysten-businessmobile/live/fhzixun/1.m3u8
+凤凰中文蓝光1,http://117.169.124.37:6610/ysten-businessmobile/live/fhchinese/1.m3u8
 翡翠台1,http://www.aclive.live/dvr/2ee368c0/5tg7hf6c/index.m3u8
 翡翠,https://www.lthjjlb.com:65/20190515/OCzXxWtL/index.m3u8
 TVB 无线翡翠,http://danielwu.gz01.bdysite.com/iptv/?id=tvb
@@ -660,8 +658,4 @@ Y Y 153,http://sousou2.top/dl/yy1.php?t=1351459730
 Y Y 154,http://sousou2.top/dl/yy1.php?t=88229675
 Y Y 155,http://sousou2.top/dl/yy1.php?t=1351433593
 Y Y 156,http://sousou2.top/dl/yy1.php?t=1351461341
-八大戏剧,mitv://198.255.74.57:11196/5f4fc8620003a57dec647364c82099b9
-八大娱乐台,mitv://198.255.74.57:11196/5f4fc8620002ce9cec64732d28220eea
-八大综合,mitv://198.255.74.57:11196/5f4fc8620001ef7aec6472f41a6b2f39
-TVBS新闻台HD,mitv://198.255.74.57:11196/5f4fc86200011923ec6472bd5465304a
-TVBS欢乐HD,mitv://198.255.74.57:11196/5f4fc86200003ebeec647285a0a9e193
+测试,http://kean-hoe.ga/dl/all_dl_kean_hoe/keanhoe.php?id=hktv 
