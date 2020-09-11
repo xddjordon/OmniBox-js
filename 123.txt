@@ -68,7 +68,7 @@ MTV,http://116.199.5.51:8114/00000000/2e368e04c76446bc9d30ca7a9f934dae/index.m3u
 凤凰中文蓝光1,http://117.169.124.37:6610/ysten-businessmobile/live/fhchinese/1.m3u8
 星河1,http://live5.ocnttv.com:8080/ZZ_xinghe/ZZ_xinghe.m3u8 
 TVB 无线翡翠,http://danielwu.gz01.bdysite.com/iptv/?id=tvb
-无线翡翠1080,http://ff05.vipub1818.com/live/390/ff716247068189f5a8f5515789e8ab85/index.m3u8
+无线翡翠1080,http://www.pvbox.online:9090/hls/aNudczAYE/index.m3u8
 J2台,http://www.aclive.live/dvr/2ee368c0/xmj3kp59/index.m3u8
 TVB无线财经资讯台(HD),http://lifei2672540.freevar.com/lifei2.php?id=wxcj
 TVB无线新闻台(HD),http://lifei2672540.freevar.com/lifei2.php?id=wxxw
