@@ -66,8 +66,8 @@ MTV,http://116.199.5.51:8114/00000000/2e368e04c76446bc9d30ca7a9f934dae/index.m3u
 凤凰咨询HD,http://111.13.111.242/otttv.bj.chinamobile.com/PLTV/88888888/224/3221225949/1.m3u8
 凤凰资讯蓝光2,http://117.169.124.37:6610/ysten-businessmobile/live/fhzixun/1.m3u8
 凤凰中文蓝光1,http://117.169.124.37:6610/ysten-businessmobile/live/fhchinese/1.m3u8
-翡翠台1,http://www.aclive.live/dvr/2ee368c0/5tg7hf6c/index.m3u8
-翡翠,https://www.lthjjlb.com:65/20190515/OCzXxWtL/index.m3u8
+星河,http://live5.ocnttv.com:8080/ZZ_xinghe/ZZ_xinghe.m3u8 
+NOW新闻,http://a.315600.xyz/dl/gt.php?id=nowtvlive
 TVB 无线翡翠,http://danielwu.gz01.bdysite.com/iptv/?id=tvb
 无线翡翠1080,http://ff05.vipub1818.com/live/390/ff716247068189f5a8f5515789e8ab85/index.m3u8
 J2台,http://www.aclive.live/dvr/2ee368c0/xmj3kp59/index.m3u8
