@@ -663,3 +663,4 @@ Y Y 154,http://sousou2.top/dl/yy1.php?t=88229675
 Y Y 155,http://sousou2.top/dl/yy1.php?t=1351433593
 Y Y 156,http://sousou2.top/dl/yy1.php?t=1351461341
 测试,http://kean-hoe.ga/dl/all_dl_kean_hoe/keanhoe.php?id=hktv 
+卫视卡式台,tvbus://5XASRw3ac7CzLwLsAMqbESqBHmdXNWixfXTVw7BTiEs14NfUKD5metCuQNXZm
