@@ -664,7 +664,7 @@ Y Y 155,http://sousou2.top/dl/yy1.php?t=1351433593
 Y Y 156,http://sousou2.top/dl/yy1.php?t=1351461341
 测试,http://kean-hoe.ga/dl/all_dl_kean_hoe/keanhoe.php?id=hktv 
 卫视卡式台,tvbus://5XASRw3ac7CzLwLsAMqbESqBHmdXNWixfXTVw7BTiEs14NfUKD5metCuQNXZm
-mitv107
+mitv107,#genre#
 J2,mitv://107.148.223.220:19906/5f6252be0005c49e176111c6f5444481
 无线新闻台,mitv://107.148.223.220:19906/5f6252be0004eebb1761118f71c3acda
 翡翠台,mitv://107.148.223.220:19906/5f6252be00041b64176111595ec47690
