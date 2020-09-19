@@ -702,8 +702,8 @@ j2,tvbus://6VBHJgmSsrmSDg1tvDKeV2mUdN1VCbwc1rAqeeDPdvuwUwrYX6NkWrWmuwRC2
 无线财经,tvbus://5abQ59biU9JmSDaVxDMGYqY44R9xq2mpyfMRoiuGuFT7NoXLSkaME7diYrevL
 TVB星河,tvbus://5rYDDrFr8zHam7aFnp1Dz97B634q5QbLqhrVNCT2p4C56gBsaemHs8eWmRkqJ
 测试,#genre#
-有线新闻,p8p://user3.shusongw.mobi:16871/5e021549000d8ec4e44477e9f2ec6aad
-无线新闻,p8p://user3.shusongw.mobi:16871/5d1a69dc000d64b611be7bef5757286e
-TVB-J2,p8p://user3.shusongw.mobi:16871/5d1a6990000c457811bd52c53e48f6b9
-无线翡翠,p8p://user3.shusongw.mobi:16871/5f378d9b0003c2e4417a53bb22d95282
-无线明珠,p8p://user3.shusongw.mobi:16871/5d1a69de0005348e11be81a666c79a56
+有线新闻,p5p://user3.shusongw.mobi:16871/5e021549000d8ec4e44477e9f2ec6aad
+无线新闻,p2p://user3.shusongw.mobi:16871/5d1a69dc000d64b611be7bef5757286e
+TVB-J2,p5p://user3.shusongw.mobi:16871/5d1a6990000c457811bd52c53e48f6b9
+无线翡翠,p5p://user3.shusongw.mobi:16871/5f378d9b0003c2e4417a53bb22d95282
+无线明珠,p5p://user3.shusongw.mobi:16871/5d1a69de0005348e11be81a666c79a56
