@@ -55,6 +55,7 @@ MTV,http://116.199.5.51:8114/00000000/2e368e04c76446bc9d30ca7a9f934dae/index.m3u
 佛山戏曲,http://szlive.grtn.cn/lnxq/sd/live.m3u8
 广州综合,http://live.gxroad.com/dft/grz.php?m=1c7380001466ced077f6741b953eab9b3913ba681b8e519b4af8db0cef0dd3e3&id=gzzh
 广州新闻,http://live.gxroad.com/dft/grz.php?m=1c7380001466ced077f6741b953eab9b3913ba681b8e519b4af8db0cef0dd3e3&id=gzxw
+广州竞赛,http://live.gxroad.com/dft/grz.php?m=1c7380001466ced077f6741b953eab9b3913ba681b8e519b4af8db0cef0dd3e3&id=gzjs
 广东体育频道,http://gat.589ys.top:9889/tvzb.php?nn85223344&play&vkeys=dmlkJTNEdHZtaW5nJTIzaWQlM0RHRFNwb3J0
 广东珠江频道,http://gat.589ys.top:9889/tvzb.php?nn85223344&play&vkeys=dmlkJTNEdHZtaW5nJTIzaWQlM0RHRFpodUppYW5n
 广东公共频道,http://gat.589ys.top:9889/tvzb.php?nn85223344&play&vkeys=dmlkJTNEdHZtaW5nJTIzaWQlM0RHRFB1YmxpYw__
