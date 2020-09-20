@@ -54,6 +54,16 @@ MTV,http://116.199.5.51:8114/00000000/2e368e04c76446bc9d30ca7a9f934dae/index.m3u
 广东南方卫视卫星,http://183.207.248.71/gitv/live1/G_NANFANG/G_NANFANG
 佛山戏曲,http://szlive.grtn.cn/lnxq/sd/live.m3u8
 广州综合,http://live.gxroad.com/dft/grz.php?m=1c7380001466ced077f6741b953eab9b3913ba681b8e519b4af8db0cef0dd3e3&id=gzzh
+广东体育频道,http://gat.589ys.top:9889/tvzb.php?nn85223344&play&vkeys=dmlkJTNEdHZtaW5nJTIzaWQlM0RHRFNwb3J0
+广东珠江频道,http://gat.589ys.top:9889/tvzb.php?nn85223344&play&vkeys=dmlkJTNEdHZtaW5nJTIzaWQlM0RHRFpodUppYW5n
+广东公共频道,http://gat.589ys.top:9889/tvzb.php?nn85223344&play&vkeys=dmlkJTNEdHZtaW5nJTIzaWQlM0RHRFB1YmxpYw__
+广东南方省内版,http://gat.589ys.top:9889/tvzb.php?nn85223344&play&vkeys=dmlkJTNEdHZtaW5nJTIzaWQlM0RUVlNDaXR5
+广东南方全国版,http://gat.589ys.top:9889/tvzb.php?nn85223344&play&vkeys=dmlkJTNEdHZtaW5nJTIzaWQlM0RTb3V0aFRW
+广东新闻频道,http://gat.589ys.top:9889/tvzb.php?nn85223344&play&vkeys=dmlkJTNEdHZtaW5nJTIzaWQlM0RHWk5ld3M_
+广州综合频道,http://gat.589ys.top:9889/tvzb.php?nn85223344&play&vkeys=dmlkJTNEdHZtaW5nJTIzaWQlM0RHWlRW
+广州新闻频道,http://gat.589ys.top:9889/tvzb.php?nn85223344&play&vkeys=dmlkJTNEdHZtaW5nJTIzaWQlM0RHWk5ld3M_
+广州竞赛频道,http://gat.589ys.top:9889/tvzb.php?nn85223344&play&vkeys=dmlkJTNEdHZtaW5nJTIzaWQlM0RHWkppbmdTYWk_
+广州少儿频道,http://gat.589ys.top:9889/tvzb.php?nn85223344&play&vkeys=dmlkJTNEdHZtaW5nJTIzaWQlM0RHWkNoaWxk
 广东珠江,http://kean-hoe.ga/dl/guangdong_negeri/guangdong_negeri.php?id=zjpd
 广东新闻,http://kean-hoe.ga/dl/guangdong_negeri/guangdong_negeri.php?id=xwpd
 广东公共,http://kean-hoe.ga/dl/guangdong_negeri/guangdong_negeri.php?id=ggpd
@@ -68,9 +78,8 @@ MTV,http://116.199.5.51:8114/00000000/2e368e04c76446bc9d30ca7a9f934dae/index.m3u
 凤凰资讯蓝光2,http://117.169.124.37:6610/ysten-businessmobile/live/fhzixun/1.m3u8
 凤凰中文蓝光1,http://117.169.124.37:6610/ysten-businessmobile/live/fhchinese/1.m3u8
 星河1,http://live5.ocnttv.com:8080/ZZ_xinghe/ZZ_xinghe.m3u8 
-TVB 无线翡翠,http://danielwu.gz01.bdysite.com/iptv/?id=tvb
-无线翡翠1080,http://www.pvbox.online:9090/hls/aNudczAYE/index.m3u8
-J2台,http://www.aclive.live/dvr/2ee368c0/xmj3kp59/index.m3u8
+TVB J2台,http://sg.sysawo.com:80/dvr/2ee368c0/xmj3kp59/index.m3u8
+TVB翡翠台,http://sg.sysawo.com:80/dvr/2ee368c0/5tg7hf6c/index.m3u8
 TVB无线财经资讯台(HD),http://lifei2672540.freevar.com/lifei2.php?id=wxcj
 TVB无线新闻台(HD),http://lifei2672540.freevar.com/lifei2.php?id=wxxw
 NOW直播,http://a.315600.xyz/dl/gt.php?id=nowtvlive
