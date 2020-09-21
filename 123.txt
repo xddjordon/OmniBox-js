@@ -99,6 +99,7 @@ tvb news,http://315600.xyz/dl/tvb.php?id=inewshd
 台湾国际,#genre#
 TVBS新闻,http://60.199.188.65/HLS/WG_TVBS-N/02.m3u8
 天映频道,http://210.210.155.35/session/31580704-c313-11e8-86db-c81f66f89318/qwr9ew/s/s33/01.m3u8
+壹電視新闻,http://stream.nexttv.com.tw:80/n001/hd/live.m3u8
 澳视卫星,http://61.244.22.4/ch3/ch3.live/index.m3u8
 钠加|翡翠台,vjms://58.215.133.154:8500:3502/live/cid=362
 钠加|明珠台,vjms://58.215.133.154:8500:3502/live/cid=367
@@ -149,13 +150,13 @@ CHC家庭影院,http://wx.tt1008.top/gd.php?id=CHChometheatre_1500
 CHC动作电影,http://wx.tt1008.top/gd.php?id=CHCactionmovie_1500
 电影,#genre#
 电影|粤语电影,http://www.gqds.xyz:35555/tv/hy2.php?id=11352894
-电影|科幻电影,http://www.gqds.xyz:35555/tv/hy2.php?id=15152155
-电影|动作电影,http://www.gqds.xyz:35555/tv/hy2.php?id=11352894
-电影|灾难电影,http://www.gqds.xyz:35555/tv/hy2.php?id=11279247
+电影|李连杰功夫大片,http://www.gqds.xyz:35555/tv/hy2.php?id=11342390
+电影|洪金宝系列,http://www.gqds.xyz:35555/tv/hy2.php?id=11342427
+电影|甄子丹,http://www.gqds.xyz:35555/tv/hy2.php?id=11352935
 电影|国产动作电影,http://www.gqds.xyz:35555/tv/hy2.php?id=11352893
 电影|重案六组,http://www.gqds.xyz:35555/tv/hy2.php?id=11336587
 电影|西游记,http://www.gqds.xyz:35555/tv/hy2.php?id=11602031
-电影|恐怖电影,http://www.gqds.xyz:35555/tv/hy2.php?id=11352945
+电影|动作悬疑片,http://www.gqds.xyz:35555/tv/hy2.php?id=11602077
 粤语影片,https://cn-jssz-cmcc-live-01.bilivideo.com/live-bvc/614163/live_342827840_74242052.m3u8
 粤语,https://cn-jssz-cmcc-live-01.bilivideo.com/live-bvc/933996/live_88547185_8335137.m3u8
 粤语动作大片,http://1009.jilu8.cn/yk.php?id=yueyudz
