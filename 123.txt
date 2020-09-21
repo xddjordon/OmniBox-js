@@ -716,28 +716,3 @@ j2,tvbus://6VBHJgmSsrmSDg1tvDKeV2mUdN1VCbwc1rAqeeDPdvuwUwrYX6NkWrWmuwRC2
 无线财经,tvbus://5abQ59biU9JmSDaVxDMGYqY44R9xq2mpyfMRoiuGuFT7NoXLSkaME7diYrevL
 TVB星河,tvbus://5rYDDrFr8zHam7aFnp1Dz97B634q5QbLqhrVNCT2p4C56gBsaemHs8eWmRkqJ
 测试,#genre#
-TVB翡翠,http://80.245.105.119/test.php?cid=390
-TVB翡翠備,http://80.245.105.119/test.php?cid=30
-TVB明珠,http://80.245.105.119/test.php?cid=391
-無線新聞,http://80.245.105.119/test.php?cid=394
-無線新聞備,http://80.245.105.119/test.php?cid=401
-有線新聞,http://80.245.105.119/test.php?cid=395
-有線新聞備,http://80.245.105.119/test.php?cid=19
-TVB J5,http://80.245.105.119/test.php?cid=71
-TVBJ5,http://80.245.105.119/test.php?cid=393
-TVBJ2,http://80.245.105.119/test.php?cid=392
-TVB J2,http://80.245.105.119/test.php?cid=72
-香港開電視,http://80.245.105.119/test.php?cid=17
-NOW新聞,http://80.245.105.119/test.php?cid=396
-NOW直播,http://80.245.105.119/test.php?cid=400
-鳳凰衛視,http://80.245.105.119/test.php?cid=357
-鳳凰資訊,http://80.245.105.119/test.php?cid=359
-港臺32,http://80.245.105.119/test.php?cid=397
-港臺31,http://80.245.105.119/test.php?cid=353
-耀才財經,http://80.245.105.119/test.php?cid=176
-Channel V,http://80.245.105.119/test.php?cid=21
-HKS,http://80.245.105.119/test.php?cid=399
-澳視澳門,http://80.245.105.119/test.php?cid=23
-澳視葡語,http://80.245.105.119/test.php?cid=24
-澳門衛星,http://80.245.105.119/test.php?cid=29
-TVB經典,http://80.245.105.119/test.php?cid=398
