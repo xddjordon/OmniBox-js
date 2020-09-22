@@ -723,3 +723,4 @@ TVB星河,tvbus://5rYDDrFr8zHam7aFnp1Dz97B634q5QbLqhrVNCT2p4C56gBsaemHs8eWmRkqJ
 TVB星河国语,vjms://121.40.94.135:80:3502/live/cid=48525
 天映频道,vjms://121.40.94.135:80:3502/live/cid=48526
 东森电影,vjms://121.40.94.135:80:3502/live/cid=48527
+动物星球,vjms://121.40.94.135:80:3502/live/cid=483
