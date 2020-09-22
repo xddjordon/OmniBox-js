@@ -62,12 +62,12 @@ MTV,http://116.199.5.51:8114/00000000/2e368e04c76446bc9d30ca7a9f934dae/index.m3u
 凤凰咨询HD,http://111.13.111.242/otttv.bj.chinamobile.com/PLTV/88888888/224/3221225949/1.m3u8
 凤凰资讯蓝光2,http://117.169.124.37:6610/ysten-businessmobile/live/fhzixun/1.m3u8
 凤凰中文蓝光1,http://117.169.124.37:6610/ysten-businessmobile/live/fhchinese/1.m3u8
-TVB J2台,http://45.11.2.64/ub.php?id=iptvj2
-TVB星河台,http://45.11.2.64/ub.php?id=iptvxht
-TVB明珠台,http://45.11.2.64/ub.php?id=iptvmzt
-TVB翡翠台,http://45.11.2.64/ub.php?id=iptvfct
-TVB新聞台,http://45.11.2.64/ub.php?id=iptvwxxw
-TVB財經台,http://45.11.2.64/ub.php?id=iptvwxcj
+TVB J2台代理,http://45.11.2.64/ub.php?id=iptvj2
+TVB星河台代理,http://45.11.2.64/ub.php?id=iptvxht
+TVB明珠台代理,http://45.11.2.64/ub.php?id=iptvmzt
+TVB翡翠台代理,http://45.11.2.64/ub.php?id=iptvfct
+TVB新聞台代理,http://45.11.2.64/ub.php?id=iptvwxxw
+TVB財經台代理,http://45.11.2.64/ub.php?id=iptvwxcj
 TVB J2台,http://sg.sysawo.com:80/dvr/2ee368c0/xmj3kp59/index.m3u8
 TVB翡翠台,http://sg.sysawo.com:80/dvr/2ee368c0/5tg7hf6c/index.m3u8
 TVB无线财经资讯台(HD),http://lifei2672540.freevar.com/lifei2.php?id=wxcj
