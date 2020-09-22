@@ -56,30 +56,18 @@ MTV,http://116.199.5.51:8114/00000000/2e368e04c76446bc9d30ca7a9f934dae/index.m3u
 广州综合,http://live.gxroad.com/dft/grz.php?m=1c7380001466ced077f6741b953eab9b3913ba681b8e519b4af8db0cef0dd3e3&id=gzzh
 广州新闻,http://live.gxroad.com/dft/grz.php?m=1c7380001466ced077f6741b953eab9b3913ba681b8e519b4af8db0cef0dd3e3&id=gzxw
 广州竞赛,http://live.gxroad.com/dft/grz.php?m=1c7380001466ced077f6741b953eab9b3913ba681b8e519b4af8db0cef0dd3e3&id=gzjs
-广东体育频道,http://gat.589ys.top:9889/tvzb.php?nn85223344&play&vkeys=dmlkJTNEdHZtaW5nJTIzaWQlM0RHRFNwb3J0
-广东珠江频道,http://gat.589ys.top:9889/tvzb.php?nn85223344&play&vkeys=dmlkJTNEdHZtaW5nJTIzaWQlM0RHRFpodUppYW5n
-广东公共频道,http://gat.589ys.top:9889/tvzb.php?nn85223344&play&vkeys=dmlkJTNEdHZtaW5nJTIzaWQlM0RHRFB1YmxpYw__
-广东南方省内版,http://gat.589ys.top:9889/tvzb.php?nn85223344&play&vkeys=dmlkJTNEdHZtaW5nJTIzaWQlM0RUVlNDaXR5
-广东南方全国版,http://gat.589ys.top:9889/tvzb.php?nn85223344&play&vkeys=dmlkJTNEdHZtaW5nJTIzaWQlM0RTb3V0aFRW
-广东新闻频道,http://gat.589ys.top:9889/tvzb.php?nn85223344&play&vkeys=dmlkJTNEdHZtaW5nJTIzaWQlM0RHWk5ld3M_
-广州综合频道,http://gat.589ys.top:9889/tvzb.php?nn85223344&play&vkeys=dmlkJTNEdHZtaW5nJTIzaWQlM0RHWlRW
-广州新闻频道,http://gat.589ys.top:9889/tvzb.php?nn85223344&play&vkeys=dmlkJTNEdHZtaW5nJTIzaWQlM0RHWk5ld3M_
-广州竞赛频道,http://gat.589ys.top:9889/tvzb.php?nn85223344&play&vkeys=dmlkJTNEdHZtaW5nJTIzaWQlM0RHWkppbmdTYWk_
-广州少儿频道,http://gat.589ys.top:9889/tvzb.php?nn85223344&play&vkeys=dmlkJTNEdHZtaW5nJTIzaWQlM0RHWkNoaWxk
-广东珠江,http://kean-hoe.ga/dl/guangdong_negeri/guangdong_negeri.php?id=zjpd
-广东新闻,http://kean-hoe.ga/dl/guangdong_negeri/guangdong_negeri.php?id=xwpd
-广东公共,http://kean-hoe.ga/dl/guangdong_negeri/guangdong_negeri.php?id=ggpd
-南方卫视,http://kean-hoe.ga/dl/guangdong_negeri/guangdong_negeri.php?id=tvs2
-广东体育,http://kean-hoe.ga/dl/guangdong_negeri/guangdong_negeri.php?id=typd
-广东影视,http://kean-hoe.ga/dl/guangdong_negeri/guangdong_negeri.php?id=tvs4
-广东国际,http://kean-hoe.ga/dl/guangdong_negeri/guangdong_negeri.php?id=gjpd
 港台,#genre#
 凤凰香港,https://live-wxxcx.mtq.tvmmedia.cn/weixin/live_PhoenixHKHD.m3u8
 凤凰中文HD,http://otttv.bj.chinamobile.com/PLTV/88888888/224/3221225948/1.m3u8
 凤凰咨询HD,http://111.13.111.242/otttv.bj.chinamobile.com/PLTV/88888888/224/3221225949/1.m3u8
 凤凰资讯蓝光2,http://117.169.124.37:6610/ysten-businessmobile/live/fhzixun/1.m3u8
 凤凰中文蓝光1,http://117.169.124.37:6610/ysten-businessmobile/live/fhchinese/1.m3u8
-星河1,http://live5.ocnttv.com:8080/ZZ_xinghe/ZZ_xinghe.m3u8 
+TVB J2台,http://45.11.2.64/ub.php?id=iptvj2
+TVB星河台,http://45.11.2.64/ub.php?id=iptvxht
+TVB明珠台,http://45.11.2.64/ub.php?id=iptvmzt
+TVB翡翠台,http://45.11.2.64/ub.php?id=iptvfct
+TVB新聞台,http://45.11.2.64/ub.php?id=iptvwxxw
+TVB財經台,http://45.11.2.64/ub.php?id=iptvwxcj
 TVB J2台,http://sg.sysawo.com:80/dvr/2ee368c0/xmj3kp59/index.m3u8
 TVB翡翠台,http://sg.sysawo.com:80/dvr/2ee368c0/5tg7hf6c/index.m3u8
 TVB无线财经资讯台(HD),http://lifei2672540.freevar.com/lifei2.php?id=wxcj
@@ -87,10 +75,6 @@ TVB无线新闻台(HD),http://lifei2672540.freevar.com/lifei2.php?id=wxxw
 NOW直播,http://a.315600.xyz/dl/gt.php?id=nowtvlive
 NOW新闻,http://a.315600.xyz/dl/gt.php?id=nowtvnews
 NOW新闻2,http://ewcdnsite02.nowe.com/session/09-9e7338e25eaff7d387134050e8e95/Content/HLS/LIVE/Channel(HLS_CH331)/index.m3u8?token=b6e3ae8eda486df8948b12a90f16d224_1596357079
-寰宇新聞頻道,mitv://198.255.74.57:12196/5f134384000c8947ed417a9a9f6d90b8.ts
-星河,P2p://147.135.39.171:9906/5ea53a9a000d39fddb01fd3f19aa567e.ts
-星河mitv,mitv://147.135.39.171:9906/5ea53a9a000d39fddb01fd3f19aa567e.ts
-星河（梯子）,http://cdn.zbbh.xyz:8080/ZZ_xinghe/ZZ_xinghe.m3u8
 TVB星河台,http://v.exdnd.com/dl/proxy.php?vid=iptv805&tid=gt&id=17
 有线新闻,http://liveicm12.utvlive.top/live/97609933ef744f008e19a6e0d5ef9f2b/edd34677cc9548539d36b10c1c594b94-1.m3u8
 无线新闻,http://520574.xyz/dl/tvb.php?id=inewshd
