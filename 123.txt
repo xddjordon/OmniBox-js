@@ -574,3 +574,5 @@ TVB星河国语,vjms://121.40.94.135:80:3502/live/cid=48525
 国家地理-HD,vjms://121.40.94.135:80:3502/live/cid=48625
 娜迦测试,#genre#
 动物星球,vjms://153.99.180.75:8500:5021/live/cid=3
+新视觉HD,http://58.216.102.246/liveplay-kk.rtxapp.com/live/program/live/xsjhd/2300000/mnf.m3u8
+翡翠,http://ublive.yaxing.site/fhtv.php?id=390
