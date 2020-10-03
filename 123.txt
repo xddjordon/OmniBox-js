@@ -553,26 +553,26 @@ Y Y 156,http://sousou2.top/dl/yy1.php?t=1351461341
 测试,http://kean-hoe.ga/dl/all_dl_kean_hoe/keanhoe.php?id=hktv 
 卫视卡式台,tvbus://5XASRw3ac7CzLwLsAMqbESqBHmdXNWixfXTVw7BTiEs14NfUKD5metCuQNXZm
 安博,#genre#
-TVB翡翠,http://80.245.105.119/test.php?cid=390
-TVB翡翠備,http://80.245.105.119/test.php?cid=30
-TVB明珠,http://80.245.105.119/test.php?cid=391
-無線新聞,http://80.245.105.119/test.php?cid=394
-無線新聞備,http://80.245.105.119/test.php?cid=401
-有線新聞,http://80.245.105.119/test.php?cid=395
-有線新聞備,http://80.245.105.119/test.php?cid=19
-TVB J5,http://80.245.105.119/test.php?cid=71
-TVBJ5,http://80.245.105.119/test.php?cid=393
-TVBJ2,http://80.245.105.119/test.php?cid=392
-TVB J2,http://80.245.105.119/test.php?cid=72
-香港開電視,http://80.245.105.119/test.php?cid=17
-NOW新聞,http://80.245.105.119/test.php?cid=396
-NOW直播,http://80.245.105.119/test.php?cid=400
-鳳凰衛視,http://80.245.105.119/test.php?cid=357
-鳳凰資訊,http://80.245.105.119/test.php?cid=359
-港臺32,http://80.245.105.119/test.php?cid=397
-港臺31,http://80.245.105.119/test.php?cid=353
-TVB經典,http://80.245.105.119/test.php?cid=398
-動物星球,http://80.245.105.119/test.php?cid=368
+TVB翡翠,http://212.95.135.172/ok123336688/UBlive.php?id=390
+TVB翡翠備,http://212.95.135.172/ok123336688/UBlive.php?id=30
+TVB明珠,http://212.95.135.172/ok123336688/UBlive.php?id=391
+無線新聞,http://212.95.135.172/ok123336688/UBlive.php?id=394
+無線新聞備,http://212.95.135.172/ok123336688/UBlive.php?id=401
+有線新聞,http://212.95.135.172/ok123336688/UBlive.php?id=395
+有線新聞備,http://212.95.135.172/ok123336688/UBlive.php?id=19
+TVB J5,http://212.95.135.172/ok123336688/UBlive.php?id=71
+TVBJ5,http://212.95.135.172/ok123336688/UBlive.php?id=393
+TVBJ2,http://212.95.135.172/ok123336688/UBlive.php?id=392
+TVB J2,http://212.95.135.172/ok123336688/UBlive.php?id=72
+香港開電視,http://212.95.135.172/ok123336688/UBlive.php?id=17
+NOW新聞,http://212.95.135.172/ok123336688/UBlive.php?id=396
+NOW直播,http://212.95.135.172/ok123336688/UBlive.php?id=400
+鳳凰衛視,http://212.95.135.172/ok123336688/UBlive.php?id=357
+鳳凰資訊,http://212.95.135.172/ok123336688/UBlive.php?id=359
+港臺32,http://212.95.135.172/ok123336688/UBlive.php?id=397
+港臺31,http://212.95.135.172/ok123336688/UBlive.php?id=353
+TVB經典,http://212.95.135.172/ok123336688/UBlive.php?id=398
+動物星球,http://212.95.135.172/ok123336688/UBlive.php?id=368
 tvbus,#genre#
 翡翠,tvbus://6CYpcABuqf3RrsnjCwViXm3fzZxgeEvjemvxDQf1YHYEBAuJWbsQLesPnnxPt
 无线新闻,tvbus://5VGCBcmwQy56rSi1ZiKRmqbt9M2TK1nJTCG88XE29ZW5x7tWURTeGNDVmqLj8
