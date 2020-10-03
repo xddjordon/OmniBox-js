@@ -75,7 +75,7 @@ TVB无线新闻台(HD),http://lifei2672540.freevar.com/lifei2.php?id=wxxw
 NOW直播,http://a.315600.xyz/dl/gt.php?id=nowtvlive
 NOW新闻,http://a.315600.xyz/dl/gt.php?id=nowtvnews
 NOW新闻2,http://ewcdnsite02.nowe.com/session/09-9e7338e25eaff7d387134050e8e95/Content/HLS/LIVE/Channel(HLS_CH331)/index.m3u8?token=b6e3ae8eda486df8948b12a90f16d224_1596357079
-TVB星河台,http://v.exdnd.com/dl/proxy.php?vid=iptv805&tid=gt&id=17
+TVB星河台,http://live.crhoy.ml:8080/live/gowk888/gowk888/20.ts
 有线新闻,http://liveicm12.utvlive.top/live/97609933ef744f008e19a6e0d5ef9f2b/edd34677cc9548539d36b10c1c594b94-1.m3u8
 无线新闻,http://520574.xyz/dl/tvb.php?id=inewshd
 tvb news,http://315600.xyz/dl/tvb.php?id=inewshd
