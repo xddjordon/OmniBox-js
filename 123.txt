@@ -609,3 +609,11 @@ Eleven_Sport,tvbus://5NrQ5pvLs9nQVyZtWJYJQaobzbEa1uTQwg2D4P1mwrtAh7ZsWZfpG2hA9FM
 动物星球,vjms://153.99.180.75:8500:5021/live/cid=3
 新视觉HD,http://58.216.102.246/liveplay-kk.rtxapp.com/live/program/live/xsjhd/2300000/mnf.m3u8
 翡翠,http://ublive.yaxing.site/fhtv.php?id=390
+ub,#genre#
+1.民視,http://ublive.yaxing.site/fhtv.php?id=26
+2.民視,http://ublive.yaxing.site/fhtv.php?id=336
+3.華視,http://ublive.yaxing.site/fhtv.php?id=32
+4.華視,http://ublive.yaxing.site/fhtv.php?id=327
+5.中視,http://ublive.yaxing.site/fhtv.php?id=28
+6.中視,http://ublive.yaxing.site/fhtv.php?id=333
+7.台視,http://ublive.yaxing.site/fhtv.php?id=27
