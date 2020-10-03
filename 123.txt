@@ -80,6 +80,8 @@ TVB星河台,http://v.exdnd.com/dl/proxy.php?vid=iptv805&tid=gt&id=17
 无线新闻,http://520574.xyz/dl/tvb.php?id=inewshd
 tvb news,http://315600.xyz/dl/tvb.php?id=inewshd
 无线新闻3http://tv.sason.xyz/proxy/tvb.php?id=xw
+无线新闻4，http://5904b364.123nat.com/tvb.php?id=1
+无线财*4,http://5904b364.123nat.com/tvb.php?id=2
 台湾国际,#genre#
 TVBS新闻,http://60.199.188.65/HLS/WG_TVBS-N/02.m3u8
 天映频道,http://210.210.155.35/session/31580704-c313-11e8-86db-c81f66f89318/qwr9ew/s/s33/01.m3u8
@@ -153,6 +155,22 @@ CHC动作电影,http://wx.tt1008.top/gd.php?id=CHCactionmovie_1500
 广州竞赛HD,http://hls111.dszbdq.cn/gudou.php?id=gzcompetition_1500
 广州影视HD,http://hls111.dszbdq.cn/gudou.php?id=gzfilms_1500
 广州少儿HD,http://hls111.dszbdq.cn/gudou.php?id=gzchild_1500
+天脉本地
+广东体育 576,http://hls111.dszbdq.cn/tm1.php?id=GDSport
+广东公共 576,http://hls111.dszbdq.cn/tm1.php?id=GDPublic
+广东嘉佳卡通 576,https://live-wxxcx.mtq.tvmmedia.cn/weixin/live_GDKT
+广东少儿 576,https://live-wxxcx.mtq.tvmmedia.cn/weixin/live_TVSChild
+广东影视 576,https://live-wxxcx.mtq.tvmmedia.cn/weixin/live_TVSMovie.m3u8
+广东新闻 576,https://live-wxxcx.mtq.tvmmedia.cn/weixin/live_GDNews
+广东珠江 576,https://live-wxxcx.mtq.tvmmedia.cn/weixin/live_GDZhuJiang.m3u8
+广东经济科教 720,https://live-wxxcx.mtq.tvmmedia.cn/weixin/live_TVSFinance.m3u8
+广州少儿 576,https://live-wxxcx.mtq.tvmmedia.cn/weixin/live_GZChild
+广州影视 576,https://live-wxxcx.mtq.tvmmedia.cn/weixin/live_GZMovie
+广州新闻 720,https://live-wxxcx.mtq.tvmmedia.cn/weixin/live_GZNews.m3u8
+广州法治 576,https://live-wxxcx.mtq.tvmmedia.cn/weixin/live_GZFinance
+广州生活 576,https://live-wxxcx.mtq.tvmmedia.cn/weixin/live_GZEnglish
+广州竞赛 720,https://live-wxxcx.mtq.tvmmedia.cn/weixin/live_GZJingSai.m3u8
+广州综合 720,https://live-wxxcx.mtq.tvmmedia.cn/weixin/live_GZTV.m3u8
 电影,#genre#
 电影|粤语电影,http://www.gqds.xyz:35555/tv/hy2.php?id=11352894
 电影|李连杰功夫大片,http://www.gqds.xyz:35555/tv/hy2.php?id=11342390
