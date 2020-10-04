@@ -656,7 +656,7 @@ NOW直播台,http://212.95.135.172/ok12333/UBlive.php?id=400
 韓國娛樂台,http://212.95.135.172/ok12333/UBlive.php?id=73
 時尚運動台,http://212.95.135.172/ok12333/UBlive.php?id=71
 星衛娛樂台,http://212.95.135.172/ok12333/UBlive.php?id=89
-代理香港
+代理香港,#genre#
 明珠[1280*720],http://live.crhoy.ml:8080/live/gowk888/gowk888/2.ts
 翡翠[1280*720],http://live.crhoy.ml:8080/live/gowk888/gowk888/1.ts
 财经[854*480],http://live.crhoy.ml:8080/live/gowk888/gowk888/4.ts
