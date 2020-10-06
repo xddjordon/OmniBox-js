@@ -676,3 +676,16 @@ RHK32[853*480],http://live.crhoy.ml:8080/live/gowk888/gowk888/19.ts
 TVB星河[1280*720],http://live.crhoy.ml:8080/live/gowk888/gowk888/20.ts
 经典台[1280*720],http://live.crhoy.ml:8080/live/gowk888/gowk888/21.ts
 莲花卫视[785*576],http://live.crhoy.ml:8080/live/gowk888/gowk888/31.ts
+玩家频道,http://520574.xyz/dl/htv.php?id=401
+HAPPY频道,http://520574.xyz/dl/htv.php?id=402
+HOT 频道,http://520574.xyz/dl/htv.php?id=403
+松视4,http://520574.xyz/dl/htv.php?id=404
+松视1,http://520574.xyz/dl/htv.php?id=405
+松视2,http://520574.xyz/dl/htv.php?id=406
+松视3,http://520574.xyz/dl/htv.php?id=407
+彩虹频道,http://520574.xyz/dl/htv.php?id=408
+乐活频道,http://520574.xyz/dl/htv.php?id=410
+潘朵拉玩美台,http://520574.xyz/dl/htv.php?id=411
+潘朵拉粉红台,http://520574.xyz/dl/htv.php?id=412
+惊艳台,http://520574.xyz/dl/htv.php?id=413
+香蕉台,http://520574.xyz/dl/htv.php?id=414
