@@ -44,10 +44,10 @@ CHC动作电影,http://116.199.5.51:8114/00000000/2e368e04c76446bc9d30ca7a9f934d
 MTV,http://116.199.5.51:8114/00000000/2e368e04c76446bc9d30ca7a9f934dae/index.m3u8?Fsv_cid=1034&Fsv_chan_hls_se_idx=202&Fsv_ctype=LIVES&version=9&Fsv_rate_id=1&Fsv_otype=1&FvSeid=5abd1660af1babb4&Pcontent_id=7f88be5fb6fd426494f6aa240f1dc7a9&Provider_id=00000000&Fsv_filetype=1&Fsv_ShiftEnable=0&Fsv_SV_PARAM1=0&Fsv_ShiftTsp=240&Fsv_CMSID=00000000&AuthInfo=P2ZSH2gNMZ8aiVfV%2BjCYczoGsAYoDo4KY5I3eHfJhGTKdSzgLwCHoSet9it9fXrMLwehJxh9gmO%2F%0AOFrWyxI%2BtteLTJnZKT7Lg8BRYQNXMQU%3D%0A
 星空卫视,http://116.199.5.51:8114/00000000/2e368e04c76446bc9d30ca7a9f934dae/index.m3u8?Fsv_cid=1034&Fsv_chan_hls_se_idx=233&Fsv_ctype=LIVES&version=9&Fsv_rate_id=1&Fsv_otype=1&FvSeid=5abd1660af1babb4&Pcontent_id=7f88be5fb6fd426494f6aa240f1dc7a9&Provider_id=00000000&Fsv_filetype=1&Fsv_ShiftEnable=0&Fsv_SV_PARAM1=0&Fsv_ShiftTsp=240&Fsv_CMSID=00000000&AuthInfo=P2ZSH2gNMZ8aiVfV%2BjCYczoGsAYoDo4KY5I3eHfJhGTKdSzgLwCHoS
 本地,#genre#
-亦非云广东公共频道,http://player.200877926.top/1786/hunan/hnyx2m3u8.php?id=45
-亦非云广东珠江频道,http://player.200877926.top/1786/hunan/hnyx2m3u8.php?id=65
-亦非云广东体育,http://player.200877926.top/1786/hunan/hnyx2m3u8.php?id=34
-亦非云南方卫视,http://player.200877926.top/1786/hunan/hnyx2m3u8.php?id=58
+亦非云广东公共频道,http://hls.dszbdq.cn/yfy.php?id=45
+亦非云广东珠江频道,http://hls.dszbdq.cn/yfy.php?id=65
+亦非云广东体育,http://hls.dszbdq.cn/yfy.php?id=34
+亦非云南方卫视,http://hls.dszbdq.cn/yfy.php?id=58
 广东珠江广西移动,http://39.135.38.13/PLTV/88888888/224/3221226515/index.m3u8
 广东移动,http://szlive.grtn.cn/ydpd/sd/live.m3u8
 广东综艺,http://www.dszbdq.cn/play/gd.php?id=166
@@ -75,13 +75,11 @@ TVB无线新闻台(HD),http://lifei2672540.freevar.com/lifei2.php?id=wxxw
 NOW直播,http://a.315600.xyz/dl/gt.php?id=nowtvlive
 NOW新闻,http://a.315600.xyz/dl/gt.php?id=nowtvnews
 NOW新闻2,http://ewcdnsite02.nowe.com/session/09-9e7338e25eaff7d387134050e8e95/Content/HLS/LIVE/Channel(HLS_CH331)/index.m3u8?token=b6e3ae8eda486df8948b12a90f16d224_1596357079
-TVB星河台,http://live.crhoy.ml:8080/live/gowk888/gowk888/20.ts
+TVB星河台,http://v.exdnd.com/dl/proxy.php?vid=iptv805&tid=gt&id=17
 有线新闻,http://liveicm12.utvlive.top/live/97609933ef744f008e19a6e0d5ef9f2b/edd34677cc9548539d36b10c1c594b94-1.m3u8
 无线新闻,http://520574.xyz/dl/tvb.php?id=inewshd
 tvb news,http://315600.xyz/dl/tvb.php?id=inewshd
 无线新闻3http://tv.sason.xyz/proxy/tvb.php?id=xw
-无线新闻4，http://5904b364.123nat.com/tvb.php?id=1
-无线财*4,http://5904b364.123nat.com/tvb.php?id=2
 台湾国际,#genre#
 TVBS新闻,http://60.199.188.65/HLS/WG_TVBS-N/02.m3u8
 天映频道,http://210.210.155.35/session/31580704-c313-11e8-86db-c81f66f89318/qwr9ew/s/s33/01.m3u8
@@ -155,22 +153,6 @@ CHC动作电影,http://wx.tt1008.top/gd.php?id=CHCactionmovie_1500
 广州竞赛HD,http://hls111.dszbdq.cn/gudou.php?id=gzcompetition_1500
 广州影视HD,http://hls111.dszbdq.cn/gudou.php?id=gzfilms_1500
 广州少儿HD,http://hls111.dszbdq.cn/gudou.php?id=gzchild_1500
-天脉本地
-广东体育 576,http://hls111.dszbdq.cn/tm1.php?id=GDSport
-广东公共 576,http://hls111.dszbdq.cn/tm1.php?id=GDPublic
-广东嘉佳卡通 576,https://live-wxxcx.mtq.tvmmedia.cn/weixin/live_GDKT
-广东少儿 576,https://live-wxxcx.mtq.tvmmedia.cn/weixin/live_TVSChild
-广东影视 576,https://live-wxxcx.mtq.tvmmedia.cn/weixin/live_TVSMovie.m3u8
-广东新闻 576,https://live-wxxcx.mtq.tvmmedia.cn/weixin/live_GDNews
-广东珠江 576,https://live-wxxcx.mtq.tvmmedia.cn/weixin/live_GDZhuJiang.m3u8
-广东经济科教 720,https://live-wxxcx.mtq.tvmmedia.cn/weixin/live_TVSFinance.m3u8
-广州少儿 576,https://live-wxxcx.mtq.tvmmedia.cn/weixin/live_GZChild
-广州影视 576,https://live-wxxcx.mtq.tvmmedia.cn/weixin/live_GZMovie
-广州新闻 720,https://live-wxxcx.mtq.tvmmedia.cn/weixin/live_GZNews.m3u8
-广州法治 576,https://live-wxxcx.mtq.tvmmedia.cn/weixin/live_GZFinance
-广州生活 576,https://live-wxxcx.mtq.tvmmedia.cn/weixin/live_GZEnglish
-广州竞赛 720,https://live-wxxcx.mtq.tvmmedia.cn/weixin/live_GZJingSai.m3u8
-广州综合 720,https://live-wxxcx.mtq.tvmmedia.cn/weixin/live_GZTV.m3u8
 电影,#genre#
 电影|粤语电影,http://www.gqds.xyz:35555/tv/hy2.php?id=11352894
 电影|李连杰功夫大片,http://www.gqds.xyz:35555/tv/hy2.php?id=11342390
@@ -550,29 +532,66 @@ Y Y 153,http://sousou2.top/dl/yy1.php?t=1351459730
 Y Y 154,http://sousou2.top/dl/yy1.php?t=88229675
 Y Y 155,http://sousou2.top/dl/yy1.php?t=1351433593
 Y Y 156,http://sousou2.top/dl/yy1.php?t=1351461341
+斗鱼,#genre#
+斗鱼电影1,http://blank.m.awhost.cn/douyu.php?id=122402
+斗鱼电影2,http://blank.m.awhost.cn/douyu.php?id=218859
+斗鱼电影3,http://blank.m.awhost.cn/douyu.php?id=252802 
+斗鱼电影4,http://blank.m.awhost.cn/douyu.php?id=20415 
+斗鱼电影5,http://blank.m.awhost.cn/douyu.php?id=248753 
+斗鱼电影6,http://blank.m.awhost.cn/douyu.php?id=248753 
+斗鱼电影7,http://blank.m.awhost.cn/douyu.php?id=248753 
+斗鱼电影8,http://blank.m.awhost.cn/douyu.php?id=7712894 
+斗鱼电影9,http://blank.m.awhost.cn/douyu.php?id=36337 
+斗鱼电影10,http://blank.m.awhost.cn/douyu.php?id=5033502 
+斗鱼电影11,http://blank.m.awhost.cn/douyu.php?id=4505431 
+斗鱼电影12,http://blank.m.awhost.cn/douyu.php?id=5581257 
+斗鱼电影13,http://blank.m.awhost.cn/douyu.php?id=5423 
+斗鱼电影14,http://blank.m.awhost.cn/douyu.php?id=3708807 
+斗鱼电影15,http://blank.m.awhost.cn/douyu.php?id=2793084 
+斗鱼电影16,http://blank.m.awhost.cn/douyu.php?id=1226741 
+斗鱼电影17,http://blank.m.awhost.cn/douyu.php?id=7882691 
+斗鱼电影18,http://blank.m.awhost.cn/douyu.php?id=7077241 
+斗鱼电影19,http://blank.m.awhost.cn/douyu.php?id=470075 
+斗鱼电影20,http://blank.m.awhost.cn/douyu.php?id=2466104 
+斗鱼电影21,http://blank.m.awhost.cn/douyu.php?id=562225 
+斗鱼电影22,http://blank.m.awhost.cn/douyu.php?id=6763930 
+斗鱼电影23,http://blank.m.awhost.cn/douyu.php?id=2436390 
+斗鱼电影24,http://blank.m.awhost.cn/douyu.php?id=4290711 
+斗鱼电影25,http://blank.m.awhost.cn/douyu.php?id=8921999 
+斗鱼电影26,http://blank.m.awhost.cn/douyu.php?id=5522351 
+斗鱼电影27,http://blank.m.awhost.cn/douyu.php?id=194049 
+斗鱼电影28,http://blank.m.awhost.cn/douyu.php?id=8554379 
+斗鱼电影29,http://blank.m.awhost.cn/douyu.php?id=5127679 
+斗鱼电影30,http://blank.m.awhost.cn/douyu.php?id=7359565 
+斗鱼电影31,http://blank.m.awhost.cn/douyu.php?id=1023812 
+斗鱼电影32,http://blank.m.awhost.cn/douyu.php?id=2230942 
+斗鱼电影33,http://blank.m.awhost.cn/douyu.php?id=7984182 
+斗鱼电影34,http://blank.m.awhost.cn/douyu.php?id=9052766 
+斗鱼电影35,http://blank.m.awhost.cn/douyu.php?id=7495810 
+斗鱼电影36,http://blank.m.awhost.cn/douyu.php?id=7412199 
 测试,http://kean-hoe.ga/dl/all_dl_kean_hoe/keanhoe.php?id=hktv 
 卫视卡式台,tvbus://5XASRw3ac7CzLwLsAMqbESqBHmdXNWixfXTVw7BTiEs14NfUKD5metCuQNXZm
 安博,#genre#
-TVB翡翠,http://212.95.135.172/ok123336688/UBlive.php?id=390
-TVB翡翠備,http://212.95.135.172/ok123336688/UBlive.php?id=30
-TVB明珠,http://212.95.135.172/ok123336688/UBlive.php?id=391
-無線新聞,http://212.95.135.172/ok123336688/UBlive.php?id=394
-無線新聞備,http://212.95.135.172/ok123336688/UBlive.php?id=401
-有線新聞,http://212.95.135.172/ok123336688/UBlive.php?id=395
-有線新聞備,http://212.95.135.172/ok123336688/UBlive.php?id=19
-TVB J5,http://212.95.135.172/ok123336688/UBlive.php?id=71
-TVBJ5,http://212.95.135.172/ok123336688/UBlive.php?id=393
-TVBJ2,http://212.95.135.172/ok123336688/UBlive.php?id=392
-TVB J2,http://212.95.135.172/ok123336688/UBlive.php?id=72
-香港開電視,http://212.95.135.172/ok123336688/UBlive.php?id=17
-NOW新聞,http://212.95.135.172/ok123336688/UBlive.php?id=396
-NOW直播,http://212.95.135.172/ok123336688/UBlive.php?id=400
-鳳凰衛視,http://212.95.135.172/ok123336688/UBlive.php?id=357
-鳳凰資訊,http://212.95.135.172/ok123336688/UBlive.php?id=359
-港臺32,http://212.95.135.172/ok123336688/UBlive.php?id=397
-港臺31,http://212.95.135.172/ok123336688/UBlive.php?id=353
-TVB經典,http://212.95.135.172/ok123336688/UBlive.php?id=398
-動物星球,http://212.95.135.172/ok123336688/UBlive.php?id=368
+TVB翡翠,http://80.245.105.119/test.php?cid=390
+TVB翡翠備,http://80.245.105.119/test.php?cid=30
+TVB明珠,http://80.245.105.119/test.php?cid=391
+無線新聞,http://80.245.105.119/test.php?cid=394
+無線新聞備,http://80.245.105.119/test.php?cid=401
+有線新聞,http://80.245.105.119/test.php?cid=395
+有線新聞備,http://80.245.105.119/test.php?cid=19
+TVB J5,http://80.245.105.119/test.php?cid=71
+TVBJ5,http://80.245.105.119/test.php?cid=393
+TVBJ2,http://80.245.105.119/test.php?cid=392
+TVB J2,http://80.245.105.119/test.php?cid=72
+香港開電視,http://80.245.105.119/test.php?cid=17
+NOW新聞,http://80.245.105.119/test.php?cid=396
+NOW直播,http://80.245.105.119/test.php?cid=400
+鳳凰衛視,http://80.245.105.119/test.php?cid=357
+鳳凰資訊,http://80.245.105.119/test.php?cid=359
+港臺32,http://80.245.105.119/test.php?cid=397
+港臺31,http://80.245.105.119/test.php?cid=353
+TVB經典,http://80.245.105.119/test.php?cid=398
+動物星球,http://80.245.105.119/test.php?cid=368
 tvbus,#genre#
 翡翠,tvbus://6CYpcABuqf3RrsnjCwViXm3fzZxgeEvjemvxDQf1YHYEBAuJWbsQLesPnnxPt
 无线新闻,tvbus://5VGCBcmwQy56rSi1ZiKRmqbt9M2TK1nJTCG88XE29ZW5x7tWURTeGNDVmqLj8
@@ -581,111 +600,34 @@ viutv,tvbus://5TRJtBkaYNHuAjqkYALafieT8hqjSGZUxhMh2VMRATqokeyTxKVDrrSWjLQiR
 j2,tvbus://6VBHJgmSsrmSDg1tvDKeV2mUdN1VCbwc1rAqeeDPdvuwUwrYX6NkWrWmuwRC2
 无线财经,tvbus://5abQ59biU9JmSDaVxDMGYqY44R9xq2mpyfMRoiuGuFT7NoXLSkaME7diYrevL
 TVB星河,tvbus://5rYDDrFr8zHam7aFnp1Dz97B634q5QbLqhrVNCT2p4C56gBsaemHs8eWmRkqJ
-土星,#genre#
-翡翠,tvbus://6CYpcABuqf3RrsnjCwViXm3fzZxgeEvjemvxDQf1YHYEBAuJWbsQLesPnnxPt
-翡翠台,p2p://livefccs.looktvb.com:16888/5f3fb7b60001626d0a90ed0dae12f9e4.ts
-无线新闻,tvbus://5VGCBcmwQy56rSi1ZiKRmqbt9M2TK1nJTCG88XE29ZW5x7tWURTeGNDVmqLj8
-无线新闻,p2p://livefccs.looktvb.com:16888/5f4cacd9000785f61e406d55e97e28e0.ts
-明珠,tvbus://61V85DyYVcVZFMY2P5NRc8QM5wvHw6ZfvTDUqhL23AN33vNfKH3X9j4DKoU7r
-viutv,tvbus://5TRJtBkaYNHuAjqkYALafieT8hqjSGZUxhMh2VMRATqokeyTxKVDrrSWjLQiR
-J2线路二,p2p://livefccs.looktvb.com:16888/5f4cacde000709361e4080bdd8e1bd6d.ts
-j2,tvbus://6VBHJgmSsrmSDg1tvDKeV2mUdN1VCbwc1rAqeeDPdvuwUwrYX6NkWrWmuwRC2
-无线财经线路二,p2p://livefccs.looktvb.com:16888/5f4cacd9000ea2cb1e406f277de02d28.ts
-无线财经,tvbus://5abQ59biU9JmSDaVxDMGYqY44R9xq2mpyfMRoiuGuFT7NoXLSkaME7diYrevL
-TVB星河,tvbus://5rYDDrFr8zHam7aFnp1Dz97B634q5QbLqhrVNCT2p4C56gBsaemHs8eWmRkqJ
-RTHK32,tvbus://5KqYBRifjas1kDjSTncngGo4vxnyKkwJnnsHWk6aGwMb8k1SM6EFpRDsGfR7U
-凤凰资讯,tvbus://6VtmWGXBWsZdttRWaZxjXxxMo3SoTzZNp4U9vBJm8WXKUgXLJfUaPgsUR4qUL
-凤凰卫视,tvbus://6VcWe6ABdTke5PBvWQ9Bg3APSDwsQCJjNwjKYtZrU2kMGWJ1dHETNPPsRCGJL
-凤凰香港,tvbus://6BJwgLicQwMHssbeiMJNbwSPoySHTb5voME89ofJKoN8gJ9BrdoXxcRUEdXXE
-rthk31,tvbus://6LG8XinCKR8W9K7rNRrPbzCJfuYubAqzE8nrGJsijA219EobCWdoNdo3mgJh7
-奇妙电视,tvbus://6fsQou6zBDhugncdm41whPZWJSNRysBNA8ApnEZpHZPAzfYRcK1WiPowMwLer
-有線體育,tvbus://5z5hyC2iiPvRwBZEVBs7U8ety8mnzBtg5hqMwp3tr6idj1fhihwLA1cyysg2F
-有線18台,tvbus://5i3Bvmk3f1gLcJee7BoPVyvNdMkkybMWXkvpNYWjiCG6en5r85mZzd77FM8mE
-有線財經,tvbus://63fvA6r71HaVvqPntBHZTgkkC3QsCGaNu2YJgcDPQ7rtxTwQzys6ucgQRo4fV
-有線娛樂,tvbus://6HBjDrhcqo2RGExPNhuQfyD5rkfK3J42wyE15qS7yn116KoJ9y93svdXDPVhK
-電影第一,tvbus://6HHVQLYnbh2Bw8tfG3Nt97roei6GDcJgnXczuxZ4iGwmJcbh9EzGJgWviK6AW
-澳門蓮花,tvbus://5VfJjmt3n4dTw16nE3SRrVE2HN32CR5J1RrMax2FPEvAB1v5upgJvpEMVFvau
-有線體育2,tvbus://3VVyGVyQB7hhcuRxWDKb7nxgCqJcBSkZCd9qBnWGp3k5hH74uf
-有線新聞,tvbus://5KXsErRUrgRpRJU4sXpNhdZ3K7EX7Zfd1wcaytmrsTknUQ1Dn4MDHEPYmauQo
-香港衛視,tvbus://5rBYFYX33K8FhWNxBWVVFLTm5Q45zYBSaDcELLCQSmsQWksC6NtNsqTkzJPCS
-高清603台,tvbus://6DkDGTWoByEnPdchfaKxM1ML1nea2VKiVNYyvRrwFhi5gjbmq1CEo1nW2kS9x
-娛樂新聞,tvbus://4bU194DZPq1qYJrdchuSkp5RHYqwE2QSDYnTUqdW15wVNru5n9
-有线新闻台线路二,p2p://livefccs.looktvb.com:16888/5f4cad4100086f031e4203d06b2cfcf0.ts
-澳亞衛視,tvbus://82K91RKQeBKN5HH4vjPmSzGUHdsvcTnMtLWR2gHrXcTFZ5kJwC
-澳門衛視,tvbus://8BJBkC5TsYJt2jnHAc8evYrvrcBSPPUeGiKx8RH3UxAL8kAEaH
-NOW 新闻,tvbus://5z9iVBi34FWnh4bXn1obe87mAfpgATGrBfv8Vx3LNtvAH8EqGH5x3h7xbuzeM
-NOW直播,tvbus://5iq3WFP2ZZt4iXDCc7sodMGxx48UJckzpy6S3cEFaQspsQ7jutyJiAuq3XpkA
-澳視高清,tvbus://4d8TUmFr4VUd2yF6hV7fWQCDpXSAReYiZLbgiP2P6HtgW6jeqa
-卫视卡式台,tvbus://5XASRw3ac7CzLwLsAMqbESqBHmdXNWixfXTVw7BTiEs14NfUKD5metCuQNXZm
-寰宇新聞二台,tvbus://5wxL2ywZEn7YoKudKyqbJtKaL2Qj3DL4wjjq5BQ7NQCjJoC2YKg21Xwz7tU27
-中视新闻HD,tvbus://5R9W8Pyu2dnVpue6Jsfx74SJwa1Vn2VtWxuDHCWihBMMFkrCMeMr7Wz1hdFdQ
-寰宇新聞台,tvbus://6JKuKpFKftPN5faMaHje6597pVufZ44XiP8oC8uGCmw12E2XX1VNho9cNnR2c
-動物星球,tvbus://6SPfmkT19m1ckp3MBcEhkxUqXGzzBXBxNffqaEviMgW56WJ3Hzoc5skNVKojq
-Eleven_Sport2,tvbus://6SxHQswLudukLP996c4UcgZPuWG7HDvp2PM2mRg8ahfkJG9AjKTCJwZQjaKUL
-Eleven_Sport,tvbus://5NrQ5pvLs9nQVyZtWJYJQaobzbEa1uTQwg2D4P1mwrtAh7ZsWZfpG2hA9FM2P
-测试,#genre#
+娜迦测试,#genre#
 动物星球,vjms://153.99.180.75:8500:5021/live/cid=3
 新视觉HD,http://58.216.102.246/liveplay-kk.rtxapp.com/live/program/live/xsjhd/2300000/mnf.m3u8
-翡翠,http://ublive.yaxing.site/fhtv.php?id=390
-ub,#genre#
-1.民視,http://ublive.yaxing.site/fhtv.php?id=26
-2.民視,http://ublive.yaxing.site/fhtv.php?id=336
-3.華視,http://ublive.yaxing.site/fhtv.php?id=32
-4.華視,http://ublive.yaxing.site/fhtv.php?id=327
-5.中視,http://ublive.yaxing.site/fhtv.php?id=28
-6.中視,http://ublive.yaxing.site/fhtv.php?id=333
-7.台視,http://ublive.yaxing.site/fhtv.php?id=27
-TVB J2台,http://212.95.135.172/ok12333/UBlive.php?id=392
-賽馬018台,http://212.95.135.172/ok12333/UBlive.php?id=44
-賽馬603台,http://212.95.135.172/ok12333/UBlive.php?id=398
-TVB翡翠台,http://212.95.135.172/ok12333/UBlive.php?id=390
-TVB明珠台,http://212.95.135.172/ok12333/UBlive.php?id=391
-TVB經典台,http://212.95.135.172/ok12333/UBlive.php?id=1083
-TVB星河台,http://212.95.135.172/ok12333/UBlive.php?id=1079
-香港Viutv,http://212.95.135.172/ok12333/UBlive.php?id=72
-香港Viutv6,http://212.95.135.172/ok12333/UBlive.php?id=176
-无线新闻台,http://212.95.135.172/ok12333/UBlive.php?id=394
-无线财经台,http://212.95.135.172/ok12333/UBlive.php?id=393
-有线新闻台,http://212.95.135.172/ok12333/UBlive.php?id=395
-有线娱乐台,http://212.95.135.172/ok12333/UBlive.php?id=360
-NOW新闻台,http://212.95.135.172/ok12333/UBlive.php?id=396
-NOW直播台,http://212.95.135.172/ok12333/UBlive.php?id=400
-香港開电视,http://212.95.135.172/ok12333/UBlive.php?id=17
-香港电视31,http://212.95.135.172/ok12333/UBlive.php?id=353
-香港电视32,http://212.95.135.172/ok12333/UBlive.php?id=397
-韓國娛樂台,http://212.95.135.172/ok12333/UBlive.php?id=73
-時尚運動台,http://212.95.135.172/ok12333/UBlive.php?id=71
-星衛娛樂台,http://212.95.135.172/ok12333/UBlive.php?id=89
-代理香港,#genre#
-明珠[1280*720],http://live.crhoy.ml:8080/live/gowk888/gowk888/2.ts
-翡翠[1280*720],http://live.crhoy.ml:8080/live/gowk888/gowk888/1.ts
-财经[854*480],http://live.crhoy.ml:8080/live/gowk888/gowk888/4.ts
-无线新闻[854*480],http://live.crhoy.ml:8080/live/gowk888/gowk888/3.ts
-7号[1280*720],http://live.crhoy.ml:8080/live/gowk888/gowk888/7.ts
-有线新闻[854*482],http://live.crhoy.ml:8080/live/gowk888/gowk888/5.ts
-有线18[1280*720],http://live.crhoy.ml:8080/live/gowk888/gowk888/9.ts
-有线娱乐[854*482],http://live.crhoy.ml:8080/live/gowk888/gowk888/12.ts
-有线电影[1280*720],http://live.crhoy.ml:8080/live/gowk888/gowk888/13.ts
-开电视[1280*720],http://live.crhoy.ml:8080/live/gowk888/gowk888/14.ts
-now新闻[1280*720],http://live.crhoy.ml:8080/live/gowk888/gowk888/6.ts
-VIU[1280*720],http://live.crhoy.ml:8080/live/gowk888/gowk888/15.ts
-VIU6[1280*720],http://live.crhoy.ml:8080/live/gowk888/gowk888/16.ts
-RHK31[640*360],http://live.crhoy.ml:8080/live/gowk888/gowk888/18.ts
-now直播[1280*720],http://live.crhoy.ml:8080/live/gowk888/gowk888/17.ts
-RHK32[853*480],http://live.crhoy.ml:8080/live/gowk888/gowk888/19.ts
-TVB星河[1280*720],http://live.crhoy.ml:8080/live/gowk888/gowk888/20.ts
-经典台[1280*720],http://live.crhoy.ml:8080/live/gowk888/gowk888/21.ts
-莲花卫视[785*576],http://live.crhoy.ml:8080/live/gowk888/gowk888/31.ts
-玩家频道,http://520574.xyz/dl/htv.php?id=401
-HAPPY频道,http://520574.xyz/dl/htv.php?id=402
-HOT 频道,http://520574.xyz/dl/htv.php?id=403
-松视4,http://520574.xyz/dl/htv.php?id=404
-松视1,http://520574.xyz/dl/htv.php?id=405
-松视2,http://520574.xyz/dl/htv.php?id=406
-松视3,http://520574.xyz/dl/htv.php?id=407
-彩虹频道,http://520574.xyz/dl/htv.php?id=408
-乐活频道,http://520574.xyz/dl/htv.php?id=410
-潘朵拉玩美台,http://520574.xyz/dl/htv.php?id=411
-潘朵拉粉红台,http://520574.xyz/dl/htv.php?id=412
-惊艳台,http://520574.xyz/dl/htv.php?id=413
-香蕉台,http://520574.xyz/dl/htv.php?id=414
+本地代理,#genre#
+广东高清,http://bzweb.gq/tv/dl/bzweb/tvm.php?id=GuangDongHD
+广东公共,http://bzweb.gq/tv/dl/bzweb/tvm.php?id=GDPublic
+广东嘉佳卡通,http://bzweb.gq/tv/dl/bzweb/tvm.php?id=GDKT
+广东经济科教,http://bzweb.gq/tv/dl/bzweb/tvm.php?id=TVSFinance
+广东南方地面,http://bzweb.gq/tv/dl/bzweb/tvm.php?id=TVSCity
+广东南方卫星,http://bzweb.gq/tv/dl/bzweb/tvm.php?id=SouthTV
+广东少儿,http://bzweb.gq/tv/dl/bzweb/tvm.php?id=TVSChild
+广东体育,http://bzweb.gq/tv/dl/bzweb/tvm.php?id=GDSport
+广东卫视,http://bzweb.gq/tv/dl/bzweb/tvm.php?id=GuangDongTV
+广东新闻,http://bzweb.gq/tv/dl/bzweb/tvm.php?id=GDNews
+广东移动,http://bzweb.gq/tv/dl/bzweb/tvm.php?id=GDMobile
+广东影视,http://bzweb.gq/tv/dl/bzweb/tvm.php?id=TVSMovie
+广东珠江,http://bzweb.gq/tv/dl/bzweb/tvm.php?id=GDZhuJiang
+广东综艺,http://bzweb.gq/tv/dl/bzweb/tvm.php?id=TVSZongYi
+广西都市,http://bzweb.gq/tv/dl/bzweb/tvm.php?id=GuangXiCity
+广西高清,http://bzweb.gq/tv/dl/bzweb/tvm.php?id=GuangXiHD
+广西公共,http://bzweb.gq/tv/dl/bzweb/tvm.php?id=GuangXiPublic
+广西国际,http://bzweb.gq/tv/dl/bzweb/tvm.php?id=GuangXiWorld
+广西卫视,http://bzweb.gq/tv/dl/bzweb/tvm.php?id=GuangXiTV
+广西新闻,http://bzweb.gq/tv/dl/bzweb/tvm.php?id=GuangXiNews
+广西综合,http://bzweb.gq/tv/dl/bzweb/tvm.php?id=GuangXiZongHe
+广西综艺旅游,http://bzweb.gq/tv/dl/bzweb/tvm.php?id=GuangXiZongYi
+广州法治,http://bzweb.gq/tv/dl/bzweb/tvm.php?id=GZFinance
+广州竞赛,http://bzweb.gq/tv/dl/bzweb/tvm.php?id=GZJingSai
+广州少儿,http://bzweb.gq/tv/dl/bzweb/tvm.php?id=GZChild
+广州生活,http://bzweb.gq/tv/dl/bzweb/tvm.php?id=GZEnglish
+广州台,http://bzweb.gq/tv/dl/bzweb/tvm.php?id=GZTV
