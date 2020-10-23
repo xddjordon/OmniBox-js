@@ -716,6 +716,7 @@ Y Y 156,http://sousou2.top/dl/yy1.php?t=1351461341
 测试,http://kean-hoe.ga/dl/all_dl_kean_hoe/keanhoe.php?id=hktv 
 卫视卡式台,tvbus://5XASRw3ac7CzLwLsAMqbESqBHmdXNWixfXTVw7BTiEs14NfUKD5metCuQNXZm
 娜迦测试,#genre#
+好莱坞电影,p8p://user3.shusongw.mobi:16871/5f2fabea000ac62722b0ba1e30f6fc2a
 动物星球,vjms://153.99.180.75:8500:5021/live/cid=3
 新视觉HD,http://58.216.102.246/liveplay-kk.rtxapp.com/live/program/live/xsjhd/2300000/mnf.m3u8
 本地代理,#genre#
