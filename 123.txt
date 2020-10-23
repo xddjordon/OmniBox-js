@@ -133,10 +133,10 @@ CHC高清电影HD,http://wx.tt1008.top/gd.php?id=CHCHD_7000
 CHC家庭影院,http://wx.tt1008.top/gd.php?id=CHChometheatre_1500
 CHC动作电影,http://wx.tt1008.top/gd.php?id=CHCactionmovie_1500
 谷豆本地2,#genre#
-广东珠江HD,http://hls111.dszbdq.cn/gudou.php?id=gdzhujiang_1500
-广东公共HD,http://hls111.dszbdq.cn/gudou.php?id=gdpublic_1500
-广东新闻HD,http://hls111.dszbdq.cn/gudou.php?id=gdnews_1500
-广东体育HD,http://hls111.dszbdq.cn/gudou.php?id=gdsports_1500
+广东珠江HD,http://hls111.dszbdq.cn/gudou2.php?id=gdzhujiang_1500
+广东公共HD,http://hls111.dszbdq.cn/gudou2.php?id=gdpublic_1500
+广东新闻HD,http://hls111.dszbdq.cn/gudou2.php?id=gdnews_1500
+广东体育HD,http://hls111.dszbdq.cn/gudou2.php?id=gdsports_1500
 南方卫视HD,http://hls111.dszbdq.cn/gudou.php?id=gdnanfang_1500
 广东经视HD,http://hls111.dszbdq.cn/gudou.php?id=GDjingjikejiaoHD_3000
 广东综艺HD,http://hls111.dszbdq.cn/gudou.php?id=gdzongyi_1500
