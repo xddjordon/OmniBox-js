@@ -719,10 +719,4 @@ Y Y 156,http://sousou2.top/dl/yy1.php?t=1351461341
 好莱坞电影,p8p://user3.shusongw.mobi:16871/5f2fabea000ac62722b0ba1e30f6fc2a
 动物星球,vjms://153.99.180.75:8500:5021/live/cid=3
 新视觉HD,http://58.216.102.246/liveplay-kk.rtxapp.com/live/program/live/xsjhd/2300000/mnf.m3u8
-TVB翡翠,mitv://147.135.39.171:9906/5ea51995000ec10eda81021569fa53dc.ts
-TVB翡翠(备),mitv://147.135.39.171:9906/5e9e8063000969abc0ba831e7a0351c1.ts
-TVB J2,mitv://147.135.39.171:9906/5defdab5000c62a56ea0b90a0b532a03.ts
-TVB明珠,mitv://147.135.39.171:9906/5defe1400004ed256eba461e3fa17ad5.ts
-TVB星河,mitv://147.135.39.171:9906/5ea53a9a000d39fddb01fd3f19aa567e.ts
-无线新闻,mitv://147.135.39.171:9906/5ea2946b00081730d0a8c200646857fd.ts
-无线新闻(备),mitv://147.135.39.171:9906/5d9a2df6000c88299cbecee47d987ebd.ts
+TVB经典,http://cdn.wakds.xyz:25461/pull/hls/1439.m3u8
