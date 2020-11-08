@@ -720,7 +720,7 @@ Y Y 156,http://sousou2.top/dl/yy1.php?t=1351461341
 动物星球,vjms://153.99.180.75:8500:5021/live/cid=3
 新视觉HD,http://58.216.102.246/liveplay-kk.rtxapp.com/live/program/live/xsjhd/2300000/mnf.m3u8
 TVB经典,http://cdn.wakds.xyz:25461/pull/hls/1439.m3u8
-MITV
+MITV,#genre#
 翡翠,mitv://fccsovh.pvbox.live:18912/5d1220350000ba27f9471ccdeb9a8058
 翡翠(备),mitv://fccsovh.pvbox.live:18912/5dbeb1c60000e0465bf4890714f16176
 无线新闻,mitv://fccsovh.pvbox.live:18912/5dbeb1c40003f9a457dd11d6cb7a10d0
