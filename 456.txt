@@ -218,6 +218,7 @@ $c_start香港台湾$c_end
 凤凰中文蓝光1,http://183.207.248.13:80/PLTV/3/224/3221226922/index.m3u8
 有线新闻,http://live-hwcdn.utvlive.top:80/live/fe19cd44717842fea90503d10aa7bab9/543b4d76d8614cf49194abe9db521736-1.m3u8
 无线新闻3,http://tv.sason.xyz/proxy/tvb.php?id=xw
+澳亚卫视,http://mastvnet-hwcdn.utvlive.top/4rlff1m/1024/live.m3u8 
 $c_startmitv$c_end
 J2,mitv://107.148.223.220:48918/5ff3ff0c00015db81746d6b2bd9aa8ad
 J2(备),mitv://107.148.223.220:48918/5ff3fe8a00078d131744dc774038d6ba
