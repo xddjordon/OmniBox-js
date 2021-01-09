@@ -231,6 +231,7 @@ now直播（備）,p8p://0198.02686.cc:16871/5f2cb8a50005cce1172a735005454a58.ts
 動物星球（備）,p8p://0198.02686.cc:16871/5d1a69da000a2acf11be734ba3f44eda.ts
 TVBS新聞,p8p://0198.02686.cc:16871/5db05ca40003699da50b30c835589bf5.ts
 寰宇新聞台（備）,p8p://0198.02686.cc:16871/5f37f9150000be1a431e27852b683e83.ts
+JStar極限台電影頻道,mitv://ns2.hellotvvod.com:9906/5f8984c100059f812ec4b1c42bbd637b.ts
 $c_start央卫蓝光$c_end
 CCTV1 8M1080,http://39.134.198.8:6610/yst.live.scmobile.com/otvzte.scmcc.com.cNF:8080/ysten-business/live/cctv-1/index.m3u8?IAS
 CCTV2 8M1080,http://39.134.198.8:6610/yst.live.scmobile.com/otvzte.scmcc.com.cNF:8080/ysten-business/live/cctv-2/index.m3u8?IAS
