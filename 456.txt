@@ -1,0 +1,290 @@
+$c_start港台测试$c_end
+有线新闻,rtmp://v3948069e.live.126.net/live/crtv/crtv/ttv/sop/fwq5/yxxw67.flv
+无线新闻,rtmp://v3948069e.live.126.net/live/crtv/crtv/ttv/sop/fwq6/wxhgxw555222.flv
+翡翠,rtmp://v3948069e.live.126.net/live/crtv/crtv/ttv/sop/fwq6/haoxiao1222222.flv
+J2,rtmp://v3948069e.live.126.net/live/crtv/crtv/ttv/sop/fwq6/ddgdswe.flv
+603,rtmp://v3948069e.live.126.net/live/zzzzzzzzzzz/78
+now新闻,rtmp://v3948069e.live.126.net/live/crtv/crtv/ttv/sop/fwq6/dftgdrthgrf11.flv
+now直播,rtmp://v3948069e.live.126.net/live/crtv/crtv/ttv/sop/fwq6/binowdsf.flv
+now  sports,rtmp://v3948069e.live.126.net/live/crtv/crtv/ttv/sop/fwq6/fdhdtrserw.flv
+18台,rtmp://v3948069e.live.126.net/live/crtv/crtv/ttv/sop/fwq6/cdksdcfs.flv
+RTHK31,rtmp://v3948069e.live.126.net/live/crtv/crtv/ttv/sop/fwq5/dfgsgRHK31.flv
+vivtv,rtmp://v3948069e.live.126.net/live/crtv/crtv/ttv/sop/fwq5/hygjviutv.flv
+vivtv6,rtmp://v3948069e.live.126.net/live/crtv/crtv/ttv/sop/fwq5/uhgcfh.flv
+无线财经,rtmp://v3948069e.live.126.net/live/crtv/crtv/ttv/sop/fwq5/wltypduuu.flv
+香港開電視,rtmp://v3948069e.live.126.net/live/crtv/crtv/ttv/sop/fwq1/kds.flv
+明珠,rtmp://v3948069e.live.126.net/live/crtv/crtv/ttv/sop/fwq5/xgmzgf.flv
+有线娱乐,http://125.89.166.215/live-hwcdn.utvlive.top/live/d4e03afe056a4f2da070d5f789f3ac9e/a5ed7598a90246199df373924de367d4-2.m3u8
+有线财经,http://125.89.166.215/live-hwcdn.utvlive.top/live/add598ff3f90428da3fbebb644ba135b/2bbaa83758ba412bbdd8d08626c56eb4-2.m3u8
+jade,rtmp://v3948069e.live.126.net/live/crtv/crtv/ttv/sop/fwq5/xgfsts.flv
+卫视卡式台,rtmp://v3948069e.live.126.net/live/crtv/crtv/ttv/sop/fwq5/xgwskst11.flv
+爆谷,rtmp://v3948069e.live.126.net/live/crtv/crtv/ttv/sop/fwq4/qwwwwyyyy.flv
+爆谷,rtmp://v3948069e.live.126.net/live/zzzzzzzzzzz/63
+thrill,rtmp://v3948069e.live.126.net/live/crtv/crtv/ttv/sop/fwq5/rtgthrill.flv
+tvb经典,rtmp://v3948069e.live.126.net/live/zzzzzzzzzzz/22
+星卫娱乐,rtmp://v3948069e.live.126.net/live/crtv/crtv/ttv/sop/fwq5/fdgxwylf.flv
+有线电影,rtmp://v3948069e.live.126.net/live/crtv/crtv/ttv/sop/fwq6/xgydsxhg.flv
+民视,rtmp://v3948069e.live.126.net/live/crtv/crtv/ttv/sop/fwq4/tgwms.flv
+台视,rtmp://v3948069e.live.126.net/live/crtv/crtv/ttv/sop/fwq4/twdtsc.flv
+超级体育1,rtmp://v3948069e.live.126.net/live/crtv/crtv/ttv/sop/fwq6/sdadhcjty.flv
+超级体育2,rtmp://v3948069e.live.126.net/live/crtv/crtv/ttv/sop/fwq6/sjytyc.flv
+超级体育3,rtmp://v3948069e.live.126.net/live/crtv/crtv/ttv/sop/fwq6/sjtysds.flv
+超级体育4,rtmp://v3948069e.live.126.net/live/crtv/crtv/ttv/sop/fwq6/cjsysdfc.flv
+寰宇新聞,rtmp://v3948069e.live.126.net/live/crtv/crtv/ttv/sop/fwq2/hyxwkl966.flv
+寰宇臺灣,rtmp://v3948069e.live.126.net/live/crtv/crtv/ttv/sop/fwq2/hytwtg.flv
+中天新聞,rtmp://v3948069e.live.126.net/live/crtv/crtv/ttv/sop/fwq2/ztxwtyd.flv
+TVBS新聞,rtmp://v3948069e.live.126.net/live/crtv/crtv/ttv/sop/fwq2/ztxwed3.flv
+年代新聞,rtmp://v3948069e.live.126.net/live/crtv/crtv/ttv/sop/fwq2/ndxgw55.flv
+東森新聞,rtmp://v3948069e.live.126.net/live/crtv/crtv/ttv/sop/fwq2/dsxwds.flv
+中視新聞,rtmp://v3948069e.live.126.net/live/crtv/crtv/ttv/sop/fwq2/zsxwfd.flv
+華視新聞,rtmp://v3948069e.live.126.net/live/crtv/crtv/ttv/sop/fwq2/fscwxw.flv
+台視新聞,rtmp://v3948069e.live.126.net/live/crtv/crtv/ttv/sop/fwq2/tsxwwe.flv
+民視新聞,rtmp://v3948069e.live.126.net/live/crtv/crtv/ttv/sop/fwq2/msxwd.flv
+$c_start本地$c_end
+珠江频道,http://106.53.212.251/daili/gztv.php?id=zjpd
+广东公共,http://106.53.212.251/daili/gztv.php?id=ggpd
+广东新闻,http://106.53.212.251/daili/gztv.php?id=xwpd
+南方卫视,http://106.53.212.251/daili/gztv.php?id=tvs2
+广东影视,http://106.53.212.251/daili/gztv.php?id=tvs4
+广东卫视,http://106.53.212.251/daili/gztv.php?id=gdws
+广东体育,http://106.53.212.251/daili/gztv.php?id=typd
+$c_start爱奇艺$c_end
+爱奇艺_收视冠军,http://baiducdncmn-gd.inter.ptqy.gitv.tv/tslive/c16_lb_shoushiguanjun_720p_t5/c16_lb_shoushiguanjun_720p_t5.m3u8 
+爱奇艺_经典港片,http://120.233.49.41/r/baiducdncmn-gd.inter.ptqy.gitv.tv/tslive/c18_lb_jingdianguangpian_720p_t5/c18_lb_jingdianguangpian_720p_t5.m3u8 
+爱奇艺_豆瓣高分,http://baiducdncmn-gd.inter.ptqy.gitv.tv/tslive/c15_lb_wuxingyingyuan_720p_t5/c15_lb_wuxingyingyuan_720p_t5.m3u8 
+爱奇艺_惊悚午夜,http://120.241.39.41/r/baiducdncmn-gd.inter.ptqy.gitv.tv/tslive/c16_lb_jingnawuyechang_720p_t5/c16_lb_jingnawuyechang_720p_t5.m3u8 
+爱奇艺_动作电影,http://120.241.39.41/r/baiducdncmn-gd.inter.ptqy.gitv.tv/tslive/c15_lb_dongzuodianying_720p_t5/c15_lb_dongzuodianying_720p_t5.m3u8 
+爱奇艺温情,http://baiducdncmn-gd.inter.ptqy.gitv.tv/tslive/c17_lb_chenglong_720p_t5/c17_lb_chenglong_720p_t5.m3u8 
+爱奇艺_动画电影,http://120.232.170.41/r/baiducdncmn-gd.inter.ptqy.gitv.tv/tslive/c15_lb_donghuadianying_720p_t5/c15_lb_donghuadianying_720p_t5.m3u8 
+爱奇艺_周末影院,http://120.233.49.41/r/baiducdncmn-gd.inter.ptqy.gitv.tv/tslive/c15_lb_fengxiaogang_720p_t5/c15_lb_fengxiaogang_720p_t5.m3u8 
+爱奇艺_青春剧场,http://120.241.39.41/r/baiducdncmn-gd.inter.ptqy.gitv.tv/tslive/c18_lb_qingchunjuchang_720p_t5/c18_lb_qingchunjuchang_720p_t5.m3u8 
+爱奇艺_电影大片,http://120.241.39.41/r/baiducdncmn-gd.inter.ptqy.gitv.tv/tslive/c19_lb_dianyingjingxuan_720p_t5/c19_lb_dianyingjingxuan_720p_t5.m3u8 
+爱奇艺_谍战剧场,http://120.232.170.41/r/baiducdncmn-gd.inter.ptqy.gitv.tv/tslive/c18_lb_diezhanjuchang_720p_t5/c18_lb_diezhanjuchang_720p_t5.m3u8 
+爱奇艺_热播电视剧,http://120.233.49.41/r/baiducdncmn-gd.inter.ptqy.gitv.tv/tslive/c18_lb_rebodianshiju_720p_t5/c18_lb_rebodianshiju_720p_t5.m3u8 
+爱奇艺_仙侠玄幻,http://120.233.49.41/r/baiducdncmn-gd.inter.ptqy.gitv.tv/tslive/c18_lb_xianxiaxuanhuan_720p_t5/c18_lb_xianxiaxuanhuan_720p_t5.m3u8 
+爱奇艺_军旅剧场,http://120.232.170.41/r/baiducdncmn-gd.inter.ptqy.gitv.tv/tslive/c17_lb_junlvjuchang_720p_t5/c17_lb_junlvjuchang_720p_t5.m3u8 
+爱奇艺_抗战剧场,http://120.233.49.41/r/baiducdncmn-gd.inter.ptqy.gitv.tv/tslive/c17_lb_kangzhanjuchang_720p_t5/c17_lb_kangzhanjuchang_720p_t5.m3u8 
+爱奇艺_票房收割机,http://120.232.170.41/r/baiducdncmn-gd.inter.ptqy.gitv.tv/tslive/c19_lb_heibangdianying_720p_t5/c19_lb_heibangdianying_720p_t5.m3u8 
+爱奇艺_宫廷正剧,http://120.233.49.41/r/baiducdncmn-gd.inter.ptqy.gitv.tv/tslive/c19_lb_niandaijuchang_720p_t5/c19_lb_niandaijuchang_720p_t5.m3u8 
+爱奇艺_家庭剧场,http://120.232.170.41/r/baiducdncmn-gd.inter.ptqy.gitv.tv/tslive/c19_lb_jiatingjuchang_720p_t5/c19_lb_jiatingjuchang_720p_t5.m3u8 
+爱奇艺_情景喜剧,http://120.241.39.41/r/baiducdncmn-gd.inter.ptqy.gitv.tv/tslive/c16_lb_qingjingxiju_720p_t5/c16_lb_qingjingxiju_720p_t5.m3u8 
+爱奇艺_经典重温,http://120.241.39.41/r/baiducdncmn-gd.inter.ptqy.gitv.tv/tslive/c16_lb_jingdianchongwen_720p_t5/c16_lb_jingdianchongwen_720p_t5.m3u8 
+爱奇艺_军事观察,http://120.241.39.41/r/baiducdncmn-gd.inter.ptqy.gitv.tv/tslive/c20_lb_junshiguancha_720P_t5/c20_lb_junshiguancha_720P_t5.m3u8 
+爱奇艺_历史秘闻,http://120.233.49.41/r/baiducdncmn-gd.inter.ptqy.gitv.tv/tslive/c18_lb_lishimiwen_720P_t5/c18_lb_lishimiwen_720P_t5.m3u8
+$c_start斗鱼$c_end
+斗鱼电影1,http://666.stop.kim/douyu.php?id=122402
+斗鱼电影2,http://666.stop.kim/douyu.php?id=218859
+斗鱼电影3,http://666.stop.kim/douyu.php?id=252802 
+斗鱼电影4,http://666.stop.kim/douyu.php?id=20415 
+斗鱼电影5,http://666.stop.kim/douyu.php?id=248753 
+斗鱼电影6,http://666.stop.kim/douyu.php?id=248753 
+斗鱼电影7,http://666.stop.kim/douyu.php?id=248753 
+斗鱼电影8,http://666.stop.kim/douyu.php?id=7712894 
+斗鱼电影9,http://666.stop.kim/douyu.php?id=36337 
+斗鱼电影10,http://666.stop.kim/douyu.php?id=5033502 
+斗鱼电影11,http://666.stop.kim/douyu.php?id=4505431 
+斗鱼电影12,http://666.stop.kim/douyu.php?id=5581257 
+斗鱼电影13,http://666.stop.kim/douyu.php?id=5423 
+斗鱼电影14,http://666.stop.kim/douyu.php?id=3708807 
+斗鱼电影15,http://666.stop.kim/douyu.php?id=2793084 
+斗鱼粤语电影16,http://666.stop.kim/douyu.php?id=1226741 
+斗鱼电影17,http://666.stop.kim/douyu.php?id=7882691 
+斗鱼电影18,http://666.stop.kim/douyu.php?id=7077241 
+斗鱼电影19,http://666.stop.kim/douyu.php?id=470075 
+斗鱼粤语2电影20,http://666.stop.kim/douyu.php?id=2466104 
+斗鱼电影21,http://666.stop.kim/douyu.php?id=562225 
+斗鱼电影22,http://666.stop.kim/douyu.php?id=6763930 
+斗鱼电影23,http://666.stop.kim/douyu.php?id=2436390 
+斗鱼电影24,http://666.stop.kim/douyu.php?id=4290711 
+斗鱼电影25,http://666.stop.kim/douyu.php?id=8921999 
+斗鱼电影26,http://666.stop.kim/douyu.php?id=5522351 
+斗鱼电影27,http://666.stop.kim/douyu.php?id=194049 
+斗鱼电影28,http://666.stop.kim/douyu.php?id=8554379 
+斗鱼电影29,http://666.stop.kim/douyu.php?id=5127679 
+斗鱼电影30,http://666.stop.kim/douyu.php?id=7359565 
+斗鱼电影31,http://666.stop.kim/douyu.php?id=1023812 
+斗鱼电影32,http://666.stop.kim/douyu.php?id=2230942
+斗鱼电影33,http://666.stop.kim/douyu.php?id=7984182 
+斗鱼电影34,http://666.stop.kim/douyu.php?id=9052766 
+斗鱼电影35,http://666.stop.kim/douyu.php?id=7495810 
+斗鱼电影36,http://666.stop.kim/douyu.php?id=7412199
+贝尔荒野求生,http://666.stop.kim/douyu.php?id=454867
+荒野生存,http://666.stop.kim/douyu.php?id=1339207
+纪录片,http://666.stop.kim/douyu.php?id=4360438
+奥斯卡获奖作品,http://666.stop.kim/douyu.php?id=3811092
+跟着贝尔去冒险,http://666.stop.kim/douyu.php?id=5464884 
+$c_start电影$c_end
+电影|粤语电影,http://315600.xyz/jk/dl/huya.php?id=11352894#http://cdn.chxjon.cn/bolt/huya.php?id=11352894
+电影|李连杰功夫大片,http://315600.xyz/jk/dl/huya.php?id=11342390#http://cdn.chxjon.cn/bolt/huya.php?id=11342390
+电影|洪金宝系列,http://315600.xyz/jk/dl/huya.php?id=11342427#http://cdn.chxjon.cn/bolt/huya.php?id=11342427
+电影|甄子丹,http://315600.xyz/jk/dl/huya.php?id=11352935#http://cdn.chxjon.cn/bolt/huya.php?id=11352935
+电影|国产动作电影,http://315600.xyz/jk/dl/huya.php?id=11352893#http://cdn.chxjon.cn/bolt/huya.php?id=11352893
+电影|重案六组,http://315600.xyz/jk/dl/huya.php?id=11336587#http://cdn.chxjon.cn/bolt/huya.php?id=11336587
+电影|案发现场,http://315600.xyz/jk/dl/huya.php?id=11352975#http://cdn.chxjon.cn/bolt/huya.php?id=11352975
+电影|动作悬疑片,http://315600.xyz/jk/dl/huya.php?id=11602077#http://cdn.chxjon.cn/bolt/huya.php?id=11602077
+粤语影片,https://cn-jssz-cmcc-live-01.bilivideo.com/live-bvc/614163/live_342827840_74242052.m3u8
+粤语,https://cn-jssz-cmcc-live-01.bilivideo.com/live-bvc/933996/live_88547185_8335137.m3u8
+粤语动作大片,http://1009.jilu8.cn/yk.php?id=yueyudz
+粤语电影,https://cn-zjwz-dx-live-01.bilivideo.com/live-bvc/825777/live_49395894_7104757_1500.m3u8
+b站1,https://cn-zjwz-cmcc-live-01.live-play.acgvideo.com/live-bvc/691419/live_252582133_1552126.m3u8
+b站5,https://cn-zjwz-cmcc-live-01.live-play.acgvideo.com/live-bvc/278070/live_102569357_4797059_1500.m3u8
+b站恐怖,https://cn-zjwz-cmcc-live-01.live-play.acgvideo.com/live-bvc/277178/live_416544064_58389145_1500.m3u8
+b站4,https://cn-zjwz-cmcc-live-01.live-play.acgvideo.com/live-bvc/315108/live_13968204_1723089.m3u8
+b站3,https://cn-zjwz-cmcc-live-01.live-play.acgvideo.com/live-bvc/691419/live_252582133_1552126.m3u8
+优酷-粤语调查电影,http://315600.xyz/jk/dl/youku.php?id=8019311
+优酷-警匪电影,http://315600.xyz/jk/dl/youku.php?id=8019691
+优酷-末世硬核,http://315600.xyz/jk/dl/youku.php?id=8019690
+优酷-1,http://315600.xyz/jk/dl/youku.php?id=8022366
+优酷-2,http://315600.xyz/jk/dl/youku.php?id=8020381
+优酷-3,http://315600.xyz/jk/dl/youku.php?id=8020331
+优酷-4,http://315600.xyz/jk/dl/youku.php?id=8031706
+优酷-5,http://315600.xyz/jk/dl/youku.php?id=8031620
+优酷-6,http://315600.xyz/jk/dl/youku.php?id=8031623
+优酷-7,http://315600.xyz/jk/dl/youku.php?id=8031622
+优酷-8,http://315600.xyz/jk/dl/youku.php?id=8031592
+优酷-9,http://315600.xyz/jk/dl/youku.php?id=8031587
+优酷-10,http://315600.xyz/jk/dl/youku.php?id=8031580
+优酷-11,http://315600.xyz/jk/dl/youku.php?id=8031574
+优酷-12,http://315600.xyz/jk/dl/youku.php?id=8020410
+优酷-13,http://315600.xyz/jk/dl/youku.php?id=8035190
+优酷-14,http://315600.xyz/jk/dl/youku.php?id=8022038
+欧美英雄电影,http://1009.jilu8.cn/yk.php?id=omyx
+奥斯卡电影,http://1009.jilu8.cn/yk.php?id=ask
+贝爷影厅斗鱼,https://tx2play1.douyucdn.cn/live/252802rbQGaZXUQi_900p.xs?uuid=web-h5-0-252802-536492a84fc6fe0ce31e1f5fc195c66af8ba94f64e83f4fa
+yy欧美电影,http://livefunctest.herokuapp.com/test/livetest?p=yy&id=14503914&k=20
+yy经典电影,http://livefunctest.herokuapp.com/test/livetest?p=yy&id=1349575181&k=20
+yy港片,http://livefunctest.herokuapp.com/test/livetest?p=yy&id=30532977&k=20
+yy欧美电影,http://livefunctest.herokuapp.com/test/livetest?p=yy&id=1331053117&k=20
+yy科幻电影,http://livefunctest.herokuapp.com/test/livetest?p=yy&id=35133142&k=20
+yy欧美科幻,http://livefunctest.herokuapp.com/test/livetest?p=yy&id=29460894&k=20
+yy高分好电影,http://livefunctest.herokuapp.com/test/livetest?p=yy&id=38650266&k=20
+yy海外,http://livefunctest.herokuapp.com/test/livetest?p=yy&id=1353426319&k=20
+yy欧美科幻2,http://livefunctest.herokuapp.com/test/livetest?p=yy&id=1353281165&k=20
+yy代理改数字,http://sousou2.top/dl/yy1.php?t=28265277
+海爷TV 2号厅,https://cn-jswx2-cmcc-live-01.bilivideo.com/live-bvc/live_52370715_1734265.m3u8
+海爷TV 4号厅,https://cn-jswx2-cmcc-live-01.bilivideo.com/live-bvc/live_189986442_7728008.m3u8
+海爷TV 6号厅,https://cn-jswx2-cmcc-live-01.bilivideo.com/live-bvc/live_255137759_7132099.m3u8
+海爷TV 7号厅,https://cn-jswx2-cmcc-live-01.bilivideo.com/live-bvc/live_261831479_8429255.m3u8
+海爷TV 8号厅,https://cn-jswx2-cmcc-live-01.bilivideo.com/live-bvc/live_280698572_9101071.m3u8
+海爷TV 9号厅,https://cn-jswx2-cmcc-live-01.bilivideo.com/live-bvc/live_82436982_2406441.m3u8
+求索记录,http://112.17.40.154/PLTV/88888888/224/3221226610/index.m3u8
+求索生活,http://112.17.40.154/PLTV/88888888/224/3221226606/index.m3u8
+求索科学,http://112.17.40.154/PLTV/88888888/224/3221226608/index.m3u8
+求索动物,http://112.17.40.154/PLTV/88888888/224/3221226695/index.m3u8
+$c_start安博$c_end
+爆谷台,http://315600.xyz/jk/dl/91.php?id=152
+TVB翡翠,http://52x.top/91.php?id=390
+TVB翡翠備,http://52x.top/91.php?id=30
+TVB明珠,http://52x.top/91.php?id=391
+無線新聞,http://52x.top/91.php?id=394
+無線新聞備,http://52x.top/91.php?id=45
+有線新聞,http://315600.xyz/jk/dl/91.php?id=395
+Viutv,http://52x.top/91.php?id=72
+Viutv 6,http://52x.top/91.php?id=176
+TVB無線財經,http://52x.top/91.php?id=393
+TVB J2,http://52x.top/91.php?id=392
+香港開電視,http://52x.top/91.php?id=17
+TVB星河,http://52x.top/91.php?id=1079
+TVB經典,http://52x.top/91.php?id=1083
+TVB Jade,http://52x.top/91.php?id=1084
+HKC娛樂,http://52x.top/91.php?id=360
+HKC電影,http://52x.top/91.php?id=354
+HKC體育1,http://52x.top/91.php?id=401
+HKC體育2,http://52x.top/91.php?id=356
+有線603,http://52x.top/91.php?id=398
+港臺31,http://52x.top/91.php?id=353
+港臺32,http://52x.top/91.php?id=397
+NOW新聞,http://52x.top/91.php?id=396
+NOW直播,http://52x.top/91.php?id=400
+衛視卡式臺,http://52x.top/91.php?id=1085
+TVBS新聞,http://52x.top/91.php?id=2
+TVBS新聞,http://52x.top/91.php?id=1004
+動物星球,http://52x.top/91.php?id=367
+國家野生,http://52x.top/91.php?id=1038
+國家地理,http://52x.top/91.php?id=302
+探索科學,http://52x.top/91.php?id=343
+探索亞洲,http://52x.top/91.php?id=306
+寰宇新聞,http://52x.top/91.php?id=304
+亞洲旅遊,http://52x.top/91.php?id=77
+TLC旅遊生活,http://52x.top/91.php?id=102
+Astro Awani,http://52x.top/91.php?id=440
+天映頻道HD,http://52x.top/91.php?id=441
+测试3,http://315600.xyz/jk/dl/91.php?id=304
+$c_start香港台湾$c_end
+凤凰香港,http://223.110.245.136/PLTV/3/224/3221226975/index.m3u8?icpid=88888888&from=0&hms_devid=3804#http://183.207.249.35/PLTV/3/224/3221226975/index.m3u8#http://bzweb.gq/tv/dl/fhshow.php?id=3
+凤凰中文HD,http://ott.js.chinamobile.com/PLTV/3/224/3221226922/index.m3u8#http://39.134.176.157/PLTV/88888888/224/3221226368/index.m3u8
+凤凰咨询HD,http://ott.js.chinamobile.com/PLTV/3/224/3221226923/index.m3u8
+凤凰资讯蓝光2,http://183.207.248.13:80/PLTV/3/224/3221226923/index.m3u8
+凤凰中文蓝光1,http://183.207.248.13:80/PLTV/3/224/3221226922/index.m3u8
+有线新闻,http://live-hwcdn.utvlive.top:80/live/fe19cd44717842fea90503d10aa7bab9/543b4d76d8614cf49194abe9db521736-1.m3u8
+无线新闻3,http://tv.sason.xyz/proxy/tvb.php?id=xw
+$c_startmitv$c_end
+J2,mitv://107.148.223.220:48918/5ff3ff0c00015db81746d6b2bd9aa8ad
+J2(备),mitv://107.148.223.220:48918/5ff3fe8a00078d131744dc774038d6ba
+无线新闻台,mitv://107.148.223.220:48918/5ff3ff0c000064b11746d672c0af7f7d
+无线新闻(备),mitv://107.148.223.220:48918/5ff3fe8a0005c79e1744dc0377c48c88
+翡翠台,mitv://107.148.223.220:48918/5ff3ff0b000ed02e1746d63b610b8a8f
+翡翠台(备),mitv://107.148.223.220:48918/5ff3fe8a0006a3d01744dc3c327d0078
+奇妙电视,mitv://107.148.223.220:48918/5ff3ff0b000ded091746d60130671db2
+明珠台,mitv://107.148.223.220:48918/5ff3ff0b000d0f4b1746d5c81c39f875
+RHK31,mitv://107.148.223.220:48918/5ff3fe8600050d331744cc339188edfe
+RHK32,mitv://107.148.223.220:48918/5ff3ff0b000c38dd1746d591da7064a7
+VIUTU,mitv://107.148.223.220:48918/5ff3ff0b000b64c31746d55b9b60644e
+VIUTU_6,mitv://107.148.223.220:48918/5ff3ff0b000b1edd1746d549edb75a88
+无线财经资讯台,mitv://107.148.223.220:48918/5ff3ff060006185a1746c0785bbd8153
+香港开电视,mitv://107.148.223.220:48918/5ff3fe8600033ffe1744cbbd1e260878
+$c_startp8$c_end
+翡翠臺（備）,p8p://0198.02686.cc:16871/5f378d9b0003c2e4417a53bb22d95282.ts
+無線新聞（備）,p8p://0198.02686.cc:16871/5d1a69dc000d64b611be7bef5757286e.ts
+明珠臺,p8p://0198.02686.cc:16871/5d1a69de0005348e11be81a666c79a56.ts
+VIUTV(備),p8p://0198.02686.cc:16871/5f2cb706000ed2b7172420872f151703.ts
+J2,p8p://0198.02686.cc:16871/5d1a6990000c457811bd52c53e48f6b9.ts
+無線財經,p8p://0198.02686.cc:16871/5f4868cf0006854322c319ae9929dd1d.ts
+TVB星河（備）,p8p://0198.02686.cc:16871/5d1a69940005adb211bd60b57a4af31b.ts
+RTHK31,p8p://0198.02686.cc:16871/5d495caf000f16ce956b79188dfc18de.ts
+now新闻,p8p://0198.02686.cc:16871/5e565c070000cb6f2d78cad5c040fa7b.ts
+now直播（備）,p8p://0198.02686.cc:16871/5f2cb8a50005cce1172a735005454a58.ts
+有線18（備）,p8p://0198.02686.cc:16871/5f2cc1110005f3a7174b593a4c9a9daf.ts
+有線娛樂（備）,p8p://0198.02686.cc:16871/5f2cc18d0002ad29174d3cc37573600e.ts
+有線新聞,p8p://0198.02686.cc:16871/5e021549000d8ec4e44477e9f2ec6aad.ts
+動物星球（備）,p8p://0198.02686.cc:16871/5d1a69da000a2acf11be734ba3f44eda.ts
+TVBS新聞,p8p://0198.02686.cc:16871/5db05ca40003699da50b30c835589bf5.ts
+寰宇新聞台（備）,p8p://0198.02686.cc:16871/5f37f9150000be1a431e27852b683e83.ts
+$c_start央卫蓝光$c_end
+CCTV1 8M1080,http://39.134.198.8:6610/yst.live.scmobile.com/otvzte.scmcc.com.cNF:8080/ysten-business/live/cctv-1/index.m3u8?IAS
+CCTV2 8M1080,http://39.134.198.8:6610/yst.live.scmobile.com/otvzte.scmcc.com.cNF:8080/ysten-business/live/cctv-2/index.m3u8?IAS
+CCTV3 8M1080,http://39.134.198.8:6610/yst.live.scmobile.com/otvzte.scmcc.com.cNF:8080/ysten-business/live/cctv-3/index.m3u8?IAS
+CCTV4 8M1080,http://39.134.198.8:6610/yst.live.scmobile.com/otvzte.scmcc.com.cNF:8080/ysten-business/live/cctv-4/index.m3u8?IAS
+CCTV5 8M1080,http://39.134.198.8:6610/yst.live.scmobile.com/otvzte.scmcc.com.cNF:8080/ysten-business/live/cctv-5/index.m3u8?IAS
+CCTV5+ 8M1080,http://39.134.198.8:6610/yst.live.scmobile.com/otvzte.scmcc.com.cNF:8080/ysten-business/live/hdcctv05plus/index.m3u8?IAS
+CCTV6 8M1080,http://39.134.198.8:6610/yst.live.scmobile.com/otvzte.scmcc.com.cNF:8080/ysten-business/live/cctv-6/index.m3u8?IAS
+CCTV7 8M1080,http://39.134.198.8:6610/yst.live.scmobile.com/otvzte.scmcc.com.cNF:8080/ysten-business/live/cctv-7/index.m3u8?IAS
+CCTV8 8M1080,http://39.134.198.8:6610/yst.live.scmobile.com/otvzte.scmcc.com.cNF:8080/ysten-business/live/cctv-8/index.m3u8?IAS
+CCTV9 8M1080,http://39.134.198.8:6610/yst.live.scmobile.com/otvzte.scmcc.com.cNF:8080/ysten-business/live/cctv-news/index.m3u8?IAS
+CCTV10 8M1080,http://39.134.198.8:6610/yst.live.scmobile.com/otvzte.scmcc.com.cNF:8080/ysten-business/live/cctv-10/index.m3u8?IAS
+CCTV11 8M1080,http://39.134.198.8:6610/yst.live.scmobile.com/otvzte.scmcc.com.cNF:8080/ysten-business/live/cctv-11/index.m3u8?IAS
+CCTV12 8M1080,http://39.134.198.8:6610/yst.live.scmobile.com/otvzte.scmcc.com.cNF:8080/ysten-business/live/cctv-12/index.m3u8?IAS
+CCTV13 8M1080,http://39.134.198.8:6610/yst.live.scmobile.com/otvzte.scmcc.com.cNF:8080/ysten-business/live/cctv-13/index.m3u8?IAS
+CCTV14 8M1080,http://39.134.198.8:6610/yst.live.scmobile.com/otvzte.scmcc.com.cNF:8080/ysten-business/live/cctv-14/index.m3u8?IAS
+CCTV15 8M1080,http://39.134.198.8:6610/yst.live.scmobile.com/otvzte.scmcc.com.cNF:8080/ysten-business/live/cctv-15/index.m3u8?IAS
+CCTV17 8M1080,http://39.134.198.8:6610/yst.live.scmobile.com/otvzte.scmcc.com.cNF:8080/ysten-business/live/cctv-17/index.m3u8?IAS
+中国教育1 8M1080,http://39.134.198.8:6610/yst.live.scmobile.com/otvzte.scmcc.com.cNF:8080/ysten-business/live/jiaoyutv/index.m3u8?IAS
+东南卫视 8M1080,http://39.134.198.8:6610/yst.live.scmobile.com/otvzte.scmcc.com.cNF:8080/ysten-business/live/dongnanstv/index.m3u8?IAS
+东方卫视 8M1080,http://39.134.198.8:6610/yst.live.scmobile.com/otvzte.scmcc.com.cNF:8080/ysten-business/live/dongfangstv/index.m3u8?IAS
+北京卫视 8M1080,http://39.134.198.8:6610/yst.live.scmobile.com/otvzte.scmcc.com.cNF:8080/ysten-business/live/beijingstv/index.m3u8?IAS
+吉林卫视 8M1080,http://39.134.198.8:6610/yst.live.scmobile.com/otvzte.scmcc.com.cNF:8080/ysten-business/live/jilinstv/index.m3u8?IAS
+四川卫视 8M1080,http://39.134.198.8:6610/yst.live.scmobile.com/otvzte.scmcc.com.cNF:8080/ysten-business/live/sichuanstv/index.m3u8?IAS
+天津卫视 8M1080,http://39.134.198.8:6610/yst.live.scmobile.com/otvzte.scmcc.com.cNF:8080/ysten-business/live/tianjinstv/index.m3u8?IAS
+安徽卫视 8M1080,http://39.134.198.8:6610/yst.live.scmobile.com/otvzte.scmcc.com.cNF:8080/ysten-business/live/anhuistv/index.m3u8?IAS
+山东卫视 8M1080,http://39.134.198.8:6610/yst.live.scmobile.com/otvzte.scmcc.com.cNF:8080/ysten-business/live/shandongstv/index.m3u8?IAS
+广东卫视 8M1080,http://39.134.198.8:6610/yst.live.scmobile.com/otvzte.scmcc.com.cNF:8080/ysten-business/live/guangdongstv/index.m3u8?IAS
+江苏卫视 8M1080,http://39.134.198.8:6610/yst.live.scmobile.com/otvzte.scmcc.com.cNF:8080/ysten-business/live/jiangsustv/index.m3u8?IAS
+河北卫视 8M1080,http://39.134.198.8:6610/yst.live.scmobile.com/otvzte.scmcc.com.cNF:8080/ysten-business/live/hebeistv/index.m3u8?IAS
+河南卫视 8M1080,http://39.134.198.8:6610/yst.live.scmobile.com/otvzte.scmcc.com.cNF:8080/ysten-business/live/henanstv/index.m3u8?IAS
+浙江卫视 8M1080,http://39.134.198.8:6610/yst.live.scmobile.com/otvzte.scmcc.com.cNF:8080/ysten-business/live/zhejiangstv/index.m3u8?IAS
+湖北卫视 8M1080,http://39.134.198.8:6610/yst.live.scmobile.com/otvzte.scmcc.com.cNF:8080/ysten-business/live/hubeistv/index.m3u8?IAS
+湖南卫视 8M1080,http://39.134.198.8:6610/yst.live.scmobile.com/otvzte.scmcc.com.cNF:8080/ysten-business/live/hunanstv/index.m3u8?IAS
+贵州卫视 8M1080,http://39.134.198.8:6610/yst.live.scmobile.com/otvzte.scmcc.com.cNF:8080/ysten-business/live/guizhoustv/index.m3u8?IAS
+辽宁卫视 8M1080,http://39.134.198.8:6610/yst.live.scmobile.com/otvzte.scmcc.com.cNF:8080/ysten-business/live/liaoningstv/index.m3u8?IAS
+重庆卫视 8M1080,http://39.134.198.8:6610/yst.live.scmobile.com/otvzte.scmcc.com.cNF:8080/ysten-business/live/chongqingstv/index.m3u8?IAS
+黑龙江卫视 8M1080,http://39.134.198.8:6610/yst.live.scmobile.com/otvzte.scmcc.com.cNF:8080/ysten-business/live/hljtv1/index.m3u8?IAS
