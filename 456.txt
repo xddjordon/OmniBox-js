@@ -214,8 +214,9 @@ $c_start香港台湾$c_end
 凤凰香港,http://223.110.245.136/PLTV/3/224/3221226975/index.m3u8?icpid=88888888&from=0&hms_devid=3804#http://183.207.249.35/PLTV/3/224/3221226975/index.m3u8#http://bzweb.gq/tv/dl/fhshow.php?id=3
 凤凰中文HD,http://ott.js.chinamobile.com/PLTV/3/224/3221226922/index.m3u8#http://39.134.176.157/PLTV/88888888/224/3221226368/index.m3u8
 凤凰咨询HD,http://ott.js.chinamobile.com/PLTV/3/224/3221226923/index.m3u8
-凤凰资讯蓝光2,http://183.207.248.13:80/PLTV/3/224/3221226923/index.m3u8
-凤凰中文蓝光1,http://183.207.248.13:80/PLTV/3/224/3221226922/index.m3u8
+凤凰中文 HD,http://221.179.217.9/PLTV/88888888/224/3221225942/1.m3u8
+凤凰中文 HD2,http://221.179.217.9/PLTV/88888888/224/3221225948/1.m3u8
+凤凰资讯 HD,http://221.179.217.9/PLTV/88888888/224/3221225949/1.m3u8
 有线新闻,http://live-hwcdn.utvlive.top:80/live/fe19cd44717842fea90503d10aa7bab9/543b4d76d8614cf49194abe9db521736-1.m3u8
 无线新闻3,http://tv.sason.xyz/proxy/tvb.php?id=xw
 澳亚卫视,http://mastvnet-hwcdn.utvlive.top/4rlff1m/1024/live.m3u8 
