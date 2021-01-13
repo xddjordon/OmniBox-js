@@ -53,9 +53,8 @@ MTV,http://116.199.5.51:8114/00000000/2e368e04c76446bc9d30ca7a9f934dae/index.m3u
 广东综艺,http://www.dszbdq.cn/play/gd.php?id=166
 广东南方卫视卫星,http://183.207.248.71/gitv/live1/G_NANFANG/G_NANFANG
 佛山戏曲,http://szlive.grtn.cn/lnxq/sd/live.m3u8
-广州综合,http://live.gxroad.com/dft/grz.php?m=1c7380001466ced077f6741b953eab9b3913ba681b8e519b4af8db0cef0dd3e3&id=gzzh
-广州新闻,http://live.gxroad.com/dft/grz.php?m=1c7380001466ced077f6741b953eab9b3913ba681b8e519b4af8db0cef0dd3e3&id=gzxw
-广州竞赛,http://live.gxroad.com/dft/grz.php?m=1c7380001466ced077f6741b953eab9b3913ba681b8e519b4af8db0cef0dd3e3&id=gzjs
+广州综合,https://aplays.gztv.com/sec/zhonghes.m3u8
+广州新闻,https://aplays.gztv.com/sec/xinwen.m3u8
 港台,#genre#
 凤凰香港,https://live-wxxcx.mtq.tvmmedia.cn/weixin/live_PhoenixHKHD.m3u8
 凤凰中文HD,http://112.50.243.8/PLTV/88888888/224/3221225900/1.m3u8
