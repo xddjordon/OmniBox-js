@@ -27,6 +27,8 @@ $c_start本地$c_end
 广东影视,http://106.53.212.251/daili/gztv.php?id=tvs4
 广东卫视,http://106.53.212.251/daili/gztv.php?id=gdws
 广东体育,http://106.53.212.251/daili/gztv.php?id=typd
+广州综合,https://aplays.gztv.com/sec/zhonghes.m3u8
+广州新闻,https://aplays.gztv.com/sec/xinwen.m3u8
 $c_start爱奇艺$c_end
 爱奇艺_收视冠军,http://baiducdncmn-gd.inter.ptqy.gitv.tv/tslive/c16_lb_shoushiguanjun_720p_t5/c16_lb_shoushiguanjun_720p_t5.m3u8 
 爱奇艺_经典港片,http://120.233.49.41/r/baiducdncmn-gd.inter.ptqy.gitv.tv/tslive/c18_lb_jingdianguangpian_720p_t5/c18_lb_jingdianguangpian_720p_t5.m3u8 
