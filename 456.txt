@@ -272,3 +272,14 @@ CCTV17 8M1080,http://39.134.198.8:6610/yst.live.scmobile.com/otvzte.scmcc.com.cN
 辽宁卫视 8M1080,http://39.134.198.8:6610/yst.live.scmobile.com/otvzte.scmcc.com.cNF:8080/ysten-business/live/liaoningstv/index.m3u8?IAS
 重庆卫视 8M1080,http://39.134.198.8:6610/yst.live.scmobile.com/otvzte.scmcc.com.cNF:8080/ysten-business/live/chongqingstv/index.m3u8?IAS
 黑龙江卫视 8M1080,http://39.134.198.8:6610/yst.live.scmobile.com/otvzte.scmcc.com.cNF:8080/ysten-business/live/hljtv1/index.m3u8?IAS
+TVB星河台,hdp2p://705$VIP
+高清无线财经台,hdp2p://700$VIP
+高清无线新闻台,hdp2p://702$VIP
+高清卫视音乐,hdp2p://741$VIP
+高清Fox 电影台,hdp2p://797$VIP
+高清公视,hdp2p://885$VIP
+高清公视2,hdp2p://886$VIP
+高清民视,hdp2p://879$VIP
+高清中视,hdp2p://877$VIP
+高清华视,hdp2p://883$VIP
+高清台视,hdp2p://873$VIP
