@@ -168,11 +168,12 @@ CETV4,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226225/1.m3u8
 广东新闻HD,http://www.22803189.xyz:8001/rtp/239.77.0.4:5146
 广东珠江HD,http://www.22803189.xyz:8001/rtp/239.77.0.01:5146#http://www.22803189.xyz:8001/rtp/239.77.0.114:5146
 广东珠江标清,http://www.22803189.xyz:8001/rtp/239.77.0.3:5146
-广州综合ᴴᴰ,http://113.100.72.131:8899/udp/239.253.43.71:5146
-广州新闻ᴴᴰ,http://113.100.72.131:8899/udp/239.253.43.72:5146
-广州影视ᴴᴰ,http://113.100.72.131:8899/udp/239.253.43.73:5146
-广州法治ᴴᴰ,http://113.100.72.131:8899/udp/239.253.43.74:5146
-广州竞赛ᴴᴰ,http://113.100.72.131:8899/udp/239.253.43.75:5146
+广州综合,http://jx.48tv.cn/tv/gztv2023.php?id=zhonghe
+广州新闻,http://jx.48tv.cn/tv/gztv2023.php?id=xinwen
+广州影视,http://jx.48tv.cn/tv/gztv2023.php?id=yingshi
+广州法制,http://jx.48tv.cn/tv/gztv2023.php?id=fazhi
+广州竞赛,http://jx.48tv.cn/tv/gztv2023.php?id=jingsai
+广州南国都市4K 1080P,http://jx.48tv.cn/tv/gztv2023.php?id=shenghuo
 广州综合频道,http://player.200877926.top/1691/gd/gztvm3u8.php?id=gzzh
 广州影视频道,http://player.200877926.top/1691/gd/gztvm3u8.php?id=gzys
 广州新闻频道,http://player.200877926.top/1691/gd/gztvm3u8.php?id=gzxw
