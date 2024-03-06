@@ -572,20 +572,6 @@ HOY国际,http://170.178.177.98:27347/livehttpplay?channel_id=30037
 星空卫视,http://line.premiumpowers.net/play/live.php?mac=00:1A:79:73:45:10&extension=ts&stream=683118
 星空卫视,http://cdn.jdshipin.com:8880/gd电报专属勿外传231216.php?id=xkws
 油管地波代理,#genre#
-翡翠台,http://hksc.vnetidc.hk:61281/bysid/1
-ViuTVsix,http://hksc.vnetidc.hk:61281/bysid/96
-ViuTV,http://hksc.vnetidc.hk:61281/bysid/99
-明珠台,http://hksc.vnetidc.hk:61282/bysid/2
-J2台,http://hksc.vnetidc.hk:61282/bysid/82
-無綫新聞台,http://hksc.vnetidc.hk:61282/bysid/83
-無綫財經 體育 資訊台,http://hksc.vnetidc.hk:61282/bysid/85
-HOY 國際財經台,http://hksc.vnetidc.hk:61283/bysid/76
-HOY TV,http://hksc.vnetidc.hk:61283/bysid/77
-HOY 資訊台,http://hksc.vnetidc.hk:61283/bysid/78
-港電視 31,http://hksc.vnetidc.hk:61284/bysid/31
-港電視 32,http://hksc.vnetidc.hk:61284/bysid/32
-明珠台,http://home.starz.top:8111/bysid/2
-J2,http://home.starz.top:8111/bysid/82
 无线新闻台,http://home.starz.top:8111/bysid/83
 无线财经体育资讯台,http://home.starz.top:8111/bysid/85
 中天新聞,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV28.m3u8
@@ -1074,3 +1060,29 @@ TVB 亚洲武侠台,http://v2h.jdshipin.com/asia_action/asia_action.stream/chunk
 翡翠台,http://v2h.jdshipin.com/jade/jade.stream/chunklist.m3u8
 娱乐新闻台,http://v2h.jdshipin.com/enew/enew.stream/chunklist.m3u8
 直播台,http://v2h.jdshipin.com/liveshow/liveshow.stream/chunklist.m3u8
+安博,#genre#
+翡翠台,https://z88.ubtvfans.com/live/rx1/390/207eb167765508c920915d1ce02433f0/index.m3u8
+翡翠台,https://z88.ubtvfans.com/live/rx1/30/fb664922e2e0f516cde26b1d27a01331/index.m3u8
+明珠台,https://z88.ubtvfans.com/live/rx1/2437/43f3e7d06eeb53f3057cb2780fd11a50/index.m3u8
+明珠台,https://z88.ubtvfans.com/live/rx1/2437/60f6d630f969e14ada0c4ff4e424733e/index.m3u8
+无线新闻,https://z88.ubtvfans.com/live/rx1/45/006ff8207bf75d845e70fa88925fa6e3/index.m3u8
+HOY资讯台,https://z88.ubtvfans.com/live/rx1/395/2afff7b9574d72ee839084fcdde78ff7/index.m3u8
+Viutv,https://z88.ubtvfans.com/live/rx1/2334/fba30fd4af785fb0451bcccfdf475e79/index.m3u8
+Viutv,https://z88.ubtvfans.com/live/rx1/72/67ad6810b074a91c73426c59e36738d6/index.m3u8
+TVB 财经,https://z88.ubtvfans.com/live/rx1/393/2ab98535a19d87448969f590b141d15b/index.m3u8
+TVB 直播,https://z88.ubtvfans.com/live/rx1/2743/4f144d9eee874c8d70c168c4b0c4b8d5/index.m3u8
+NOW新闻,https://z88.ubtvfans.com/live/rx3/1246/9368c3093c58aa8b9de729b09b3a03e3/index.m3u8
+星空卫视,https://z88.ubtvfans.com/live/rx1/56/58a02d1ccbf9a135d9f58c4ad3ce6e04/index.m3u8
+港台31,https://z88.ubtvfans.com/live/rx1/353/5012273951b1fa2f58322e047b5cad8e/index.m3u8
+港台32,https://z88.ubtvfans.com/live/rx1/397/f342385d2bec6e54b6edd5c18597c39e/index.m3u8
+HKIBC,https://z88.ubtvfans.com/live/rx1/354/e2ebb99d1a004b25246d5311e7a0c278/index.m3u8
+HOY,https://z88.ubtvfans.com/live/rx1/401/2ab2599cd56cdf8db12d3cbd9fc24006/index.m3u8
+VB粤语,https://z88.ubtvfans.com/live/rx1/1589/f69ec211e7b1001aba0bab74ae0b038f/index.m3u8
+TVB功夫,https://z88.ubtvfans.com/live/rx1/168/83b003eeef5ee14257bc64c8a32eb617/index.m3u8
+亚梅卫视,https://z88.ubtvfans.com/live/rx3/8/77623fd8579d781dec56a03cfcaad0d5/index.m3u8
+TVB1,https://z88.ubtvfans.com/live/rx3/1242/eeea21dcadba59e9cf76774d26343f65/index.m3u8
+TVBDRAMA,https://z88.ubtvfans.com/live/rx3/1243/c58aa488dfca9fea0dd03d144945d918/index.m3u8
+TVBJ1,https://z88.ubtvfans.com/live/rx3/1244/8143b9a14c380ff86751516f49c4d815/index.m3u8
+TVBE,https://z88.ubtvfans.com/live/rx3/1245/32fad5843f9d9c3cb685bae826856acf/index.m3u8
+TVB星河,https://z88.ubtvfans.com/live/rx4/1079/5c3f0a081da1a530f171486f6931c93a/index.m3u8
+TVB经典,https://z88.ubtvfans.com/live/rx3/1083/3f1033b4dc8bef46e6a2482a701130b4/index.m3u8
