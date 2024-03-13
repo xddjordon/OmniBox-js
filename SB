@@ -570,7 +570,7 @@ CCTV-4K（廣電 IPv6）,http://iptv.hiper25.com:58080/CCTV-4K/index.m3u8
 广东体育,http://170.178.177.98:27347/livehttpplay?channel_id=30031
 VIU6,http://170.178.177.98:27347/livehttpplay?channel_id=30033
 HOY国际,http://170.178.177.98:27347/livehttpplay?channel_id=30037
-凤凰资讯HD,http://livetv.skycf.eu.org/live.m3u8?c=2
+凤凰资讯H,http://livetv.skycf.eu.org/live.m3u8?c=2
 凤凰中文HD,http://124.230.56.113:55555/udp/239.76.246.7:1234
 四川凤凰中文,http://222.212.14.64:55555/udp/239.93.0.118:2191
 四川凤凰资讯,http://222.212.14.64:55555/udp/239.93.0.162:2192
