@@ -578,8 +578,8 @@ CCTV-4K（廣電 IPv6）,https://iptv.hiper25.com/CCTV-4K/video.m3u8
 广东珠江台,http://170.178.177.98:27347/livehttpplay?channel_id=20144
 VIU6,http://170.178.177.98:27347/livehttpplay?channel_id=30033
 HOY国际,http://170.178.177.98:27347/livehttpplay?channel_id=30037
-凤凰中文[1280*720],http://1.62.64.252/1.v.smtcdns.net/qctv.fengshows.cn/live/0701pcc72.flv
-凤凰资讯[1280*720],http://1.62.64.252/1.v.smtcdns.net/qctv.fengshows.cn/live/0701pin72.flv
+凤凰中文,http://1.62.64.252/1.v.smtcdns.net/qctv.fengshows.cn/live/0701pcc72.flv
+凤凰资讯,http://1.62.64.252/1.v.smtcdns.net/qctv.fengshows.cn/live/0701pin72.flv
 凤凰资讯H,https://hls.dfkj.work/channel/267ef077/index.m3u8?q=1ae3302c21ef931aec1fb25b010750b7
 凤凰香港,http://50.7.238.114:8278/hkphoenix_twn/playlist.m3u8?tid=MD0D2495250724952507&ct=19249&tsum=b1c0a577a7f4aaa9af143d124ba24a40
 求索记录,http://[2409:8087:7001:20:1000::95]:6610/000000001000/6000000002000032052/index.m3u8?channel-id=wasusyt&Contentid=6000000002000032052&livemode=1&stbId=3
@@ -598,9 +598,9 @@ inew,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV01.m3u8
 新闻+,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV32.m3u8
 TVBS,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV35.m3u8
 TVBS新闻台,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV31.m3u8
-香港国际财经,https://hoytv-live-stream.hoy.tv/ch76/index-fhd.m3u8
+香港财经,https://hoytv-live-stream.hoy.tv/ch76/index-fhd.m3u8
 HOY TV,https://hoytv-live-stream.hoy.tv/ch77/index-fhd.m3u8
-HOY 资讯台,https://hoytv-live-stream.hoy.tv/ch78/index-fhd.m3u8
+HOY,https://hoytv-live-stream.hoy.tv/ch78/index-fhd.m3u8
 斗鱼轮播,#genre#
 原始技术·澳洲小哥徒手建造,http://103.239.245.89:7885/huya/20985807
 粤语港剧,http://diyp.112114.xyz/douyu/7919720
