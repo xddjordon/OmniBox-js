@@ -505,54 +505,69 @@ CHC高清电影,http://47.243.40.82/gd.php?id=CHCHD_7000
 求索生活,http://47.243.40.82/gd.php?id=1612
 魅力足球,http://47.243.40.82/gd.php?id=meiliyinyueHD_7000
 澳门澳视,http://47.243.40.82/gd.php?id=1352_4500
-广东移动,#genre#
-广东珠江,http://113.93.53.88:5555/udp/239.77.0.3:5146
-广东珠江,http://113.93.53.88:5555/udp/239.77.1.94:5146
-广东珠江高清,http://113.93.53.88:5555/udp/239.77.0.1:5146
-广东珠江超清,http://113.93.53.88:5555/udp/239.77.0.114:5146
-广东新闻,http://113.93.53.88:5555/udp/239.77.0.4:5146
-广东新闻高清,http://113.93.53.88:5555/udp/239.77.0.173:5146
-广东公共,http://113.93.53.88:5555/udp/239.77.0.5:5146
-广东公共高清,http://113.93.53.88:5555/udp/239.77.0.225:5146
-广东体育,http://113.93.53.88:5555/udp/239.77.0.6:5146
-广东体育,http://113.93.53.88:5555/udp/239.77.1.97:5146
-广东体育高清,http://113.93.53.88:5555/udp/239.77.0.112:5146
-广东体育超清,http://113.93.53.88:5555/udp/239.77.0.168:5146
-南方卫视,http://113.93.53.88:5555/udp/239.77.0.9:5146
-南方卫视高清,http://113.93.53.88:5555/udp/239.77.0.215:5146
-南方卫视,http://113.93.53.88:5555/udp/239.77.1.12:5146
-广东影视,http://113.93.53.88:5555/udp/239.77.0.11:5146
-广东影视高清,http://113.93.53.88:5555/udp/239.77.0.217:5146
-岭南戏曲,http://113.93.53.88:5555/udp/239.77.0.16:5146
-广东移动,http://113.93.53.88:5555/udp/239.77.0.20:5146
-广州综合,http://113.93.53.88:5555/udp/239.253.43.66:5146
-广州综合高清,http://113.93.53.88:5555/udp/239.253.43.71:5146
-广州新闻,http://113.93.53.88:5555/udp/239.253.43.67:5146
-广州新闻高清,http://113.93.53.88:5555/udp/239.253.43.72:5146
-广州影视,http://113.93.53.88:5555/udp/239.253.43.68:5146
-广州影视高清,http://113.93.53.88:5555/udp/239.253.43.73:5146
-广州法治,http://113.93.53.88:5555/udp/239.253.43.69:5146
-广州法治高清,http://113.93.53.88:5555/udp/239.253.43.74:5146
-广州竞赛,http://113.93.53.88:5555/udp/239.253.43.70:5146
-广州竞赛高清,http://113.93.53.88:5555/udp/239.253.43.75:5146
-翡翠台HD,https://gudou-ott.hiper25.com/live/1350_4500.m3u8
-明珠台HD,https://gudou-ott.hiper25.com/live/1351_4500.m3u8
-翡翠台（廣電 v4）,https://ipv4-iptv.hiper25.com/TVB/index.m3u8
+广东组播,#genre#
+广东房产,http://mywlkj.ddns.net:754/tv/dgdxzb.php?id=8 
+广东国际,http://mywlkj.ddns.net:754/tv/dgdxzb.php?id=9 
+广东民生,http://mywlkj.ddns.net:754/tv/dgdxzb.php?id=10 
+广东少儿,http://mywlkj.ddns.net:754/tv/dgdxzb.php?id=11 
+广东体育,http://mywlkj.ddns.net:754/tv/dgdxzb.php?id=12 
+广东新闻,http://mywlkj.ddns.net:754/tv/dgdxzb.php?id=13 
+广东移动,http://mywlkj.ddns.net:754/tv/dgdxzb.php?id=14 
+广东影视,http://mywlkj.ddns.net:754/tv/dgdxzb.php?id=15 
+广东珠江,http://mywlkj.ddns.net:754/tv/dgdxzb.php?id=16 
+广东综艺,http://mywlkj.ddns.net:754/tv/dgdxzb.php?id=17 
+广州法治,http://mywlkj.ddns.net:754/tv/dgdxzb.php?id=18 
+广州竞赛,http://mywlkj.ddns.net:754/tv/dgdxzb.php?id=19 
+广州竞赛,http://mywlkj.ddns.net:754/tv/dgdxzb.php?id=20 
+广州新闻,http://mywlkj.ddns.net:754/tv/dgdxzb.php?id=21 
+广州影视,http://mywlkj.ddns.net:754/tv/dgdxzb.php?id=22 
+广州综合,http://mywlkj.ddns.net:754/tv/dgdxzb.php?id=23
+广东广州广电,#genre# 
+CCTV-1综合,http://mywlkj.ddns.net:754/tv/gdgzgd.php?id=1 
+CCTV-2财经,http://mywlkj.ddns.net:754/tv/gdgzgd.php?id=2 
+CCTV-3综艺,http://mywlkj.ddns.net:754/tv/gdgzgd.php?id=3 
+CCTV-4中文国际,http://mywlkj.ddns.net:754/tv/gdgzgd.php?id=4 
+CCTV-5体育,http://mywlkj.ddns.net:754/tv/gdgzgd.php?id=5 
+CCTV-6电影,http://mywlkj.ddns.net:754/tv/gdgzgd.php?id=6 
+CCTV-7国防军事,http://mywlkj.ddns.net:754/tv/gdgzgd.php?id=7 
+CCTV-8电视剧,http://mywlkj.ddns.net:754/tv/gdgzgd.php?id=8 
+CCTV-9纪录,http://mywlkj.ddns.net:754/tv/gdgzgd.php?id=9 
+CCTV-10科教,http://mywlkj.ddns.net:754/tv/gdgzgd.php?id=10 
+CCTV-11戏曲,http://mywlkj.ddns.net:754/tv/gdgzgd.php?id=11 
+CCTV-12社会与法,http://mywlkj.ddns.net:754/tv/gdgzgd.php?id=12 
+CCTV-13新闻,http://mywlkj.ddns.net:754/tv/gdgzgd.php?id=13
+CCTV-14少儿,http://mywlkj.ddns.net:754/tv/gdgzgd.php?id=14 
+CCTV-15音乐,http://mywlkj.ddns.net:754/tv/gdgzgd.php?id=15 
+CCTV-16奥林匹克,http://mywlkj.ddns.net:754/tv/gdgzgd.php?id=16 
+CCTV-17农业农村,http://mywlkj.ddns.net:754/tv/gdgzgd.php?id=17 
+CCTV-5+体育,http://mywlkj.ddns.net:754/tv/gdgzgd.php?id=18 
+广东卫视,http://mywlkj.ddns.net:754/tv/gdgzgd.php?id=19 
+深圳卫视,http://mywlkj.ddns.net:754/tv/gdgzgd.php?id=20 
+湖南卫视,http://mywlkj.ddns.net:754/tv/gdgzgd.php?id=21 
+安徽卫视,http://mywlkj.ddns.net:754/tv/gdgzgd.php?id=22 
+浙江卫视,http://mywlkj.ddns.net:754/tv/gdgzgd.php?id=23 
+江苏卫视,http://mywlkj.ddns.net:754/tv/gdgzgd.php?id=24 
+北京卫视,http://mywlkj.ddns.net:754/tv/gdgzgd.php?id=25 
+东方卫视,http://mywlkj.ddns.net:754/tv/gdgzgd.php?id=26 
+翡翠台,http://mywlkj.ddns.net:754/tv/gdgzgd.php?id=47 
+明珠台,http://mywlkj.ddns.net:754/tv/gdgzgd.php?id=48 
+星空卫视,http://mywlkj.ddns.net:754/tv/gdgzgd.php?id=49 
+凤凰中文,http://mywlkj.ddns.net:754/tv/gdgzgd.php?id=50 
+澳亚卫视,http://mywlkj.ddns.net:754/tv/gdgzgd.php?id=51
+广东珠江,http://mywlkj.ddns.net:754/tv/gdgzgd.php?id=52 
+广东民生,http://mywlkj.ddns.net:754/tv/gdgzgd.php?id=53
+广东新闻,http://mywlkj.ddns.net:754/tv/gdgzgd.php?id=54 
+广东体育,http://mywlkj.ddns.net:754/tv/gdgzgd.php?id=55 
+广东影视,http://mywlkj.ddns.net:754/tv/gdgzgd.php?id=56 
+广东少儿,http://mywlkj.ddns.net:754/tv/gdgzgd.php?id=57 
+广州法治,http://mywlkj.ddns.net:754/tv/gdgzgd.php?id=58 
+广州竞赛,http://mywlkj.ddns.net:754/tv/gdgzgd.php?id=59 
+广州新闻,http://mywlkj.ddns.net:754/tv/gdgzgd.php?id=60 
+广州影视,http://mywlkj.ddns.net:754/tv/gdgzgd.php?id=61 
+岭南戏曲,http://mywlkj.ddns.net:754/tv/gdgzgd.php?id=66
 翡翠台（廣電 IPv6）,https://iptv.hiper25.com/TVB/video.m3u8
 明珠台（廣電 IPv6）,https://iptv.hiper25.com/Pearl/video.m3u8
 澳門澳視（廣電 IPv6）,https://iptv.hiper25.com/TDM/video.m3u8
-廣東衛視（廣電 IPv6）,https://iptv.hiper25.com/gdws/video.m3u8
-廣東珠江（廣電 IPv6）,https://iptv.hiper25.com/gdzj/video.m3u8
-廣東體育（廣電 IPv6）,https://iptv.hiper25.com/gdty/video.m3u8
-廣東民生（廣電 IPv6）,https://iptv.hiper25.com/gdms/video.m3u8
-廣東經濟科教（廣電 IPv6）,https://iptv.hiper25.com/gdjjkj/video.m3u8
-大灣區衛視（廣電 IPv6）,https://iptv.hiper25.com/dwq/video.m3u8
-CCTV-4K（廣電 IPv6）,https://iptv.hiper25.com/CCTV-4K/video.m3u8
-廣東影視（廣電 IPv6）,http://iptv.hiper25.com:42487gdyingshi/video.m3u8?token=1710447330
-岭南戏曲（廣電 IPv6）,http://iptv.hiper25.com:42487/lingnanxiqu/video.m3u8?token=1710447330
-廣州綜合（廣電 IPv6）,http://iptv.hiper25.com:42487/guangzhouzonghe/video.m3u8?token=1710447330
-廣州新聞（廣電 IPv6）,http://iptv.hiper25.com:42487/guangzhouxinwen/video.m3u8?token=1710447330
-新视觉（廣電 IPv6）,http://iptv.hiper25.com:42487/xinshijue/video.m3u8?token=1710447330
 107,#genre#
 无线新闻台超清,http://170.178.177.98:27347/livehttpplay?channel_id=30024 
 无线新闻台高清,http://170.178.177.98:27347/livehttpplay?channel_id=20123
@@ -1053,9 +1068,14 @@ DiscoveryHD,http://50.7.238.114:8278/discoveryhd_twn/playlist.m3u8?tid=MF6F95609
 港台测试,#genre#
 凤凰资讯,http://112.19.171.156:9999/udp/239.93.0.118:2191
 凤凰卫视,http://112.19.171.156:9999/udp/239.93.0.162:2192
-凤凰香港「IPV6」,http://[2409:8087:2001:20:2800:0:df6e:eb22]:80/ott.mobaibox.com/PLTV/1/224/3221228530/1.m3u8
-凤凰中文「IPV6」,http://[2409:8087:2001:20:2800:0:df6e:eb19]/ott.mobaibox.com/PLTV/3/224/3221228524/index.m3u8
-凤凰资讯「IPV6」,http://[2409:8087:2001:20:2800:0:df6e:eb22]/ott.mobaibox.com/PLTV/3/224/3221228527/index.m3u8
+凤凰中文,http://mywlkj.ddns.net:754/tv/fhzw.m3u8 
+凤凰中文,http://mywlkj.ddns.net:754/tv/fhzw1.m3u8 
+凤凰中文,http://mywlkj.ddns.net:754/tv/fhzw2.m3u8 
+凤凰资讯,http://mywlkj.ddns.net:754/tv/fhzx.m3u8 
+凤凰资讯,http://mywlkj.ddns.net:754/tv/fhzx1.m3u8 
+凤凰资讯,http://mywlkj.ddns.net:754/tv/fhzx2.m3u8 
+凤凰香港,http://mywlkj.ddns.net:754/tv/fhhk.m3u8 
+凤凰香港,http://mywlkj.ddns.net:754/tv/hk.php?id=28 
 求索记录,http://[2409:8087:7001:20:1000::95]:6610/000000001000/6000000002000032052/index.m3u8?channel-id=wasusyt&Contentid=6000000002000032052&livemode=1&stbId=3
 求索动物,http://[2409:8087:7001:20:1000::95]:6610/000000001000/6000000002000010046/index.m3u8?channel-id=wasusyt&Contentid=6000000002000010046&livemode=1&stbId=3
 求索科学,http://[2409:8087:7001:20:1000::95]:6610/000000001000/6000000002000032344/index.m3u8?channel-id=wasusyt&Contentid=6000000002000032344&livemode=1&stbId=3
