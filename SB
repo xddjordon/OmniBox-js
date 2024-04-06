@@ -522,9 +522,9 @@ CHC高清电影,http://47.243.40.82/gd.php?id=CHCHD_7000
 广州影视,http://mywlkj.ddns.net:754/tv/dgdxzb.php?id=22 
 广州综合,http://mywlkj.ddns.net:754/tv/dgdxzb.php?id=23
 广东广州广电,#genre# 
-翡翠台（廣電 IPv6）,https://iptv.hiper25.com/TVB/video.m3u8
-明珠台（廣電 IPv6）,https://iptv.hiper25.com/Pearl/video.m3u8
-澳門澳視（廣電 IPv6）,https://iptv.hiper25.com/TDM/video.m3u8
+翡翠台（IPv6）,https://iptv.hiper25.com/TVB/video.m3u8
+明珠台（IPv6）,https://iptv.hiper25.com/Pearl/video.m3u8
+澳門澳視（IPv6）,https://iptv.hiper25.com/TDM/video.m3u8
 107,#genre#
 无线新闻台超清,http://170.178.177.98:27347/livehttpplay?channel_id=30024 
 无线新闻台高清,http://170.178.177.98:27347/livehttpplay?channel_id=20123
@@ -869,6 +869,9 @@ CHC家庭影院,http://118.254.201.185:8888/udp/239.76.245.241:1234
 咪咕体育71,http://39.135.137.209/000000001000/3000000010000015686/index.m3u8
 咪咕体育72,http://39.135.137.208/000000001000/3000000010000005180/index.m3u8
 香港测试,#genre#
+凤凰中文,http://1.62.64.252/1.v.smtcdns.net/qctv.fengshows.cn/live/0701pcc72.flv
+凤凰资讯,http://1.62.64.252/1.v.smtcdns.net/qctv.fengshows.cn/live/0701pin72.flv
+凤凰香港,http://1.62.64.252/1.v.smtcdns.net/qctv.fengshows.cn/live/0701phk72.flv
 ELEVEN体育1,rtmp://f13h.mine.nu/sat/tv731
 ELEVEN体育2,rtmp://f13h.mine.nu/sat/tv741
 探索,http://61.221.215.25:8800/hls/50/index.m3u8
