@@ -74,7 +74,6 @@ CCTV17,http://mywlkj.ddns.net:754/tv/dl/dl668/bfgd.php?id=204
 延边卫视,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226516/index.m3u8 
 云南卫视,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226444/index.m3u8 
 浙江卫视,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225612/index.m3u8
-
 央视卫视V6,#genre#
 CCTV1(中国IPTV)-7.7M1080,http://[2409:8087:5e00:24::1f]:6060/ZTE_CMS/00000001000000060000000000000131/1.m3u8
 CCTV2-7.7M1080,http://[2409:8087:5e00:24::1f]:6060/ZTE_CMS/00000001000000060000000000000372/1.m3u8
@@ -259,6 +258,7 @@ CGTN记录-7.7M1080,http://[2409:8087:5e00:24::1f]:6060/ZTE_CMS/0000000100000006
 翡翠台（IPv6）,https://iptv.hiper25.com/TVB/video.m3u8
 明珠台（IPv6）,https://iptv.hiper25.com/Pearl/video.m3u8
 澳門澳視（IPv6）,https://iptv.hiper25.com/TDM/video.m3u8
+凤凰中文,http://ax.micaesoft.com/YMitv/YMITV_CN_ifengNEW.m3u8
 107,#genre#
 无线新闻台超清,http://170.178.177.98:27347/livehttpplay?channel_id=30024 
 无线新闻台高清,http://170.178.177.98:27347/livehttpplay?channel_id=20123
