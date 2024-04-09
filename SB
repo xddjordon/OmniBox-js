@@ -1,4 +1,4 @@
-广东移动央视卫视V6,#genre#
+广东移动央视卫视,#genre#
 CCTV1,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226016/index.m3u8 
 CCTV2,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225588/index.m3u8 
 CCTV3,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226021/index.m3u8 
@@ -263,7 +263,7 @@ CGTN记录-7.7M1080,http://[2409:8087:5e00:24::1f]:6060/ZTE_CMS/0000000100000006
 18台,http://221.1.217.6:8191/HK/yx18/hls.m3u8 
 (4线)now爆谷,http://221.1.217.6:8191/HK/nowbaogu/hls.m3u8 
 (4线)now星影,http://221.1.217.6:8191/HK/nowxingying/hls.m3u8 
-(4线)广电翡翠2,http://mywlkj.ddns.net:754/tv/tw.php?id=103 
+(4线)翡翠2,http://mywlkj.ddns.net:754/tv/tw.php?id=103 
 (4线)翡翠,http://mywlkj.ddns.net:754/tv/tw.php?id=104
 凤凰中文,http://ax.micaesoft.com/YMitv/YMITV_CN_ifengNEW.m3u8
 广东珠江高清,http://14.126.29.88:5000/udp/239.77.0.1:5146
