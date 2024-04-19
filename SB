@@ -277,17 +277,6 @@ now星影,http://221.1.217.6:8191/HK/nowxingying/hls.m3u8
 广州新闻,http://mywlkj.ddns.net:754/tv/gdgzdx.php?id=49 
 广州影视,http://mywlkj.ddns.net:754/tv/gdgzdx.php?id=50 
 广州法治,http://mywlkj.ddns.net:754/tv/gdgzdx.php?id=51
-广东体育,https://gudou-ott.hiper25.com/live/1413.m3u8
-广东经济,https://gudou-ott.hiper25.com/live/1422.m3u8
-广东珠江,https://gudou-ott.hiper25.com/live/1437.m3u8
-广东新闻,https://gudou-ott.hiper25.com/live/1454.m3u8
-大湾区卫视,https://gudou-ott.hiper25.com/live/1456.m3u8
-广东少儿,https://gudou-ott.hiper25.com/live/1457.m3u8
-广东影视,https://gudou-ott.hiper25.com/live/1458.m3u8
-岭南戏曲,https://gudou-ott.hiper25.com/live/1460.m3u8
-广州台,https://gudou-ott.hiper25.com/live/1432.m3u8
-广州新闻,https://gudou-ott.hiper25.com/live/1433.m3u8
-新视觉,https://gudou-ott.hiper25.com/live/xinshijuegaoqing.m3u8
 重庆有线,#genre#
 CHC高清电影,http://ygbh.live/cqyx.php?id=chcgq
 CHC动作电影,http://ygbh.live/cqyx.php?id=chcdz
@@ -348,6 +337,7 @@ CCTV风云足球,http://ygbh.live/cqyx.php?id=fyzq
 三沙卫视,http://ygbh.live/cqyx.php?id=ssws
 求索纪录,http://ygbh.live/cqyx.php?id=qsjl
 107,#genre#
+TVB无线新闻台,http://mywlkj.ddns.net:754/tv/gw9d.php?id=25#https://tv.iill.top/tvb/2
 无线新闻台超清,http://170.178.177.98:27347/livehttpplay?channel_id=30024 
 无线新闻台高清,http://170.178.177.98:27347/livehttpplay?channel_id=20123
 凤凰中文,http://170.178.177.98:27347/livehttpplay?channel_id=30014
@@ -610,8 +600,9 @@ CHC家庭影院,http://[2409:8087:4c0a:22:1::11]:6410/170000001115/UmaiCHAN63807
 科幻系列 硬核浪漫,https://tv.315600.xyz/huya/11352895
 体育咪咕新,#genre#
 上海新视觉频道,http://php.jdshipin.com:8880/bst.php?id=xsj
+新视觉高清,http://mywlkj.ddns.net:754/tv/sdyx.php?id=168
 新视觉贵州移动,https://yang-1989.eu.org/PLTV/xsj
-新视觉,https://live.goodiptv.club/api/bestv.php?id=xsjhd8m/8000000
+新视觉,http://mywlkj.ddns.net:754/tv/dl/dl668/bestv.php?id=xsj
 英超4,http://39.134.66.2/PLTV/88888888/224/3221225658/index.m3u8
 英超5,http://39.134.66.2/PLTV/88888888/224/3221225649/index.m3u8
 咪咕体育3,http://39.134.66.2/PLTV/88888888/224/3221225611/index.m3u8
