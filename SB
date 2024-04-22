@@ -365,6 +365,19 @@ TVBS新闻台,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV31.m3u8
 香港财经,https://hoytv-live-stream.hoy.tv/ch76/index-fhd.m3u8
 HOY TV,https://hoytv-live-stream.hoy.tv/ch77/index-fhd.m3u8
 HOY,https://hoytv-live-stream.hoy.tv/ch78/index-fhd.m3u8
+凤凰资讯,http://livetv.skycf.eu.org/live.m3u8?c=2
+中天新闻,http://livetv.skycf.eu.org/live.m3u8?c=7
+中天亚洲,http://livetv.skycf.eu.org/live.m3u8?c=3
+台视新闻,http://livetv.skycf.eu.org/live.m3u8?c=4
+TVBS新闻,http://livetv.skycf.eu.org/live.m3u8?c=5
+中视新闻,http://livetv.skycf.eu.org/live.m3u8?c=6
+公视新闻,http://livetv.skycf.eu.org/live.m3u8?c=8
+东森新闻,http://livetv.skycf.eu.org/live.m3u8?c=9
+镜新闻,http://livetv.skycf.eu.org/live.m3u8?c=10
+民视新闻,http://livetv.skycf.eu.org/live.m3u8?c=11
+三立新闻,http://livetv.skycf.eu.org/live.m3u8?c=12
+华视新闻,http://livetv.skycf.eu.org/live.m3u8?c=13
+东森财经新闻,http://livetv.skycf.eu.org/live.m3u8?c=14
 斗鱼轮播,#genre#
 原始技术·澳洲小哥徒手建造,http://103.239.245.89:7885/huya/20985807
 粤语港剧,http://diyp.112114.xyz/douyu/7919720
@@ -501,9 +514,9 @@ HOY,https://hoytv-live-stream.hoy.tv/ch78/index-fhd.m3u8
 奥斯卡获奖作品,http://epg.112114.xyz/douyu/3811092
 跟着贝尔去冒险,http://epg.112114.xyz/douyu/5464884
 虎牙电影轮播,#genre#
-CHC电影, http://117.9.130.7:50000/udp/225.1.1.215:5002 
-CHC高清电影, http://117.9.130.7:50000/udp/225.1.1.214:5002 
-CHC家庭影院, http://117.9.130.7:50000/udp/225.1.1.213:5002
+家庭影院,http://118.81.205.196:8083/rtp/226.0.2.240:9820
+高清电影,http://118.81.205.196:8083/rtp/226.0.2.93:8004
+动作电影,http://171.117.201.14:8083/rtp/226.0.2.94:8012
 CHC电影,http://[2409:8087:4c0a:22:1::11]:6410/170000001115/UmaiCHAN6380763222d00/index.m3u8?AuthInfo=9kOOdBn7MFF%2F2bWjKgahUTrwI%2B%2BngB0lPRofcD8hTNSXQZMUEnZPBI3Y%2BI8ABE4PJC%2B6OvlZZw5ubC%2FbrIdxFJJY1CcAGU%2BYDDQV9oJ%2FVqQ 
 CHC高清电影,http://[2409:8087:4c0a:22:1::11]:6410/170000001115/UmaiCHAN6380764b172c9/index.m3u8?AuthInfo=9kOOdBn7MFF%2F2bWjKgahUTrwI%2B%2BngB0lPRofcD8hTNS8qWmEGeaUedzcFVVumqf9cm8lJoOcrIZueLbqOJTuoPV%2FwBk6CoHYGFV14SkLW04 
 CHC家庭影院,http://[2409:8087:4c0a:22:1::11]:6410/170000001115/UmaiCHAN63807601b19dd/index.m3u8?AuthInfo=9kOOdBn7MFF%2F2bWjKgahUTrwI%2B%2BngB0lPRofcD8hTNRxu2SqX2RKsLT0S7AyQ8XopIVrD6IJGxdajeuKy4iZqZ4tkZuiEpwSRPszF6PIvg4
