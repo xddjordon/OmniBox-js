@@ -129,6 +129,15 @@ CGTN记录-7.7M1080,http://[2409:8087:5e00:24::1f]:6060/ZTE_CMS/0000000100000006
 广东新闻HD,http://113.103.253.30:9999/udp/239.77.0.4:5146
 广东珠江HD,http://113.103.253.30:9999/udp/239.77.0.114:5146
 广东珠江标清,http://113.103.253.30:9999/udp/239.77.0.3:5146
+广东南方HD,http://stag.superset.tr8.ltd:8888/udp/239.77.0.215:5146
+广东南方HD标清,http://stag.superset.tr8.ltd:8888/udp/239.77.0.9:5146
+广东体育HD,http://stag.superset.tr8.ltd:8888/udp/239.77.0.168:5146
+广东体育标清,http://stag.superset.tr8.ltd:8888/udp/239.77.0.6:5146
+广东公共HD,http://stag.superset.tr8.ltd:8888/udp/239.77.0.225:5146
+广东公共HD标清,http://stag.superset.tr8.ltd:8888/udp/239.77.0.5:5146
+广东新闻HD,http://stag.superset.tr8.ltd:8888/udp/239.77.0.4:5146
+广东珠江HD,http://stag.superset.tr8.ltd:8888/udp/239.77.0.114:5146
+广东珠江标清,http://stag.superset.tr8.ltd:8888/udp/239.77.0.3:5146
 广东新闻HD,http://120.234.49.37:7000/udp/239.21.0.93:3712
 大湾区卫视HD,http://120.234.49.37:7000/udp/239.21.0.84:3676
 广东卫视HD,http://120.234.49.37:7000/udp/239.21.0.85:3680
