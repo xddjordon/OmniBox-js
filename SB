@@ -210,10 +210,7 @@ CGTN记录-7.7M1080,http://[2409:8087:5e00:24::1f]:6060/ZTE_CMS/0000000100000006
 广州影视,https://yang-1989.eu.org/gz/ys
 广州法治,https://yang-1989.eu.org/gz/fz
 广州南国都市,https://yang-1989.eu.org/gz/ngds
-荔枝網嗅探,#genre#
-parse=1
-ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-
+荔枝網,#genre#
 廣東衛視,https://m.gdtv.cn/tvChannelDetail/43
 廣東珠江,https://m.gdtv.cn/tvChannelDetail/44
 廣東新聞,https://m.gdtv.cn/tvChannelDetail/45
