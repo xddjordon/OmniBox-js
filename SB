@@ -343,6 +343,15 @@ inew,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV01.m3u8
 TVBS,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV35.m3u8
 TVBS新闻台,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV31.m3u8
 香港财经,https://hoytv-live-stream.hoy.tv/ch76/index-fhd.m3u8
+翡翠台,http://113.88.67.105:8000/bysid/1
+ViuTVsix,http://113.88.67.105:8000/bysid/96
+ViuTV,http://113.88.67.105:8000/bysid/99
+明珠台,http://113.88.67.105:8001/bysid/2
+TVB Plus,http://113.88.67.105:8001/bysid/82
+無綫新聞台,http://113.88.67.105:8001/bysid/83
+鳳凰衛視香港台,http://113.88.67.105:8001/bysid/85
+港台電視 31,http://113.88.67.105:8002/bysid/31
+港台電視 32,http://113.88.67.105:8002/bysid/32
 HOY TV,https://hoytv-live-stream.hoy.tv/ch77/index-fhd.m3u8
 HOY,https://hoytv-live-stream.hoy.tv/ch78/index-fhd.m3u8
 斗鱼轮播,#genre#
@@ -481,9 +490,13 @@ HOY,https://hoytv-live-stream.hoy.tv/ch78/index-fhd.m3u8
 奥斯卡获奖作品,http://epg.112114.xyz/douyu/3811092
 跟着贝尔去冒险,http://epg.112114.xyz/douyu/5464884
 虎牙电影轮播,#genre#
-CHC影谜电影,http://111.175.61.103:4022/rtp/239.69.1.241:11088
-CHC家庭影院,http://111.175.61.103:4022/rtp/239.69.1.243:11100
-CHC动作电影,http://218.29.135.3:4000/rtp/225.1.4.208:1261
+CHC 家庭影院,http://ik6.iptv8.net:8888/udp/225.1.4.209:1262
+CHC 动作电影,http://39.82.240.162:60001/rtp/239.253.242.153:8000
+CHC 影迷电影,http://ik6.iptv8.net:8888/udp/225.1.4.207:1260
+CHC 影迷电影,http://221.198.168.25:8888/udp/225.1.1.214:5002
+CHC 影谜电影,http://111.175.61.103:4022/rtp/239.69.1.241:11088
+CHC 家庭影院,http://111.175.61.103:4022/rtp/239.69.1.243:11100
+CHC 动作电影,http://218.29.135.3:4000/rtp/225.1.4.208:1261
 CHC电影,http://[2409:8087:4c0a:22:1::11]:6410/170000001115/UmaiCHAN6380763222d00/index.m3u8?AuthInfo=9kOOdBn7MFF%2F2bWjKgahUTrwI%2B%2BngB0lPRofcD8hTNSXQZMUEnZPBI3Y%2BI8ABE4PJC%2B6OvlZZw5ubC%2FbrIdxFJJY1CcAGU%2BYDDQV9oJ%2FVqQ 
 CHC高清电影,http://[2409:8087:4c0a:22:1::11]:6410/170000001115/UmaiCHAN6380764b172c9/index.m3u8?AuthInfo=9kOOdBn7MFF%2F2bWjKgahUTrwI%2B%2BngB0lPRofcD8hTNS8qWmEGeaUedzcFVVumqf9cm8lJoOcrIZueLbqOJTuoPV%2FwBk6CoHYGFV14SkLW04 
 CHC家庭影院,http://[2409:8087:4c0a:22:1::11]:6410/170000001115/UmaiCHAN63807601b19dd/index.m3u8?AuthInfo=9kOOdBn7MFF%2F2bWjKgahUTrwI%2B%2BngB0lPRofcD8hTNRxu2SqX2RKsLT0S7AyQ8XopIVrD6IJGxdajeuKy4iZqZ4tkZuiEpwSRPszF6PIvg4
