@@ -210,25 +210,6 @@ CGTN记录-7.7M1080,http://[2409:8087:5e00:24::1f]:6060/ZTE_CMS/0000000100000006
 广州影视,https://yang-1989.eu.org/gz/ys
 广州法治,https://yang-1989.eu.org/gz/fz
 广州南国都市,https://yang-1989.eu.org/gz/ngds
-荔枝網,#genre#
-廣東衛視,https://m.gdtv.cn/tvChannelDetail/43
-廣東珠江,https://m.gdtv.cn/tvChannelDetail/44
-廣東新聞,https://m.gdtv.cn/tvChannelDetail/45
-廣東民生,https://m.gdtv.cn/tvChannelDetail/48
-廣東體育,https://m.gdtv.cn/tvChannelDetail/47
-大灣區衛視,https://m.gdtv.cn/tvChannelDetail/51
-大灣區衛視海外,https://m.gdtv.cn/tvChannelDetail/46
-經濟科教,https://m.gdtv.cn/tvChannelDetail/49
-廣東影視,https://m.gdtv.cn/tvChannelDetail/53
-4K超高清,https://m.gdtv.cn/tvChannelDetail/16
-廣東少兒,https://m.gdtv.cn/tvChannelDetail/54
-嘉佳卡通,https://m.gdtv.cn/tvChannelDetail/66
-南方購物,https://m.gdtv.cn/tvChannelDetail/42
-嶺南戲曲,https://m.gdtv.cn/tvChannelDetail/15
-現代教育,https://m.gdtv.cn/tvChannelDetail/13
-廣東移動,https://m.gdtv.cn/tvChannelDetail/74
-荔枝台,https://m.gdtv.cn/tvChannelDetail/100
-紀錄片,https://m.gdtv.cn/tvChannelDetail/94
 广东广州,#genre# 
 翡翠台（IPv6）,https://iptv.hiper25.com/TVB/video.m3u8
 明珠台（IPv6）,https://iptv.hiper25.com/Pearl/video.m3u8
@@ -343,15 +324,6 @@ inew,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV01.m3u8
 TVBS,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV35.m3u8
 TVBS新闻台,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV31.m3u8
 香港财经,https://hoytv-live-stream.hoy.tv/ch76/index-fhd.m3u8
-翡翠台,http://113.88.67.105:8000/bysid/1
-ViuTVsix,http://113.88.67.105:8000/bysid/96
-ViuTV,http://113.88.67.105:8000/bysid/99
-明珠台,http://113.88.67.105:8001/bysid/2
-TVB Plus,http://113.88.67.105:8001/bysid/82
-無綫新聞台,http://113.88.67.105:8001/bysid/83
-鳳凰衛視香港台,http://113.88.67.105:8001/bysid/85
-港台電視 31,http://113.88.67.105:8002/bysid/31
-港台電視 32,http://113.88.67.105:8002/bysid/32
 HOY TV,https://hoytv-live-stream.hoy.tv/ch77/index-fhd.m3u8
 HOY,https://hoytv-live-stream.hoy.tv/ch78/index-fhd.m3u8
 斗鱼轮播,#genre#
@@ -676,52 +648,6 @@ RTHK32,https://rthktv32-live.akamaized.net/hls/live/2036819/RTHKTV32/stream2/str
 RTHK33,https://rthktv33-live.akamaized.net/hls/live/2101641/RTHKTV33/stream03/streamPlaylist.m3u8
 RTHK34,https://rthktv34-live.akamaized.net/hls/live/2101642/RTHKTV34/stream02/streamPlaylist.m3u8
 RTHK35,https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/stream02/streamPlaylist.m3u8
-央视卫视全网,#genre#
-CTV1,http://mywlkj.ddns.net:754/tv/ysp.php?id=1 
-CCTV2,http://mywlkj.ddns.net:754/tv/ysp.php?id=2 
-CCTV3,http://mywlkj.ddns.net:754/tv/ysp.php?id=3 
-CCTV4,http://mywlkj.ddns.net:754/tv/ysp.php?id=4 
-CCTV5,http://mywlkj.ddns.net:754/tv/ysp.php?id=5 
-CCTV5+,http://mywlkj.ddns.net:754/tv/ysp.php?id=6 
-CCTV6,http://mywlkj.ddns.net:754/tv/ysp.php?id=7 
-CCTV7,http://mywlkj.ddns.net:754/tv/ysp.php?id=8 
-CCTV8,http://mywlkj.ddns.net:754/tv/ysp.php?id=9 
-CCTV9,http://mywlkj.ddns.net:754/tv/ysp.php?id=10 
-CCTV10,http://mywlkj.ddns.net:754/tv/ysp.php?id=11 
-CCTV11,http://mywlkj.ddns.net:754/tv/ysp.php?id=12 
-CCTV12,http://mywlkj.ddns.net:754/tv/ysp.php?id=13 
-CCTV13,http://mywlkj.ddns.net:754/tv/ysp.php?id=14 
-CCTV14,http://mywlkj.ddns.net:754/tv/ysp.php?id=15 
-CCTV15,http://mywlkj.ddns.net:754/tv/ysp.php?id=16 
-CCTV16,http://mywlkj.ddns.net:754/tv/ysp.php?id=17 
-CCTV17,http://mywlkj.ddns.net:754/tv/ysp.php?id=18 
-CCTV4K,http://mywlkj.ddns.net:754/tv/ysp.php?id=19 
-CCTV8K,http://mywlkj.ddns.net:754/tv/ysp.php?id=20 
-北京卫视,http://mywlkj.ddns.net:754/tv/ysp.php?id=34 
-辽宁卫视,http://mywlkj.ddns.net:754/tv/ysp.php?id=35 
-河南卫视,http://mywlkj.ddns.net:754/tv/ysp.php?id=36 
-湖南卫视,http://mywlkj.ddns.net:754/tv/ysp.php?id=37 
-浙江卫视,http://mywlkj.ddns.net:754/tv/ysp.php?id=38 
-广东卫视,http://mywlkj.ddns.net:754/tv/ysp.php?id=39 
-新疆卫视,http://mywlkj.ddns.net:754/tv/ysp.php?id=40 
-海南卫视,http://mywlkj.ddns.net:754/tv/ysp.php?id=41 
-黑龙江卫视,http://mywlkj.ddns.net:754/tv/ysp.php?id=42
-山东卫视,http://mywlkj.ddns.net:754/tv/ysp.php?id=43 
-广西卫视,http://mywlkj.ddns.net:754/tv/ysp.php?id=44 
-江西卫视,http://mywlkj.ddns.net:754/tv/ysp.php?id=45 
-东方卫视,http://mywlkj.ddns.net:754/tv/ysp.php?id=46 
-重庆卫视,http://mywlkj.ddns.net:754/tv/ysp.php?id=47 
-深圳卫视,http://mywlkj.ddns.net:754/tv/ysp.php?id=48 
-贵州卫视,http://mywlkj.ddns.net:754/tv/ysp.php?id=49 
-湖北卫视,http://mywlkj.ddns.net:754/tv/ysp.php?id=50 
-天津卫视,http://mywlkj.ddns.net:754/tv/ysp.php?id=51 
-安徽卫视,http://mywlkj.ddns.net:754/tv/ysp.php?id=52 
-河北卫视,http://mywlkj.ddns.net:754/tv/ysp.php?id=53 
-江苏卫视,http://mywlkj.ddns.net:754/tv/ysp.php?id=54 
-东南卫视,http://mywlkj.ddns.net:754/tv/ysp.php?id=55 
-四川卫视,http://mywlkj.ddns.net:754/tv/ysp.php?id=56 
-兵团卫视,http://mywlkj.ddns.net:754/tv/ysp.php?id=57 
-兵器科技,http://mywlkj.ddns.net:754/tv/ysp.php?id=21 
 新咪咕,#genre#
 咪咕视频1_8M1080,http://120.196.232.124:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226909/1.m3u8
 西甲2_8M1080,http://120.196.232.124:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226912/1.m3u8
@@ -828,31 +754,5 @@ TVBJ2,http://50.7.238.114:8278/j2_twn/playlist.m3u8?tid=MA8A1176878411768784&ct=
 动物星球,http://198.16.100.90:8278/animalplanet_twn/playlist.m3u8?tid=MABA3681856636818566&ct=18393&tsum=2066d4c793195f8449577d35af941288
 翡翠台,http://198.16.100.90:8278/jade_twn/playlist.m3u8?tid=ME6E1330319113303191&ct=19225&tsum=d76985c4965fd63807e131035f66af09
 星河台,http://198.16.100.90:8278/tvbxinhe_twn/playlist.m3u8?tid=ME2E8352893183528931&ct=19225&tsum=5f852c878e02000708a055c6b08a9405
-smart测试,#genre#
-翡翠,http://5211.link/smt.php?id=jade_twn
-翡翠,http://5211.link/smt.php?id=Wlt
-RTHK32,http://5211.link/smt.php?id=rhk32_twn
-RTHK31,http://5211.link/smt.php?id=rhk31_twn
-凤凰卫视,http://5211.link/smt.php?id=phoenixtv_hd
-无线财经资讯,http://5211.link/smt.php?id=tvbcaijing_twn
-VIUTV1,http://5211.link/smt.php?id=viu1_twn
-无线新闻,http://5211.link/smt.php?id=inews_twn
-国家地理,http://5211.link/smt.php?id=natgeohd_twn
-地理野生动物,http://5211.link/smt.php?id=natgeowildtamil_raj
-野生动物,http://5211.link/smt.php?id=natgeowild_twn
-地理野生动物,http://5211.link/smt.php?id=Natgeowild
-NatGeo Tamil,http://5211.link/smt.php?id=natgeotamil_raj
-国家地理,http://5211.link/smt.php?id=Natgeo
-More4,http://5211.link/smt.php?id=more4_antik
-Momo TV,http://5211.link/smt.php?id=momo1_twn
-MiaoMi,http://5211.link/smt.php?id=MiaoMi
-Metro TV,http://5211.link/smt.php?id=metrotv_eko
-Makkal TV,http://5211.link/smt.php?id=Makkaltv
-AXNTaiwan,http://5211.link/smt.php?id=axn_twn
-动物星球,http://5211.link/smt.php?id=AnimalPlanet
-动物星球1,http://5211.link/smt.php?id=animalplanet_twn
-美亚电影,http://5211.link/smt.php?id=meiyamovie_twn
-好莱坞电影,http://5211.link/smt.php?id=hollywoodmovies_twn
-星卫电影,http://5211.link/smt.php?id=xingwei_movie
 
 
