@@ -210,29 +210,6 @@ CGTN记录-7.7M1080,http://[2409:8087:5e00:24::1f]:6060/ZTE_CMS/0000000100000006
 广州影视,https://yang-1989.eu.org/gz/ys
 广州法治,https://yang-1989.eu.org/gz/fz
 广州南国都市,https://yang-1989.eu.org/gz/ngds
-广东广州,#genre# 
-翡翠台（IPv6）,https://iptv.hiper25.com/TVB/video.m3u8
-明珠台（IPv6）,https://iptv.hiper25.com/Pearl/video.m3u8
-澳門澳視（IPv6）,https://iptv.hiper25.com/TDM/video.m3u8
-翡翠台HD,http://ali.hlspull.yximgs.com/live/awei_jade.flv 
-经典,http://ali.hlspull.yximgs.com/live/awei_cwjd.flv 
-跑马,http://221.1.217.6:8191/HK/yx18/hls.m3u8 
-now谷,http://221.1.217.6:8191/HK/nowbaogu/hls.m3u8 
-now星影,http://221.1.217.6:8191/HK/nowxingying/hls.m3u8 
-翡翠2,http://mywlkj.ddns.net:754/tv/tw.php?id=103 
-翡翠,http://mywlkj.ddns.net:754/tv/tw.php?id=104
-凤凰中文,http://ax.micaesoft.com/YMitv/YMITV_CN_ifengNEW.m3u8
-广东珠江,http://mywlkj.ddns.net:754/tv/gdgzdx.php?id=41 
-广东新闻,http://mywlkj.ddns.net:754/tv/gdgzdx.php?id=42 
-广东民生,http://mywlkj.ddns.net:754/tv/gdgzdx.php?id=43 
-广东体育,http://mywlkj.ddns.net:754/tv/gdgzdx.php?id=44 
-经济科教,http://mywlkj.ddns.net:754/tv/gdgzdx.php?id=45 
-广东影视,http://mywlkj.ddns.net:754/tv/gdgzdx.php?id=46 
-广东少儿,http://mywlkj.ddns.net:754/tv/gdgzdx.php?id=47 
-广州综合,http://mywlkj.ddns.net:754/tv/gdgzdx.php?id=48 
-广州新闻,http://mywlkj.ddns.net:754/tv/gdgzdx.php?id=49 
-广州影视,http://mywlkj.ddns.net:754/tv/gdgzdx.php?id=50 
-广州法治,http://mywlkj.ddns.net:754/tv/gdgzdx.php?id=51
 重庆有线,#genre#
 CHC高清电影,http://ygbh.live/cqyx.php?id=chcgq
 CHC动作电影,http://ygbh.live/cqyx.php?id=chcdz
@@ -463,12 +440,12 @@ HOY,https://hoytv-live-stream.hoy.tv/ch78/index-fhd.m3u8
 跟着贝尔去冒险,http://epg.112114.xyz/douyu/5464884
 虎牙电影轮播,#genre#
 CHC 家庭影院,http://ik6.iptv8.net:8888/udp/225.1.4.209:1262
-CHC 动作电影,http://39.82.240.162:60001/rtp/239.253.242.153:8000
+CHC 作电影,http://39.82.240.162:60001/rtp/239.253.242.153:8000
 CHC 影迷电影,http://ik6.iptv8.net:8888/udp/225.1.4.207:1260
 CHC 影迷电影,http://221.198.168.25:8888/udp/225.1.1.214:5002
 CHC 影谜电影,http://111.175.61.103:4022/rtp/239.69.1.241:11088
 CHC 家庭影院,http://111.175.61.103:4022/rtp/239.69.1.243:11100
-CHC 动作电影,http://218.29.135.3:4000/rtp/225.1.4.208:1261
+CHC 作电影,http://218.29.135.3:4000/rtp/225.1.4.208:1261
 CHC电影,http://[2409:8087:4c0a:22:1::11]:6410/170000001115/UmaiCHAN6380763222d00/index.m3u8?AuthInfo=9kOOdBn7MFF%2F2bWjKgahUTrwI%2B%2BngB0lPRofcD8hTNSXQZMUEnZPBI3Y%2BI8ABE4PJC%2B6OvlZZw5ubC%2FbrIdxFJJY1CcAGU%2BYDDQV9oJ%2FVqQ 
 CHC高清电影,http://[2409:8087:4c0a:22:1::11]:6410/170000001115/UmaiCHAN6380764b172c9/index.m3u8?AuthInfo=9kOOdBn7MFF%2F2bWjKgahUTrwI%2B%2BngB0lPRofcD8hTNS8qWmEGeaUedzcFVVumqf9cm8lJoOcrIZueLbqOJTuoPV%2FwBk6CoHYGFV14SkLW04 
 CHC家庭影院,http://[2409:8087:4c0a:22:1::11]:6410/170000001115/UmaiCHAN63807601b19dd/index.m3u8?AuthInfo=9kOOdBn7MFF%2F2bWjKgahUTrwI%2B%2BngB0lPRofcD8hTNRxu2SqX2RKsLT0S7AyQ8XopIVrD6IJGxdajeuKy4iZqZ4tkZuiEpwSRPszF6PIvg4
