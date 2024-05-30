@@ -268,10 +268,10 @@ TVB无线新闻台,http://mywlkj.ddns.net:754/tv/gw9d.php?id=25#https://tv.iill.
 广东珠江台,http://170.178.177.98:27347/livehttpplay?channel_id=20144
 VIU6,http://170.178.177.98:27347/livehttpplay?channel_id=30033
 HOY国际,http://170.178.177.98:27347/livehttpplay?channel_id=30037
-凤凰中文,http://1.62.64.252/1.v.smtcdns.net/qctv.fengshows.cn/live/0701pcc72.flv
-凤凰资讯,http://1.62.64.252/1.v.smtcdns.net/qctv.fengshows.cn/live/0701pin72.flv
-凤凰资讯H,https://hls.dfkj.work/channel/267ef077/index.m3u8?q=1ae3302c21ef931aec1fb25b010750b7
-凤凰香港,http://50.7.238.114:8278/hkphoenix_twn/playlist.m3u8?tid=MD0D2495250724952507&ct=19249&tsum=b1c0a577a7f4aaa9af143d124ba24a40
+凤凰香港,http://116.162.6.192/1.v.smtcdns.net/qctv.fengshows.cn/live/0701phk72.m3u8
+凤凰中文,http://116.162.6.192/1.v.smtcdns.net/qctv.fengshows.cn/live/0701pcc72.m3u8
+凤凰资讯,http://116.162.6.192/1.v.smtcdns.net/qctv.fengshows.cn/live/0701pin72.m3u8
+凤凰电影,http://117.114.153.25:8180/TV00000000000000000072@HHZT
 求动物,http://39.134.66.66/PLTV/88888888/224/3221225730/index.m3u8 
 求纪录,http://39.134.66.66/PLTV/88888888/224/3221225713/index.m3u8 
 求科学,http://39.134.66.66/PLTV/88888888/224/3221225728/index.m3u8 
@@ -288,12 +288,18 @@ inew,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV01.m3u8
 新闻+,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV32.m3u8
 TVBS,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV35.m3u8
 TVBS新闻台,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV31.m3u8
-翠台,http://grandprix2023.asuscomm.com:8889/bysid/1
+翡翠台,http://grandprix2023.asuscomm.com:8889/bysid/1
+翡翠台,http://beishan008.asuscomm.com:8889/bysid/1
+翡翠台,http://zsntlqj.xicp.net:8895/bysid/1
 珠台,http://grandprix2023.asuscomm.com:8892/bysid/2
 J2,http://grandprix2023.asuscomm.com:8892/bysid/82
 ViuTV,http://grandprix2023.asuscomm.com:8889/bysid/99
 ViuTVsix,http://grandprix2023.asuscomm.com:8889/bysid/96
-新闻,http://grandprix2023.asuscomm.com:8892/bysid/83
+香港無綫新闻,http://grandprix2023.asuscomm.com:8892/bysid/83
+香港無綫新聞,http://113.83.152.28:1935/bysid/83
+香港無綫新聞,http://zsntlqj.xicp.net:8896/bysid/83
+香港無綫新聞,http://123.202.245.120:8008/bysid/83
+香港無綫新聞,http://zsntlqj.xicp.net:8896/bysid/83
 无财经,http://grandprix2023.asuscomm.com:8892/bysid/85
 财经,https://hoytv-live-stream.hoy.tv/ch76/index-fhd.m3u8
 HOY TV,https://hoytv-live-stream.hoy.tv/ch77/index-fhd.m3u8
@@ -613,6 +619,7 @@ ELEVEN体育1,rtmp://f13h.mine.nu/sat/tv731
 ELEVEN体育2,rtmp://f13h.mine.nu/sat/tv741
 探索,http://61.221.215.25:8800/hls/50/index.m3u8
 动物星球,http://61.221.215.25:8800/hls/57/index.m3u8
+动物星球全网,https://d18dyiwu97wm6q.cloudfront.net/playlist2160p.m3u8
 RTHK32,https://rthktv32-live.akamaized.net/hls/live/2036819/RTHKTV32/stream2/streamPlaylist.m3u8
 RTHK33,https://rthktv33-live.akamaized.net/hls/live/2101641/RTHKTV33/stream03/streamPlaylist.m3u8
 RTHK34,https://rthktv34-live.akamaized.net/hls/live/2101642/RTHKTV34/stream02/streamPlaylist.m3u8
