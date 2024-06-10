@@ -719,23 +719,16 @@ TVB 星河,http://91.149.203.179:8488/tvbxinhe_twn/playlist.m3u8?tid=ME2E4984839
 DiscoveryHD,http://50.7.238.114:8278/discoveryhd_twn/playlist.m3u8?tid=MF6F9560989795609897&ct=19254&tsum=5c76a2419ab5b56e7202248db95be60e
 千禧经典台,http://line.premiumpowers.net/play/live.php?mac=00:1A:79:73:45:10&extension=ts&stream=571197
 SMT港台测试,#genre#
-J2(備用),http://5211.link/smt.php?id=j2_hkdavid
-J2,http://5211.link/smt.php?id=j2_twn
-RHK 31,http://5211.link/smt.php?id=rhk31_twn
-RHK 32,http://5211.link/smt.php?id=rhk32_twn
-TVB 星河,http://5211.link/smt.php?id=tvbxinhe_twn
-VIUTV1,http://5211.link/smt.php?id=viu1_twn
-Viu TV 69,http://5211.link/smt.php?id=viutv69_hkdavid
-Viu6,http://5211.link/smt.php?id=viusix_twn
-iNews 新聞台,http://5211.link/smt.php?id=inews_twn
-無線財經資訊台,http://5211.link/smt.php?id=tvbcaijing_twn
-珍珠台(備用),http://5211.link/smt.php?id=pearl_hkdavid
-珍珠台,http://5211.link/smt.php?id=pearl_twn
-翡翠台(備用),http://5211.link/smt.php?id=jade_mike
-翡翠台,http://5211.link/smt.php?id=jade_twn
-鳳凰衛視,http://5211.link/smt.php?id=phoenixtv_hd
-鳳凰資訊,http://5211.link/smt.php?id=phoenixinfo_hd
-鳳凰香港,http://5211.link/smt.php?id=hkphoenix_twn
+黄金翡翠台,https://ts.315600.xyz/stream/tvb/tvg/master.m3u8
+翡翠台,https://ts.315600.xyz/stream/tvb/j/master.m3u8
+TVBplus,https://ts.315600.xyz/stream/tvb/b/master.m3u8
+明珠台,https://ts.315600.xyz/stream/tvb/p/master.m3u8
+娱乐新闻台,https://ts.315600.xyz/stream/tvb/ctve/master.m3u8
+Super Free,https://ts.315600.xyz/stream/tvb/cwin/master.m3u8
+无线新闻台,https://ts.315600.xyz/stream/tvb/c/master.m3u8
+凤凰卫视资讯台,https://ts.315600.xyz/stream/tvb/pin/master.m3u8
+凤凰卫视中文台,https://ts.315600.xyz/stream/tvb/pcc/master.m3u8
+凤凰卫视香港台,https://ts.315600.xyz/stream/tvb/phk/master.m3u8
 TVB 星河频道,http://v2h.jdshipin.com/xinghe/xinghe.stream/chunklist.m3u8
 TVB 亚洲武侠台,http://v2h.jdshipin.com/asia_action/asia_action.stream/chunklist.m3u8
 功夫台,http://v2h.jdshipin.com/asia_action/asia_action.stream/chunklist.m3u8
