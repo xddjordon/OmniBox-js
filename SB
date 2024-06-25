@@ -709,24 +709,27 @@ RTHK35,https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/stream02/st
 咪咕视频57_5M1080,http://120.196.232.124:8088/PLTV/13/224/3221227954/1.m3u8
 咪咕视频58_5M1080,http://120.196.232.124:8088/PLTV/13/224/3221227956/1.m3u8
 咪咕视频59_5M1080,http://120.196.232.124:8088/PLTV/13/224/3221227960/1.m3u8
-推流港台测试,#genre#
-黄金翡翠台,https://ts.315600.xyz/stream/tvb/tvg/master.m3u8
-翡翠台,https://ts.315600.xyz/stream/tvb/j/master.m3u8
-TVBplus,https://ts.315600.xyz/stream/tvb/b/master.m3u8
-明珠台,https://ts.315600.xyz/stream/tvb/p/master.m3u8
-Super Free,https://ts.315600.xyz/stream/tvb/cwin/master.m3u8
-千禧经典台,http://line.premiumpowers.net/play/live.php?mac=00:1A:79:73:45:10&extension=ts&stream=571197
 SMT港台测试,#genre#
-黄金翡翠台,https://ts.315600.xyz/stream/tvb/tvg/master.m3u8
-翡翠台,https://ts.315600.xyz/stream/tvb/j/master.m3u8
-TVBplus,https://ts.315600.xyz/stream/tvb/b/master.m3u8
-明珠台,https://ts.315600.xyz/stream/tvb/p/master.m3u8
-娱乐新闻台,https://ts.315600.xyz/stream/tvb/ctve/master.m3u8
-Super Free,https://ts.315600.xyz/stream/tvb/cwin/master.m3u8
-无线新闻台,https://ts.315600.xyz/stream/tvb/c/master.m3u8
-凤凰卫视资讯台,https://ts.315600.xyz/stream/tvb/pin/master.m3u8
-凤凰卫视中文台,https://ts.315600.xyz/stream/tvb/pcc/master.m3u8
-凤凰卫视香港台,https://ts.315600.xyz/stream/tvb/phk/master.m3u8
+J2,http://5211.link/smt.php?id=j2_twn
+RHK 31,http://5211.link/smt.php?id=rhk31_twn
+RHK 32,http://5211.link/smt.php?id=rhk32_twn
+TVB 星河,http://5211.link/smt.php?id=tvbxinhe_twn
+VIUTV1,http://5211.link/smt.php?id=viu1_twn
+Viu6,http://5211.link/smt.php?id=viusix_twn
+iNews 新聞台,http://5211.link/smt.php?id=inews_twn
+無線財經資訊台,http://5211.link/smt.php?id=tvbcaijing_twn
+珍珠台,http://5211.link/smt.php?id=pearl_twn
+翡翠台,http://5211.link/smt.php?id=jade_twn
+TVB 星河台,http://5211.link/smt.php?id=Xinhe
+鳳凰衛視,http://5211.link/smt.php?id=phoenixtv_hd
+鳳凰資訊,http://5211.link/smt.php?id=phoenixinfo_hd
+鳳凰香港,http://5211.link/smt.php?id=hkphoenix_twn
+國家地理,http://5211.link/smt.php?id=natgeohd_twn
+野生動物,http://5211.link/smt.php?id=natgeowild_twn
+動物星球,http://5211.link/smt.php?id=animalplanet_twn
+時尚,http://5211.link/smt.php?id=fashiontv_twn
+Discovery Asia,http://5211.link/smt.php?id=discoverytwn_twn
+Discovery HD,http://5211.link/smt.php?id=discoveryhd_twn
 TVB 星河频道,http://v2h.jdshipin.com/xinghe/xinghe.stream/chunklist.m3u8
 TVB 亚洲武侠台,http://v2h.jdshipin.com/asia_action/asia_action.stream/chunklist.m3u8
 功夫台,http://v2h.jdshipin.com/asia_action/asia_action.stream/chunklist.m3u8
