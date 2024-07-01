@@ -710,6 +710,26 @@ RTHK35,https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/stream02/st
 咪咕视频58_5M1080,http://120.196.232.124:8088/PLTV/13/224/3221227956/1.m3u8
 咪咕视频59_5M1080,http://120.196.232.124:8088/PLTV/13/224/3221227960/1.m3u8
 SMT港台测试,#genre#
+J2,http://itv.ekon.top/test/smart.php?id=j2_twn
+RHK 31,http://itv.ekon.top/test/smart.php?id=rhk31_twn
+RHK 32,http://itv.ekon.top/test/smart.php?id=rhk32_twn
+TVB 星河,http://itv.ekon.top/test/smart.php?id=tvbxinhe_twn
+VIUTV1,http://itv.ekon.top/test/smart.php?id=viu1_twn
+Viu6,http://itv.ekon.top/test/smart.php?id=viusix_twn
+iNews 新聞台,http://itv.ekon.top/test/smart.php?id=inews_twn
+無線財經資訊台,http://itv.ekon.top/test/smart.php?id=tvbcaijing_twn
+珍珠台,http://itv.ekon.top/test/smart.php?id=pearl_twn
+翡翠台,http://itv.ekon.top/test/smart.php?id=jade_twn
+TVB 星河台,http://itv.ekon.top/test/smart.php?id=Xinhe
+鳳凰衛視,http://itv.ekon.top/test/smart.php?id=phoenixtv_hd
+鳳凰資訊,http://itv.ekon.top/test/smart.php?id=phoenixinfo_hd
+鳳凰香港,http://itv.ekon.top/test/smart.php?id=hkphoenix_twn
+國家地理,http://itv.ekon.top/test/smart.php?id=natgeohd_twn
+野生動物,http://itv.ekon.top/test/smart.php?id=natgeowild_twn
+動物星球,http://itv.ekon.top/test/smart.php?id=animalplanet_twn
+時尚,http://itv.ekon.top/test/smart.php?id=fashiontv_twn
+Discovery Asia,http://itv.ekon.top/test/smart.php?id=discoverytwn_twn
+Discovery HD,http://itv.ekon.top/test/smart.php?id=discoveryhd_twn
 J2,http://5211.link/smt.php?id=j2_twn
 RHK 31,http://5211.link/smt.php?id=rhk31_twn
 RHK 32,http://5211.link/smt.php?id=rhk32_twn
