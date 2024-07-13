@@ -3,7 +3,7 @@
     "spider": "./custom_spider.jar;md5;b0f882e4f73e078bb53807dac73faef5",
     "lives": [
         {
-          "name": "本地live文件",
+          "name": "本地live文件1",
           "type":"0",
           "pass": true,
           "url":"http://127.0.0.1:9978/file/XYQTVBox/live.txt",
