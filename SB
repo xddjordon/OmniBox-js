@@ -476,9 +476,9 @@ HOY,http://123.202.245.120:8009/bysid/78
 CHC电影V6,http://[2409:8087:4c0a:22:1::11]:6410/170000001115/UmaiCHAN6380763222d00/index.m3u8?AuthInfo=9kOOdBn7MFF%2F2bWjKgahUTrwI%2B%2BngB0lPRofcD8hTNSXQZMUEnZPBI3Y%2BI8ABE4PJC%2B6OvlZZw5ubC%2FbrIdxFJJY1CcAGU%2BYDDQV9oJ%2FVqQ 
 CHC高清电影V6,http://[2409:8087:4c0a:22:1::11]:6410/170000001115/UmaiCHAN6380764b172c9/index.m3u8?AuthInfo=9kOOdBn7MFF%2F2bWjKgahUTrwI%2B%2BngB0lPRofcD8hTNS8qWmEGeaUedzcFVVumqf9cm8lJoOcrIZueLbqOJTuoPV%2FwBk6CoHYGFV14SkLW04 
 CHC家庭影院V6,http://[2409:8087:4c0a:22:1::11]:6410/170000001115/UmaiCHAN63807601b19dd/index.m3u8?AuthInfo=9kOOdBn7MFF%2F2bWjKgahUTrwI%2B%2BngB0lPRofcD8hTNRxu2SqX2RKsLT0S7AyQ8XopIVrD6IJGxdajeuKy4iZqZ4tkZuiEpwSRPszF6PIvg4
-CHC家庭影院,http://home.yulei.online:9999/rtp/226.0.2.240:9820
+CHC家庭影院,http://171.116.99.219:8085/rtp/226.0.2.240:9820
 CHC高清电影,http://home.yulei.online:9999/rtp/226.0.2.93:8004
-CHC动作电影,http://home.yulei.online:9999/rtp/226.0.2.94:8012
+CHC动作电影,http://115.60.241.249:2000/rtp/225.1.4.208:1261
 CHC家庭影院,http://nas.hssvm.com:8888/udp/225.1.1.213:5002
 CHC高清电影,http://nas.hssvm.com:8888/udp/225.1.1.214:5002
 CHC动作电影,http://nas.hssvm.com:8888/udp/225.1.1.215:5002
