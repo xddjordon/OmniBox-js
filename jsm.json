@@ -70,6 +70,18 @@
             }
         },
         {
+            "key": "haiwaiba",
+            "name": "华为吧",
+            "type": 1,
+            "api": "https://cjhwba.com/api.php/provide/vod/",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 0
+                      }
+                }
+            }
+        },
+        {
 			"key": "网盘配置",
 			"name": "网盘及彈幕配置",
 			"type": 3,
