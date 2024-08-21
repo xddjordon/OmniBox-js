@@ -1,0 +1,888 @@
+{
+"spider":"./pg.jar",
+"wallpaper":"https://深色壁纸.饭.eu.org/",
+
+"sites":[
+	{
+			"key":"Youtube",
+			"name":"Youtube",
+			"type":3,
+			"api": "csp_Youtube",
+			"searchable": 1,
+			"quickSearch": 1,
+			"changeable": 0,
+			"ext":{
+				"json":"./lib/youtube.json",
+			
+				"type":"飢餓遊戲完整版#綜藝玩很大 全集#奔跑吧兄弟加长版full#露营#音乐#免费推荐#女团#日本整人综艺#猜歌王#Forged in Fire#Future Weapons",
+		"keywords":"排行榜,HOT,TRENDS,热门话题,热门趋势,热门综艺,热门电影,热门电视剧,小姐姐",
+			
+				"codecs":"",
+							"proxy":"proxy"
+			},
+			"style": {
+				"type": "rect",
+				"ratio": 1.5
+			}
+		},
+
+
+{
+            "key": "网盘配置",
+            "name": "🛠 网盘┃配置",
+            "type": 3,
+            "api": "csp_Config",
+            "searchable": 0,
+            "changeable": 0,
+            "ext": "./lib/tokenm.json",
+            "style": {
+                "type": "list",
+                "ratio": 1.1
+            }
+        },
+
+
+{
+            "key": "18insta",
+            "name": "💗┃💋18INSTA直播┃💠",
+            "type": 3,
+            "api": "csp_XBPQ",
+            "jar": "./lib/XBPQ.jar",
+            "style": {
+                "type": "rect",
+                "ratio": 1.77
+            },
+            "ext": {
+                "数组二次截取": "models\":[&&]",
+                "数组": "{&&}",
+                "图片":"previewUrlThumbBig:\"https+://static-cdn.strpst.com/+https://static-cdn.strpst.com/&&\"",
+                "标题": "username\":\"&&\"",
+                "副标题": "id\":\"&&\"",
+                "链接": "hlsPlaylist\":\"&&_+_720p.m3u8",
+                "分类url": "https://zh.18insta.com/api/front/models?primaryTag=girls&sortBy=viewersRating&userRole=guest&groupId=6&limit=20&filterGroupTags=[[\"{cateId}\"]]&offset=0;;m",
+                "直接播放": 1,
+                "播放请求头":"手机",
+                "分类": "中国$tagLanguageChinese#乌克兰$tagLanguageUkrainian#日本$tagLanguageJapanese#韩国$tagLanguageKorean#越南$tagLanguageVietnamese#哥伦比亚$tagLanguageColombian"
+            }
+        },
+
+{
+            "key": "JAVSB",
+            "name": "🔞JAVSB",
+            "type": 3,
+            "jar":"./lib/XBPQ.jar",
+            "api": "csp_XBPQ",
+            	   "style": {
+                "type": "rect",
+                "ratio": 1.485
+            },
+            "ext": {
+                "主页url": "https://jav.sb/",
+                "直接播放": "1",
+                "数组": "class=\"relative aspect-w-16 aspect-h-9 rounded overflow-hidden shadow-lg\"&&</div>",
+                "图片": "data-src=\"&&\"",
+                "标题": "alt=\"&&\"",
+                "链接": "href=\"&&\"",
+                "分类url": "https://jav.sb/javtype/{cateId}-{catePg}.html",
+                "分类": "日本有碼$Censored#日本無碼$Uncensored#FC2-PPV$FC2-PPV#無碼破解$Mosaic_Removed#中文字幕$CHN_SUB#MGS動画$MGS#寫真$Adult_IDOL#國產$Asian_Amateur"
+            }
+        },
+	{
+			"key": "top888混合",
+			"name": "🔞| top888混合源",
+			"type": 3,
+			"api": "csp_XBPQ",
+			"searchable": 1,
+			"jar": "./lib/XBPQ.jar",
+			"changeable": 1,
+			"ext": "./js/top888.json",
+	
+			
+			     "style":{ "type":"rect", "ratio":1.48}
+    },
+
+
+
+
+
+
+{
+      "key": "Jable",
+      "name": "🔞┃Jable┃",
+      "type": 3,
+      "api": "csp_Jable",
+      "changeable": 0,
+      "quickSearch": 1,
+  
+      "searchable": 1,
+     "ext": "proxy",
+      "style":{ "type":"rect", "ratio":1.33 }
+    },
+    
+  
+{
+
+"key": "Javmulu",
+"name": "🔞Jav目录大全(磁力)",
+"type": 3,
+
+      "jar": "./lib/XBPQ.jar",
+"api": "csp_XBPQ",
+
+"style": {"type": "rect","ratio": 0.75},
+"timeout":60,
+"ext":
+{
+"数组":"text-decoration-none&&</div>",
+"图片":"data-src=\"&&\"",
+"标题":"alt=\"&&\"",
+"链接":"href=\"&&\"",
+"页面代理": "127.0.0.1:10172",
+"播放数组":"javmulu-style-table text-center&&</tbody>",
+"播放列表": "<a&&/a>",
+"播放标题": ">&&<",
+"播放链接": "href=\"&&\"",
+
+"分类":"已有磁力$0#高清$1#字幕$2",
+"分类url":"https://javmulu.cc/magnet-share/index?tag_type_search={cateId}&page={catePg}"
+
+}
+},
+
+
+
+
+
+
+	{
+            "key": "csp_XBPQ_JAV目錄大全",
+            "name": "🔞JAV｜大全",
+            "type": 3,
+            "jar": "./lib/XBPQ.jar",
+            "api": "csp_XBPQ",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "ext": {
+                "热门推荐": "1",
+                "直接播放": "0",
+                "数组": "<div class=\"card mx-1\">&&</a>[替换:alt=\"watermark\">>空]",
+                "图片": "data-src=\"&&\"",
+                "标题": "alt=\"&&\"",
+                "链接": "href=\"&&\"",
+                "搜索url": "https://javmenu.cc/zh/search?wd={wd}&page={pg}",
+                "搜索模式": "1",
+                "搜索数组": "<div class=\"card mx-1\">&&</a>[替换:alt=\"watermark\">>空]",
+                "搜索图片": "data-src=\"&&\"",
+                "搜索标题": "alt=\"&&\"",
+                "搜索链接": "href=\"&&\"",
+                "播放二次截取": "id=\"pills-tabContent\">&&<div class=\"mb-3 col-12\">",
+                "播放数组": "<div class=\"single-video\">&&var server_count",
+                "状态": "更新：&&</span>",
+                "导演": "导演：&&</p>",
+                "主演": "主演：&&</p>",
+                "简介": "简介：&&</span>",
+                "播放列表": "<video id=\"&&</script>",
+                "播放标题": "couhe",
+                "播放链接": "m3u8.push(\"&&\"",
+                "嗅探词": ".m3u8",
+                "播放请求头": "",
+                "分类": "国产$chinese#五码$uncensored#欧美$western#fc2$fc2#女同性$115#三级字幕$442#91探花$455#偷拍自拍$278#国产传媒$390#台湾涩情$412",
+                "分类url": "https://javmenu.cc/zh/{cateId}/online?page={catePg}",
+                "筛选": "263",
+                "页面代理": "127.0.0.1:10172"
+            }
+        },	
+		{
+			"key": "18j",
+			"name": "🔞18j TV",
+			"type": 3,
+			"api": "csp_XBPQ",
+			"searchable": 1,
+			"jar": "./lib/XBPQ.jar",
+			"changeable": 1,
+			         
+			"ext": "./js/18j.json",
+      "style":{ "type":"rect", "ratio":1.48}
+			
+		},
+		
+		{
+			"key": "xvideos",
+			"name": "🔞xvideos",
+			"type": 3,
+			"api": "csp_XBPQ",
+			"searchable": 1,
+			"jar": "./lib/XBPQ.jar",
+			"changeable": 1,
+			         
+			"ext": "./js/xvideos.json",
+      "style":{ "type":"rect", "ratio":1.48}
+			
+		},
+		
+		{
+            "key": "XVideos",
+            "name": "🔥XVideos🔥",
+            "type": 3,
+            "api": "csp_Xv",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "ext": "https://api.xv-api.com/api",
+            "jar": "./jar/Xv.jar",
+            "style": {
+                "type": "rect",
+                "ratio": 1.485
+            }
+        },
+		
+		{
+			"key": "sae8",
+			"name": "🔞sae8",
+			"type": 3,
+			"api": "csp_XBPQ",
+			"searchable": 1,
+			"jar": "./lib/XBPQ.jar",
+			"changeable": 1,
+			         
+			"ext": "./js/sae8.json",
+      "style":{ "type":"rect", "ratio":1.48}
+			
+		},
+
+{
+			"key": "avfever",
+			"name": "🔞avfever",
+			"type": 3,
+			"api": "csp_XBPQ",
+			"searchable": 1,
+			"jar": "./lib/XBPQ.jar",
+			"changeable": 1,
+			         
+			"ext": "https://raw.githubusercontent.com/yilishawk/yl/7077444e22e03a3a76a4fa33599341cf7360a716/sae8.json",
+      "style":{ "type":"rect", "ratio":1.48}
+			
+		},
+
+    
+    {
+      "key": "MissAV",
+      "name": "🔞┃MissAV┃",
+      "type": 3,
+      "api": "csp_Miss",
+      "changeable": 0,
+      "quickSearch": 1,
+      "searchable": 1,
+      "ext":"proxy",
+      "style":{ "type":"rect", "ratio":1.5 }
+    },
+    {
+      "key": "Cable",
+      "name": "🔞┃CableAV┃",
+      "type": 3,
+      "api": "csp_Cable",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0,
+      "filterable": 0,
+      "ext":"proxy",
+      "style":{ "type":"rect", "ratio":1.5 }
+    },
+    
+
+    
+    {
+      "key": "Doll",
+      "name": "🔞┃Doll┃",
+      "type": 3,      
+      "api": "csp_Doll",
+      "changeable": 0,
+      "quickSearch": 1,
+      "searchable": 1,
+      "ext":"proxy",
+      "style": {
+        "type": "rect",
+        "ratio": 1.5}
+    },
+  
+
+    {
+"key":"key_modu111",  
+"name":"🔞采集|麻豆",
+"type":1,  
+"api":"http://127.0.0.1:10079/p/0/proxy/https://www.md91.cc/api.php/provide/vod/",
+"playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=proxy&url=",
+"searchable":1,
+"changeable":1
+
+
+},
+
+
+{
+            "key": "RJAV",
+            "name": "💗┃💋RJAV┃💠",
+            "type": 3,
+            "api": "csp_XBPQ",
+            "jar": "./lib/XBPQ.jar",
+            "style": {
+                "type": "rect",
+                "ratio": 1.77
+            },
+            "ext": {
+                "主页url": "https://rjav.tv/zh/",
+                "直接播放": "1",
+                "数组": "class=\"mb15\"&&</li>",
+                "图片": "src=\"&&\"",
+                "标题": "title=\"&&\"",
+                "链接": "href=\"&&\"",
+                "简介":"title>&&</title",
+                "主演":"name=\"keywords\" content=\"&&\"",
+                "分类url": "https://rjav.tv/zh/videotype/{cateId}-{catePg}/",
+                "分类": "FC2-PPV$FC2-PPV#日本無碼$JAV_Uncensored#馬賽克破壞$Mosaic_Removed#國產$Asian_Amateur#日本有碼$JAV_Censored#MGS動画$MGS#中文字幕$JAV+CHN.SUBs#動畫$Anime#歐美成人$Western_Porn#Korean BJ Dance$Korean_BJ_Dance#寫真$Adult_IDOL"
+            }
+        },
+
+
+    
+{
+            "key": "51",
+            "name": "51吃瓜┃BPQ🔞",
+            "type": 3,
+            "filterable": 1,
+            "api": "csp_XBPQ",
+            "ext": {
+                "直接播放": "1",
+                "免嗅": "1",
+                "主页url": "https://hy9vz1.pthjsv.com/",
+                "数组": "<article itemscope&&</article>",
+                "图片": "loadBannerDirect('&&'",
+                "标题": "headline\">&&</h2>",
+                "链接": "href=\"&&\"",
+                "副标题": "<span>&&</span>",
+                "播放列表": "",
+                "播放链接": "",
+                "分类url": "https://hy9vz1.pthjsv.com/category/{cateId}/{catePg}/",
+                "分类": "今日吃瓜$wpcz#热门大瓜$rdsj#必看大瓜$bkdg#网红黑料$whhl#学生校园$xsxy#明星黑料$whmx#领导干部$ldcg#海外吃瓜$hwcg#内涵段子$qubk#人人吃瓜$rrcg#吃瓜新闻$cgxw#看片娱乐$ysyl#每日大瓜$mrdg"
+            },
+            "jar": "./lib/XBPQ.jar"
+        },
+        
+    {
+            "api": "./js/吃瓜大队.py",
+            "filterable": 1,
+      
+            "key": "吃瓜大队py",
+            "name": "吃瓜大队py🔞(梯子)",
+            "quickSearch": 1,
+            "searchable": 1,
+       "style": {
+                "type": "rect",
+                "ratio": 1.485
+            },
+            "type": 3
+        },
+	
+
+
+
+
+
+{
+			"key": "直播转点播",
+			"name": "🐼️┃电视┃直播",
+			"type": 3,
+			"searchable": 0,
+			"api": "https://315600.xyz/bd/lib/live2vod.js",
+	 "changeable": 0,
+			"ext": "./lib/feimaolive.json"
+		},
+
+		
+
+	
+	
+		{"key":"PikPakShare","name":"PikPak分享(需代理)","type":3,"api":"csp_PikPakShare","searchable":1,"quickSearch":1, "changeable":1, "filterable":0, "timeout":60, "ext":"./lib/tokenm.json$$$./lib/pikpakclass.json$$$./lib/pikpakclass.json.txt.gz",
+			"style": {
+				"type": "list",
+				"ratio": 1.1
+			}
+		},
+
+
+ 
+
+
+{
+            "key": "AvTim",
+            "name": "🔞AvTime",
+            "type": 3,
+			
+            "api": "csp_AvTime",
+            "quickSearch": 1,
+            "changeable": 1,
+            "filterable": 1,
+            "timeout": 60,
+            "ext": "null$$$proxy$$$1"
+        },
+        {
+            "key": "Zuise",
+            "name": "🔞Zuise",
+            "type": 3,
+			
+            "api": "csp_Zuise",
+            "quickSearch": 1,
+            "changeable": 1,
+            "filterable": 1,
+            "timeout": 60,
+            "ext": "null$$$proxy$$$1"
+        },
+
+{"key":"csp_njav","name":"🔞njav","type":3,"api":"csp_XBPQ","searchable":1,"quickSearch":1,"filterable":1,"ext":{
+"数组":"class=\"col-6 col-sm-4 col-lg-3\">&&</div>",
+"图片":"data-preview=\"&&\"",
+"链接":"href=\"&&\"",
+"链接前缀":"https://njav.xyz/zh/",
+"简介":"class=\"detail\">&&</a>",
+"播放数组":"class=\"col&&</div>",
+"播放链接":"iframe*src=\"&&\"",
+"直接播放":"1",
+"搜索url":"https://njav.xyz/zh/search?keyword={wd}",
+"分类url":"https://njav.xyz/zh/{cateId}?page={catePg}",
+"分类":"全新上市$new-release#最近更新$recent-update#推荐影片$recommended#vr影片$vr#今日热门$oday-hot#本周热门$weekly-hot#本月热门$monthly-hot"},"jar":"./lib/XBPQ.jar"},
+
+
+{
+            "key": "AV搜",
+            "name": "🔞A&V搜",
+            "type": 3,
+            "jar":"./lib/XBPQ.jar",
+            "api": "csp_XBPQ",
+            "ext":{  
+            "请求头": "手机",
+            "主页url": "https://gpk.avso26.icu/",
+            "直接播放":"1",
+            "免嗅": "1",
+            "嗅探词": ".m3u8",
+            "跳转播放链接": "url\":\"&&\"",
+            "数组": "class=\"thumb\"&&class=\"metadata\">&&</div>",
+            "标题":"title=\"&&\"",
+            "简介": "name=\"description\" content=\"&&\"/>",
+            "副标题": "class=\"video-hd-mark\">&&</span>",
+            "图片":"data-src=\"&&\"", 
+            "分类数组": "<li&&</li>",
+            "分类标题": ">&&</a>", 
+            "分类":"异族$Interracial-27#印度$Indian-89#亚洲$Asian_Woman-32#少女$Teen-13#巨臀$Big_Ass-24#美臀$Ass-14#中出$Creampie-40#巨屌$Big_Cock-34#黑人$Black_Woman-30#阿拉伯$Arab-159#家庭$Fucked_Up_Family-81#另类$ASMR-229#涂油$Oiled-22#出轨$Cuckold-237#辣妈$Milf-19#开裂$Gapes-167#拉丁裔$Latina-16#肛交$Anal-12",
+            //"分类url":"https://gpk.avso26.icu/c/{cateId}/{catePg}"
+         "分类url":"https://gpk.avso26.icu/c/{cateId}/{catePg}[https://gpk.avso26.icu/c/{cateId}]"   
+}         
+},
+ {
+            "key": "小草",
+            "name": "🔞小草┃直连",
+            "type": 3,
+            "api": "csp_XBPQ",
+            "jar": "./lib/XBPQ.jar",
+            "style": {
+                "type": "list",
+                "ratio": 1.1
+            },
+            "ext": {
+                "直接播放": "1",
+                "搜索url": "https://www.golden06.com/search/{wd}/{pg}",
+                "数组": "<p&&</p>",
+                "标题": "title=\"&&\"",
+                "链接": "href=\"&&\"",
+                "图片": "src=\"&&\"",
+                "分类": "热门影片$hits#最佳影片$best/2024-03/",
+                "分类url": "https://www.golden06.com/{cateId}/{catePg}[https://www.golden06.com/{cateId}]"
+            }
+        },
+
+  
+   
+   {
+            "key": "SMTV",
+            "name": "🔞色迷TV",
+            "type": 3,
+            "changeable": 1,
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "jar": "./lib/XBPQ.jar",
+            "api": "csp_XBPQ",
+            "ext": {
+                "直接播放": "1",
+                "数组": "class=\"col-xs-6 col-md-3\">&&</div>",
+                "图片": "style=\"background-image: url('&&')\"",
+                "链接": "href=\"&&\"",
+                "链接前缀": "https://hsex.icu/",
+                "搜索url": "https://hsex.icu/search.htm?search={wd}&sort=new",
+                "分类": "周榜$top7#月榜$top#5分钟$5min#10分钟$10min",
+                "分类url": "https://hsex.icu/{cateId}_list-{catePg}.htm;;RC",
+                "页面代理": "proxy"
+            }
+        },
+
+
+
+
+   
+           
+  {
+            "key": "mv",
+            "name": "🔞最新课程",
+            "type": 3,
+            "playerType": 2,
+            "jar": "./lib/XBPQ.jar",
+            "api": "csp_XBPQ",
+            "ext": {
+                    "站名": "222av.me",
+                    "主页url": "http://041920.222av.me",
+                    "首页": "最新课程",
+                    "数组": "col-sm-6 col-md-4 col-lg-4&&<div class=\"video-added\">",
+                    "链接": "href=\"&&\"",
+                    "嗅探词": "http://m3u8.361lu.com/us.php?",
+                    "分类url": "/videos/{cateId}?page={catePg};;z",
+                    "分类": "全部&3D&素人&日本女优&自拍&金发洋物",
+                    "分类值": "/&3d&amateur&japanese&selfie&western"
+            }
+    },   
+    
+
+
+   {"key":"csp_JavBus",
+            "name":"🧲JavBus",
+            "type":3,
+            "api":"csp_JavBus",
+            "searchable":1,
+            "quickSearch":1,
+            "filterable":1,
+            "changeable":1,
+            "timeout":60,
+
+            "ext":"./lib/tokenm.json$$$null$$$proxy"
+    },
+
+
+
+{
+            "key": "Eighteen",
+            "name": "🔞Eighteen┃科学",
+            "type": 3,
+            "api": "csp_Eighteen",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "ext": "proxy",
+            "style": {
+                "type": "rect",
+                "ratio": 1.485
+            }
+        },
+        {
+            "key": "3D",
+            "name": "🔞Hentai┃直连",
+            "type": 3,
+            "api": "csp_XBPQ",
+            "jar": "./lib/XBPQ.jar",
+            "style": {
+                "type": "rect",
+                "ratio": 1.485
+            },
+            "ext": {
+                "主页url": "https://3d-hentai.org/",
+                "数组": "class=\"video-block&&class=\"video-datas\">&&</div",
+                "链接": "href=\"&&\"",
+                "图片": "data-src=\"&&\"",
+                "嗅探词": "https://hqwe14.org/video/3d/",
+                "直接播放": 1,
+                "跳转播放链接": "https://hqwe14.org/video/3d/+video=&&\"",
+                "搜索url": "https://3d-hentai.org/?s={wd}",
+                "分类url": "https://3d-hentai.org{cateId}page/{catePg}/",
+                "分类": "All$/#against-the-wall$/tag/against-the-wall/#anal$/tag/anal/#ahegao$/tag/ahegao/#big-ass$/tag/big-ass/#big-breasts$/tag/big-breasts/#from-behind$/tag/from-behind/#moaning$/tag/moaning/#male-pov$/tag/male-pov/#looking-at-viewer$/tag/looking-at-viewer/#vaginal-penetration$/tag/vaginal-penetration/#big-penis$/tag/big-penis/#blowjob$/tag/blowjob/#big-white-cock$/tag/big-white-cock/#big-thighs$/tag/big-thighs/#big-black-cock$/tag/big-black-cock/#tags不能播$/tag/"
+            }
+        },
+
+
+
+     
+ {
+            "key": "404",
+            "name": "🔞404JP┃直连",
+            "type": 3,
+            "changeable": 1,
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "api": "csp_xBPQ",
+            "jar": "./jar/Yoursmile2.jar",
+            "style": {
+                "type": "rect",
+                "ratio": 1.485
+            },
+            "ext": {
+                "分类": "p站精品$61#网爆门$70#国产视频$29#欧美$34#无码专区$6#国产精品$75#情色综艺$59",
+                "分类url": "https://www.b404jp.cc/index.php/vod/type/id/{cateId}/page/{catePg}.html",
+                "直接播放": "1"
+            }
+        },
+        
+  
+{
+            "key": "soporn",
+            "name": "🔞soporn(T)",
+            "type": 3,
+            "api": "csp_XBPQ",
+            "jar": "./lib/XBPQ.jar",
+            "ext": {
+                "直接播放": "1",
+                "嗅探词": "index.m3u8",
+                "简介": "name=\"description\" content=\"&&\"/>",
+                "分类url": "https://www.anticasf.com/cn/tag/{cateId}?page={catePg}"
+            }
+        },
+
+
+{
+      "key": "aoo.qoqoavideo2.sbs",
+      "name": "🔞顶级国产",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "playerType": 2,
+      "searchable": 1,
+      "quickSearch": 1,
+      "jar":"./lib/XBPQ.jar",
+      "filterable": 1,
+	  "style":{ "type":"rect", "ratio":1.33 },
+      "ext": {
+        "嗅探词": ".m3u8#.mp4#.m3u8?#freeok.mp4",
+
+        "分类url": "https://w15o.qoqoavideo2.xyz/vodtype/{cateId}/page/{catePg}.html",
+        "分类": "中文字幕$154#国产情色$151#日本无码$162#动漫$150#国产传媒$146#少女萝莉$164",
+             "页面代理":"127.0.0.1:10172"
+      }
+
+    },
+    
+    
+    
+{
+            "key": "langqun",
+            "name": "🔞 | 狼群影院",
+            "type": 3,
+            "changeable": 1,
+            "searchable": 1,
+            "playerType": 0,
+            "quickSearch": 1,
+            "filterable": 1,
+            "api": "csp_XBPQ",
+            "jar": "./lib/XBPQ.jar",
+            "ext":{
+            "站名": "2028P",
+            "主页url": "http://www.2028p.com",
+            "直接播放":"1",
+            "页面代理":"proxy",
+            "搜索url":"http://2028p.com/vodsearch/-------------/?wd={wd}",
+            "分类": "无码$1#中文av$6#国产$2#制服巨乳$7#欧美$3#人妻乱伦$8#有码$4#日韩$9#自拍$10",
+            "分类url": "http://2028p.com/vodshow/{cateId}--{by}------{catePg}---/"
+             }
+            },
+
+
+        
+        {
+      "key": "黑料",
+      "name": "🔞黑料网",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "searchable": 1,
+      "quickSearch": 1,
+           "jar": "./lib/XBPQ.jar",
+      "filterable": 1,
+      "ext": {
+        "直接播放": "1",
+        "数组": "class=\"cursor-pointer\" data-v-a51695bc&&</a>",
+        "图片": "onload=\"&&\"", 
+               
+             "页面代理":"proxy",
+        "标题": "title\" data-v-a51695bc>&&</div>",
+        "链接": "href=\"&&\"",
+        "播放链接": "\"url\":\"&&\"",
+        "分类url": "https://97.lutnnf.com/category/{cateId}/{catePg}.html",
+        "分类": "独家爆料&网红明星&反差女友&校园政坛&性爱课堂&奇闻异事&热点吃瓜&今日黑料&经典大瓜&黑料历史&每日热瓜",
+        "分类值": "9&1&4&2&12&3&7&6&8&10&11"
+      }
+    },
+    
+    {
+            "key": "免費AV線上看",
+            "name": "🔞 |免費AV線上看",
+            "type": 1,
+            "api": "https://c.mdvod.cc/api.php/provide/vod/?ac=list",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 0
+        },
+    
+   {
+			"key": "drpy_js_奇珍异兽",
+			"name": "🔞29片库",
+			"type": 3,
+			"changeable":1, 
+			"playerType": 2,
+					"timeout": 1,
+			
+			"api": "https://github.com/guot55/yg/raw/main/js/drpy2.min.js",
+			"ext": "https://github.com/guot55/yg/raw/main/js/29片库[密].js",
+					"style": {
+				"type": "rect",
+				"ratio": 1.5
+			}
+		},
+
+{
+            "key": "Xojav",
+            "name": "🔞XOJav",
+            "type": 3,
+            "api": "csp_Xojav",
+            "searchable": 1,
+            "quickSearch": 1,
+            "changeable": 1,
+            "filterable": 0,
+            "timeout": 60,
+            "ext": "null$$$proxy",
+            "style": {
+                "type": "rect",
+                "ratio": 1.5
+            }
+        },
+
+ 
+ {
+      "key": "xin91",
+      "name":" 🔞新91┃💠",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "jar": "./lib/XBPQ.jar",
+      "style": {
+        "type": "rect",
+        "ratio": 1.5
+      },
+      "ext": {
+        "主页url":"https://www.34gaobk.com/index.html",
+        "数组":"class=\"col-lg-3&&</div",
+        "直接播放":"1",
+        "页面代理":"",
+        "分类": "国产视频$25#日本无码$20#日本有码$9#中文字幕$2#三级电影$1#巨乳系列$3#人妻激情$8#欧美极品$18#制服诱惑$16#自拍偷拍$17#强奸乱伦$14#绝美少女$13#首次亮相$12#HEY诱惑$5#独家DMM$4#网红主播$6#日韩精品$10#激情口交$11#动漫电影$15#极骚萝莉$19#HEYZO$21#高潮喷吹$22#自慰颜射$23#波多野结衣$24#天使萌$26#深田咏美$27#吉泽明步$47#天海翼$46#三上悠亚$45#桥本有菜$48#苍井空$49#人妖视频$7",
+        "搜索url":"https://www.34gaobk.com/gaosearch/{wd}-/page/{catePg}/",
+        "分类url":"https://www.34gaobk.com/gaotype/{cateId}_{catePg}.html[https://www.34gaobk.com/gaotype/{cateId}.html]"
+      }
+},
+{
+      "key":"鲨鱼资源",
+      "name":"🔞鲨鱼资源",
+      "type":1,
+      "api":"http://127.0.0.1:10079/p/0/proxy/http://shayuapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch":1,
+      "changeable": 1,
+      "filterable": 1,
+
+      "style":{"type":"rect","ratio":1.33}
+    },
+    
+    {"key":"SeHuaTang","name":"色花堂|磁力","type":3,"api":"csp_SeHuaTang","searchable":1,"quickSearch":1, "changeable":1, "filterable":0, "timeout":60, "ext":"./lib/tokenm.json$$$null$$$proxy",
+                        "style": {
+                                "type": "list",
+                                "ratio": 1.1
+                        }
+    },
+
+{
+         "key":"色花堂",
+            "name":"🔞色花堂 | XBPQ",
+            "type":3,
+            "api":"csp_XBPQ",
+                  "style": {
+        "type": "rect",
+        "ratio": 1.485
+      },
+            "jar": "./lib/XBPQ.jar",
+            "ext":{
+          "数组":"<div class=\"img-box cover-md\">&&</h6>",
+"图片":"data-original=\"&&\"",
+"标题":"<h6 class=\"title\">&&</a>",
+"链接":"href=\"&&\"",
+"副标题":"<div class=\"ribbon-top-left\">&&</span>",
+"线路数组":"<div class=\"item line\">&&</div>[排序:线路一>线路二>线路三]",
+"线路标题":">&&</a>",
+"播放数组":"<div class=\"item line\">&&</div>",
+"影片类型":"<p class=\"sub-title\"&&</p>",
+"简介":"<div class=\"header-left\">&&</div>",
+"播放列表":"<a&&/a>",
+"播放标题":">&&<",
+"播放链接":"href=\"&&\"",
+"分类":"国产精品$1#日韩亚洲$2#自拍偷拍$15#欧美激情$3#主播视频$16#中文字幕$4#日韩无码$11#动漫成人$14#推荐视频$5#同性人妖$6#欧美大片$7#原创国产$8#制服淫穴$9#换脸AI区$10#三级综艺$12#次元动漫$13",
+"分类url":"https://11gaokk.com/typegaokk/{cateId}_{catePg}.html[https://11gaokk.com/typegaokk/{cateId}.html"
+            }
+        },
+		
+{"key":"黄色仓库","name":"🔞黄色仓库","type":3,"api":"csp_XBPQ","jar":"./lib/XBPQ.jar","style":{"ratio":1.7},
+            "ext": {
+        "搜索url":"http://oy.oyxx-1.eu.org/hs1.php?u=/vodsearch/{wd}----------{pg}---.html",
+        "主页url":"http://oy.oyxx-1.eu.org/hs1.php/",
+        "链接前缀":"http+://oy.oyxx-1.eu.org/hs1.php?u=",
+        "简介":"时间：&&<",
+        "副标题":"❤️+fa fa-heart\"></i>&&<+🔥+\"fa fa-eye\"></i>&&<",
+                "分类": "日韩AV$1#国产系列$2#欧美$3#成人动漫$4#无码中文$8#有码中文$9#日本无码$10#日本有码$7#国产视频$15#欧美高清$21#动漫剧情$22",
+        "分类url": "http://oy.oyxx-1.eu.org/hs1.php?u=vodtype/{cateId}-{catePg}.html;;zm"
+            }
+        },
+
+{"key":"KK写真资源","name":"🔞KK资源","playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url=","type":1,"api":"http://127.0.0.1:10079/p/0/proxy/https://kkzy.me/api.php/provide/vod/","searchable":0,"quickSearch":1,"filterable":1},
+
+{
+      "key": "Supjav",
+      "name": "🏆Supjav",
+      "type": 3,"viewType": 1,
+      "api": "csp_Supjav",
+      "searchable": 1,
+      "jar":"https://gh.315600.xyz/https://github.com/franksun1211/TVBOX/raw/main/APP/JAR/custom_spider-fm.jar"
+    },
+
+
+		{"key": "push_agent","name": "推送","type": 3,"api": "csp_Push","changeable":0, "timeout":30, "ext":"./lib/tokenm.json"}
+],
+
+"doh":[{"name":"Google","url":"https://dns.google/dns-query","ips":["8.8.4.4","8.8.8.8"]},{"name":"Cloudflare","url":"https://cloudflare-dns.com/dns-query","ips":["1.1.1.1","1.0.0.1","2606:4700:4700::1111","2606:4700:4700::1001"]},{"name":"AdGuard","url":"https://dns.adguard.com/dns-query","ips":["94.140.14.140","94.140.14.141"]},{"name":"DNSWatch","url":"https://resolver2.dns.watch/dns-query","ips":["84.200.69.80","84.200.70.40"]},{"name":"Quad9","url":"https://dns.quad9.net/dns-quer","ips":["9.9.9.9","149.112.112.112"]}],
+"logo":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1716545739254/fc1b89e152cd4aa28d295107cb6c56c9.gif",
+"lives":[
+
+
+		{
+				"name": "18+",
+				"type": 0,
+				"url": "./smart.txt",
+				"playerType": 1,
+				"ua": "okhttp/3.12.13",
+				"epg": "http://127.0.0.1:10079/p/0/proxy/https://315600.xyz/epg.php?ch={name}&date={date}",
+				"logo": "http://127.0.0.1:10079/p/0/proxy/https://epg.112114.xyz/logo/{name}.png"
+			},
+
+			{
+				"name": "安博",
+				"type": 0,
+				"url": "./安博.txt",
+				"playerType": 1,
+				"ua": "okhttp/3.12.13",
+				"epg": "http://127.0.0.1:10079/p/0/proxy/https://315600.xyz/epg.php?ch={name}&date={date}",
+				"logo": "http://127.0.0.1:10079/p/0/proxy/https://epg.112114.xyz/logo/{name}.png"
+			}
+
+ 
+			
+]
+
+}
