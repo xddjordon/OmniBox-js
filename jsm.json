@@ -56,8 +56,9 @@
             "filterable": 0
         }      
         },
-        {
-			"key": "网盘配置",
+        {"key":"繁荣","name":"繁荣┃App","type":3,"api":"csp_Frong","playerType":1,"ext":"CMy4wLjF8aHR0cDovLzEyMS42Mi4yMy4yMzI6MTk5N3xiMTU4NDBkYXwyNHw1Njg2ODU0MzRGRUM3QzhDMjkwQUU0RkIzMjVGRjEzMHxzaGlqaWVtYW90dnwwOWVlMzUxNmMxY2E4ZWQx"}
+        },
+		{	"key": "网盘配置",
 			"name": "网盘及彈幕配置",
 			"type": 3,
 			"api": "csp_Config",
