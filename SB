@@ -324,7 +324,7 @@ HOY 资讯台 https://api.btbt.im/live?id=hoy-info
 凤凰卫视,http://116.199.110.56:2901/udp/225.1.101.31:7523
 凤凰卫视,http://116.199.110.56:2901/udp/224.1.100.3:11111
 107,#genre#
-TVB无线新闻台,http://mywlkj.ddns.net:754/tv/gw9d.php?id=25#https://tv.iill.top/tvb/2
+TVB无线新闻台,http://live.cooltv.top/tv/tvb.php?id=0&hq#http://live.cooltv.top/tv/tvb.php?id=0#https://test.zapi.us.kg/?id=tvb-news
 无线新闻台超清,http://170.178.177.98:27347/livehttpplay?channel_id=30024 
 无线新闻台高清,http://170.178.177.98:27347/livehttpplay?channel_id=20123
 凤凰中文1,http://170.178.177.98:27347/livehttpplay?channel_id=30014
