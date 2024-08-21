@@ -70,18 +70,6 @@
             }
         },
         {
-            "key": "haiwaiba",
-            "name": "海外吧",
-            "type": 1,
-            "api": "https://hw8.live/api.php/provide/vod/",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 0
-                    }
-                }
-            }
-        },
-        {
 			"key": "网盘配置",
 			"name": "网盘及彈幕配置",
 			"type": 3,
