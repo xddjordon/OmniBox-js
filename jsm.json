@@ -1,6 +1,52 @@
 {
 	"spider":"./pg.jar",
 	"sites":[
+         {
+            "key": "heimuer",
+            "name": "黑木耳",
+            "type": 1,
+            "api": "https://json.heimuer.xyz/api.php/provide/vod/",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 0,
+            "header": {
+                "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36"
+            },
+            "ext": {
+                "search": {
+                    "url": "https://json.heimuer.xyz/api.php/provide/vod/",
+                    "params": {
+                        "ac": "list",
+                        "wd": "{wd}"
+                    }
+                },
+                "detail": {
+                    "url": "https://json.heimuer.xyz/api.php/provide/vod/",
+                    "params": {
+                        "ac": "detail",
+                        "ids": "{ids}"
+                    }
+                },
+                "list": {
+                    "url": "https://json.heimuer.xyz/api.php/provide/vod/",
+                    "params": {
+                        "ac": "list",
+                        "pg": "{pg}"
+                    }
+                }
+            }
+        },
+        {
+            "key": "haiwaiba",
+            "name": "海外吧",
+            "type": 1,
+            "api": "https://hw8.live/api.php/provide/vod/",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 0
+        }
+    ]
+}
 		{
 			"key":"Youtube",
 			"name":"Youtube",
