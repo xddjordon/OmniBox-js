@@ -56,8 +56,6 @@
             "filterable": 0
         }      
         },
-        {"key":"繁荣","name":"繁荣┃App","type":3,"api":"csp_Frong","playerType":1,"ext":"CMy4wLjF8aHR0cDovLzEyMS42Mi4yMy4yMzI6MTk5N3xiMTU4NDBkYXwyNHw1Njg2ODU0MzRGRUM3QzhDMjkwQUU0RkIzMjVGRjEzMHxzaGlqaWVtYW90dnwwOWVlMzUxNmMxY2E4ZWQx"}
-        },
 		{	"key": "网盘配置",
 			"name": "网盘及彈幕配置",
 			"type": 3,
@@ -70,7 +68,6 @@
 				"ratio": 1.5
 			}
 		},
-		{"key":"csp_LiteApple","name":"🍎小苹果","type":3,"api":"csp_LiteApple","searchable":1,"quickSearch":1,"filterable":1,"changeable":1},
         {"key":"Local","name":"本地","type":3,"api":"csp_Local"},
 		{"key":"PushShare","name":"我的资源分享","type":3, "api":"csp_PushShare","searchable":1,"quickSearch":1, "changeable":1, "filterable":0, "timeout":60, "ext":"./lib/tokenm.json$$$./lib/pushshare.txt$$$db$$$1",
 			"style": {
