@@ -52,7 +52,17 @@
             "api": "https://cjhwba.com/api.php/provide/vod/",
             "searchable": 1,
             "quickSearch": 1,
-            "filterable": 0      
+            "filterable": 0 
+        },    
+        {
+            "key": "苹果",
+            "name": "🍎苹果┃不卡",
+            "type": 3,
+            "api": "csp_LiteApple",
+            "searchable": 1,
+            "quickSearch": 1,
+            "jar":"./jar/fan.jar;md5;a610e504d51ef5a186ffb53c7c8072ac",
+            "changeable": 1     
         },
 		{	"key": "网盘配置",
 			"name": "网盘及彈幕配置",
