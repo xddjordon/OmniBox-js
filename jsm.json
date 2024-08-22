@@ -44,7 +44,6 @@
             "filterable": 0,
             "header": {
                 "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36"
-            }
         },
         {
             "key": "haiwaiba",
@@ -53,8 +52,7 @@
             "api": "https://cjhwba.com/api.php/provide/vod/",
             "searchable": 1,
             "quickSearch": 1,
-            "filterable": 0
-        }      
+            "filterable": 0      
         },
 		{	"key": "网盘配置",
 			"name": "网盘及彈幕配置",
@@ -66,7 +64,6 @@
 			"style": {
 				"type": "rect",
 				"ratio": 1.5
-			}
 		},
         {"key":"Local","name":"本地","type":3,"api":"csp_Local"},
 		{"key":"PushShare","name":"我的资源分享","type":3, "api":"csp_PushShare","searchable":1,"quickSearch":1, "changeable":1, "filterable":0, "timeout":60, "ext":"./lib/tokenm.json$$$./lib/pushshare.txt$$$db$$$1",
