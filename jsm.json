@@ -44,9 +44,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 0
-        }
-    ]
-}
+        },
 		{
 			"key":"Youtube",
 			"name":"Youtube",
