@@ -1,12 +1,4 @@
 广东移动央视卫视 V4,#genre#
-重温经典,https://pi.0472.org/livetv/cwjd.m3u8
-凤,http://ali.hlspull.yximgs.com/live/l3w1tt2dkzvpukruupu001-golive.flv#http://pi.0472.org/tv/cbn.php?id=xfjcHD
-资,http://ali.hlspull.yximgs.com/live/l3w1tt2dkzvpukruupu002-golive.flv
-香,http://ali.hlspull.yximgs.com/live/l3w1tt2dkzvpukruupu003-golive.flv
-翡翠台,http://php.jdshipin.com:8880/TVOD/iptv.php?id=fct4
-21,http://www.mytvsuper.us.kg/live.php?id=feicui
-2,http://www.mytvsuper.us.kg/live.php?id=wirelessnewschannel
-HOY TV,http://cdn3.1678520.xyz/live/?id=hoy
 CCTV1,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226016/index.m3u8 
 CCTV2,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225588/index.m3u8 
 CCTV3,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226021/index.m3u8 
@@ -186,15 +178,15 @@ CETV-4,http://[2409:8087:1a0b:df::4020]:80/ottrrs.hl.chinamobile.com/PLTV/888888
 广东新闻HD,http://ddns.cyruslee.top:8888/udp/239.77.0.4:5146
 广东珠江HD,http://ddns.cyruslee.top:8888/udp/239.77.0.114:5146
 广东珠江标清,http://ddns.cyruslee.top:8888/udp/239.77.0.3:5146
-广东南方HD,http://jt.zorua.cn:8787/udp/239.77.0.215:5146
-广东南方HD标清,http://jt.zorua.cn:8787/udp/239.77.0.9:5146
-广东体育HD,http://jt.zorua.cn:8787/udp/239.77.0.168:5146
-广东体育标清,http://jt.zorua.cn:8787/udp/239.77.0.6:5146
-广东公共HD,http://jt.zorua.cn:8787/udp/239.77.0.225:5146
-广东公共HD标清,http://jt.zorua.cn:8787/udp/239.77.0.5:5146
-广东新闻HD,http://jt.zorua.cn:8787/udp/239.77.0.4:5146
-广东珠江HD,http://jt.zorua.cn:8787/udp/239.77.0.114:5146
-广东珠江标清,http://jt.zorua.cn:8787/udp/239.77.0.3:5146
+广东南方HD,http://alvin.ergotron.net:8000/udp/239.77.0.215:5146
+广东南方HD标清,http://alvin.ergotron.net:8000/udp/239.77.0.9:5146
+广东体育HD,http://alvin.ergotron.net:8000/udp/239.77.0.168:5146
+广东体育标清,http://alvin.ergotron.net:8000/udp/239.77.0.6:5146
+广东公共HD,http://alvin.ergotron.net:8000/udp/239.77.0.225:5146
+广东公共HD标清,http://alvin.ergotron.net:8000/udp/239.77.0.5:5146
+广东新闻HD,http://alvin.ergotron.net:8000/udp/239.77.0.4:5146
+广东珠江HD,http://alvin.ergotron.net:8000/udp/239.77.0.114:5146
+广东珠江标清,http://alvin.ergotron.net:8000/udp/239.77.0.3:5146
 广东南方HD,http://218.15.214.115:10000/udp/239.77.0.215:5146
 广东南方HD标清,http://218.15.214.115:10000/udp/239.77.0.9:5146
 广东体育HD,http://218.15.214.115:10000/udp/239.77.0.168:5146
@@ -255,10 +247,18 @@ CETV-4,http://[2409:8087:1a0b:df::4020]:80/ottrrs.hl.chinamobile.com/PLTV/888888
 广州法治,http://php.jdshipin.com:8880/gztv.php?id=fazhi
 广州南国都市,http://php.jdshipin.com:8880/gztv.php?id=shenghuo
 TVB,#genre#
-求索动物,https://tvb1.315600.xyz/itv/wasusyt/6000000002000010046 
-求索纪录,https://tvb1.315600.xyz/itv/wasusyt/6000000002000032052
-求索科学,https://tvb1.315600.xyz/itv/wasusyt/6000000002000032344
-求索生活,https://tvb1.315600.xyz/itv/wasusyt/6000000002000003382
+翡翠台,http://php.jdshipin.com:8880/TVOD/iptv.php?id=fct
+华丽翡翠台,http://php.jdshipin.com:8880/TVOD/iptv.php?id=huali
+TVB Plus,http://ha.jmied.com/aa/aa.m3u8?auth_key=1661958232-0-0-114df08fce17ecb21f6bf42de85e7600
+TVB Plus,http://php.jdshipin.com:8880/TVOD/iptv.php?id=tvbp
+TVB星河国语,http://php.jdshipin.com:8880/TVOD/iptv.php?id=xinghe
+明珠台,http://php.jdshipin.com:8880/TVOD/iptv.php?id=mzt
+VIUTV,http://php.jdshipin.com:8880/TVOD/iptv.php?id=viutv
+RTHK31,http://php.jdshipin.com:8880/TVOD/iptv.php?id=rthk31
+RTHK32,http://php.jdshipin.com:8880/TVOD/iptv.php?id=rthk32
+千禧经典台,http://php.jdshipin.com:8880/TVOD/iptv.php?id=tvbc
+Astro AOD,http://php.jdshipin.com:8880/TVOD/iptv.php?id=aod
+美亚电影台,http://php.jdshipin.com:8880/TVOD/iptv.php?id=meiya
 广州综合,https://yang-1989.eu.org/gz/zh
 广州新闻,https://yang-1989.eu.org/gz/xw
 广州竞赛,https://yang-1989.eu.org/gz/jj
@@ -334,6 +334,7 @@ HOY 资讯台 https://api.btbt.im/live?id=hoy-info
 凤凰卫视,http://116.199.110.56:2901/udp/224.1.100.3:11111
 107,#genre#
 TVB无线新闻台,http://live.cooltv.top/tv/tvb.php?id=0&hq#http://live.cooltv.top/tv/tvb.php?id=0#https://test.zapi.us.kg/?id=tvb-news
+翡翠台,http://php.jdshipin.com:8880/TVOD/iptv.php?id=fct
 无线新闻台超清,http://170.178.177.98:27347/livehttpplay?channel_id=30024 
 无线新闻台高清,http://170.178.177.98:27347/livehttpplay?channel_id=20123
 凤凰中文1,http://170.178.177.98:27347/livehttpplay?channel_id=30014
@@ -354,11 +355,10 @@ HOY国际,http://170.178.177.98:27347/livehttpplay?channel_id=30037
 星空卫视,http://line.premiumpowers.net/play/live.php?mac=00:1A:79:73:45:10&extension=ts&stream=683118
 星空卫视,http://cdn.jdshipin.com:8880/gd电报专属勿外传231216.php?id=xkws
 油管地波代理,#genre#
-中天新聞台,https://zf.315600.xyz/proxy/http://tvb1.315600.xyz/litv/4gtv-4gtv009
+中新聞台 https://zf.315600.xyz/proxy/http://tvb1.315600.xyz/litv/4gtv-4gtv009
 中天新聞,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV28.m3u8
-中天電視,https://zf.315600.xyz/proxy/http://tvb1.315600.xyz/youtube/oIgbl7t0S_w
 inew,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV01.m3u8
-寰宇新聞台,https://zf.315600.xyz/proxy/http://tvb1.315600.xyz/litv/litv-longturn14
+寰新聞 https://zf.315600.xyz/proxy/http://tvb1.315600.xyz/litv/litv-longturn14
 寰宇新闻,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV02.m3u8
 东森新闻,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV03.m3u8
 凤凰资讯,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV22.m3u8
@@ -519,12 +519,9 @@ HOY,http://123.202.245.120:8009/bysid/78
 奥斯卡获奖作品,http://epg.112114.xyz/douyu/3811092
 跟着贝尔去冒险,http://epg.112114.xyz/douyu/5464884
 虎牙电影轮播,#genre#
-CHC动作电影,http://cg1.hunancatv.cn:9090/live/CHCDZDY_8000.m3u8?t=GybtsMb6rF4QAbWTetat6g%3D%3D&u=HNTV01YU00021202&p=8&cid=100000189&pid=&l=1&d=48555E45F7FC&ip=192.168.197.8&n=CHCDZDY_8000&errorcode=0&sid=Cr7LfDpXE67QA0Nus2tGvg%3D%3D&r=20231212111337&e=20231212151337&nc=RcaFZlcDLlzv&a=1111&pd=60&errorReason=0&v=2&project=WNTV&hlsSessionID=4379470835422696805&srchost=172.16.22.158:8060&gid=f1hKFIYFjbQUf%2BTk5FhuTg%3D%3D
-CHC影迷电影,http://cg6.hunancatv.cn:9090/live/CHCGQ_8000.m3u8?t=VwFiKC8%2Fi8f%2B6CDdOS5f5A%3D%3D&u=HNTV01YU00021202&p=8&cid=10000081&pid=&l=1&d=48555E45F7FC&ip=192.168.197.127&n=CHCGQ_8000&errorcode=0&sid=MlE%2BuV%2FON7MM6310fiBTpg%3D%3D&r=20231212111248&e=20231212151248&nc=bHZFrU2ASl02&a=1111&pd=60&errorReason=0&v=2&project=WNTV&hlsSessionID=4379470835422696237&srchost=172.16.22.158:8060&gid=P%2BUM0yvAUJ7cFgaqUZr56A%3D%3D
-CHC家庭影院,http://cg14.hunancatv.cn:9090/live/CHCJTYY_8000.m3u8?t=D360byGt%2BpZL3Wo1xiFxAw%3D%3D&u=HNTV01YU00021202&p=8&cid=100000190&pid=&l=1&d=48555E45F7FC&ip=192.168.197.125&n=CHCJTYY_8000&errorcode=0&sid=dc0dvd1mPBtLnOcG8ia8jA%3D%3D&r=20231212111401&e=20231212151401&nc=XOLY5A6gm03W&a=1111&pd=60&errorReason=0&v=2&project=WNTV&hlsSessionID=4379470835422697120&srchost=172.16.22.158:8060&gid=DHldhfgdMMpjpVp6NSOZqw%3D%3D
-CHC影迷电影,https://pi.0472.org/livetv/chcym.m3u8
-CHC动作电影,https://pi.0472.org/livetv/chcdz.m3u8
-CHC家庭影院,https://pi.0472.org/livetv/chcjt.m3u8
+CHC电影V6,http://[2409:8087:4c0a:22:1::11]:6410/170000001115/UmaiCHAN6380763222d00/index.m3u8?AuthInfo=9kOOdBn7MFF%2F2bWjKgahUTrwI%2B%2BngB0lPRofcD8hTNSXQZMUEnZPBI3Y%2BI8ABE4PJC%2B6OvlZZw5ubC%2FbrIdxFJJY1CcAGU%2BYDDQV9oJ%2FVqQ 
+CHC高清电影V6,http://[2409:8087:4c0a:22:1::11]:6410/170000001115/UmaiCHAN6380764b172c9/index.m3u8?AuthInfo=9kOOdBn7MFF%2F2bWjKgahUTrwI%2B%2BngB0lPRofcD8hTNS8qWmEGeaUedzcFVVumqf9cm8lJoOcrIZueLbqOJTuoPV%2FwBk6CoHYGFV14SkLW04 
+CHC家庭影院V6,http://[2409:8087:4c0a:22:1::11]:6410/170000001115/UmaiCHAN63807601b19dd/index.m3u8?AuthInfo=9kOOdBn7MFF%2F2bWjKgahUTrwI%2B%2BngB0lPRofcD8hTNRxu2SqX2RKsLT0S7AyQ8XopIVrD6IJGxdajeuKy4iZqZ4tkZuiEpwSRPszF6PIvg4
 CHC家庭影院,http://171.116.99.219:8085/rtp/226.0.2.240:9820
 CHC高清电影,http://home.yulei.online:9999/rtp/226.0.2.93:8004
 CHC作电影,http://115.60.241.249:2000/rtp/225.1.4.208:1261
