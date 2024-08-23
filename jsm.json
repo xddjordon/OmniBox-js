@@ -59,6 +59,16 @@
 				"ratio": 1.5
 			}
 		},
+        {
+            "key": "haiwaiba",
+            "name": "华为吧",
+            "type": 1,
+            "api": "https://cjhwba.com/api.php/provide/vod/",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 0
+        }
+        },
 		{"key":"Local","name":"本地","type":3,"api":"csp_Local"},
 		{"key":"PushShare","name":"我的资源分享","type":3, "api":"csp_PushShare","searchable":1,"quickSearch":1, "changeable":1, "filterable":0, "timeout":60, "ext":"./lib/tokenm.json$$$./lib/pushshare.txt$$$db$$$1",
 			"style": {
