@@ -247,8 +247,6 @@ CETV-4,http://[2409:8087:1a0b:df::4020]:80/ottrrs.hl.chinamobile.com/PLTV/888888
 广州法治,http://php.jdshipin.com:8880/gztv.php?id=fazhi
 广州南国都市,http://php.jdshipin.com:8880/gztv.php?id=shenghuo
 TVB,#genre#
-VIUTV,http://cdn12.1678520.xyz/live/?id=viu
-Viu剧集台,http://cdn12.1678520.xyz/live/?id=viu2
 华丽翡翠台,http://php.jdshipin.com:8880/TVOD/iptv.php?id=huali
 TVB Plus,http://php.jdshipin.com:8880/TVOD/iptv.php?id=tvbp
 TVB星河国语,http://php.jdshipin.com:8880/TVOD/iptv.php?id=xinghe
@@ -294,6 +292,8 @@ myTV SUPER 直播足球3台,http://www.mytvsuper.us.kg/live.php?id=mytvsuper3
 myTV SUPER 直播足球4台,http://www.mytvsuper.us.kg/live.php?id=mytvsuper4
 myTV SUPER 直播足球5台,http://www.mytvsuper.us.kg/live.php?id=mytvsuper5
 myTV SUPER 直播足球6台,http://www.mytvsuper.us.kg/live.php?id=mytvsuper6
+VIUTV,http://cdn12.1678520.xyz/live/?id=viu
+Viu剧集台,http://cdn12.1678520.xyz/live/?id=viu2
 广州综合,https://yang-1989.eu.org/gz/zh
 广州新闻,https://yang-1989.eu.org/gz/xw
 广州竞赛,https://yang-1989.eu.org/gz/jj
