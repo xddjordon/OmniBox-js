@@ -25,17 +25,7 @@
 				"ratio": 1.77
 			}
 		},
-         {
-            "key": "heimuer",
-            "name": "黑木耳",
-            "type": 1,
-            "api": "https://json.heimuer.xyz/api.php/provide/vod/",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 0,
-            "header": {
-                "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36"
-        }        
+     {"key":"php_heimuer","name":"🫐黑木耳(无广)","type":4,"api":"https://t4.doube.eu.org/app/index.php?site=webheimuer","searchable":1,"quickSearch":0,"filterable":0,"changeable":0},        
         },
 		{
 			"key": "豆瓣",
