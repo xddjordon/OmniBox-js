@@ -306,15 +306,11 @@ myTV SUPER 直播足球6台,http://www.mytvsuper.us.kg/live.php?id=mytvsuper6
 无线新闻台,https://test.zapi.us.kg/?id=tvb-news
 翡翠台广电,http://php.jdshipin.com:8880/TVOD/iptv.php?id=fct
 HOY资讯台,https://test.zapi.us.kg/?id=hoy-info
-经济科教,http://125.92.203.204:8989/udp/239.12.22.2:10001
-广东卫视,http://125.92.203.204:8989/udp/239.12.22.1:10001
-新视觉,http://125.92.203.204:8989/udp/239.12.22.33:10001
-广东体育,http://125.92.203.204:8989/udp/239.12.22.47:10001
-广东珠江,http://125.92.203.204:8989/udp/239.12.22.84:10001
-翡翠台,http://125.92.203.204:8989/udp/239.12.22.121:10001
-明珠台,http://125.92.203.204:8989/udp/239.12.22.122:10001
-凤凰卫视,http://116.199.110.56:2901/udp/225.1.101.31:7523
-凤凰卫视,http://116.199.110.56:2901/udp/224.1.100.3:11111
+广东珠江频道,http://111.229.155.66:7722/timetv.php?type=gdtv&channel=gdzj 
+广东大湾区卫视,http://111.229.155.66:7722/timetv.php?type=gdtv&channel=gdnf 
+广东综艺频道,http://111.229.155.66:7722/timetv.php?type=gdtv&channel=gdzy 
+广东新闻频道,http://111.229.155.66:7722/timetv.php?type=gdtv&channel=gdxw 
+广东体育频道,http://111.229.155.66:7722/timetv.php?type=gdtv&channel=gdty
 107,#genre#
 TVB无线新闻台,http://live.cooltv.top/tv/tvb.php?id=0&hq#http://live.cooltv.top/tv/tvb.php?id=0#https://test.zapi.us.kg/?id=tvb-news
 翡翠台,http://php.jdshipin.com:8880/TVOD/iptv.php?id=fct
@@ -355,6 +351,42 @@ ViuTVsix,http://grandprix2023.asuscomm.com:8889/bysid/96
 HOY TV,https://hoytv-live-stream.hoy.tv/ch77/index-fhd.m3u8
 HOY,https://hoytv-live-stream.hoy.tv/ch78/index-fhd.m3u8
 HOY,http://123.202.245.120:8009/bysid/78
+新视界,#genre#
+TVB 翡翠台,https://test.zapi.us.kg/index.m3u8?id=feicui
+TVB 无线新闻台,https://test.zapi.us.kg/index.m3u8?id=tvb-news
+TVB 黄金翡翠台,https://test.zapi.us.kg/index.m3u8?id=golden-jade
+TVB 黄金华剧台,https://test.zapi.us.kg/index.m3u8?id=golden-chinese-drama
+TVB 千禧经典台,https://test.zapi.us.kg/index.m3u8?id=tvb-classic
+TVB 粤语片台,https://test.zapi.us.kg/index.m3u8?id=tvb-yueyu
+TVB 星河台,https://test.zapi.us.kg/index.m3u8?id=tvb-xinghe
+TVB 亚洲剧台,https://test.zapi.us.kg/index.m3u8?id=tvb-asia-drama
+TVB 无线财经体育资讯台,https://test.zapi.us.kg/index.m3u8?id=tvb-finance
+TVB 娱乐新闻台,https://test.zapi.us.kg/index.m3u8?id=TVB-ylxw
+TVB 明珠台,https://test.zapi.us.kg/index.m3u8?id=pearl
+TVB 华语剧台,https://test.zapi.us.kg/index.m3u8?id=tvb-drama
+凤凰卫视 资讯台,https://test.zapi.us.kg/index.m3u8?id=phtv-info
+凤凰卫视 中文台,https://test.zapi.us.kg/index.m3u8?id=phtv-cn
+凤凰卫视 香港台,https://test.zapi.us.kg/index.m3u8?id=phtv-hk
+HOY 资讯台,https://test.zapi.us.kg/index.m3u8?id=hoy-info
+HOY国际财经,https://test.zapi.us.kg/index.m3u8?id=hoy-ibc
+ViuTV6,https://test.zapi.us.kg/index.m3u8?id=viutv6
+天映经典,https://test.zapi.us.kg/index.m3u8?id=cccm
+星空卫视,https://test.zapi.us.kg/index.m3u8?id=star-xing-kong
+香港卫视,https://test.zapi.us.kg/index.m3u8?id=hks
+澳亚卫视,https://test.zapi.us.kg/index.m3u8?id=mastv
+澳门卫视,https://test.zapi.us.kg/index.m3u8?id=mstv
+澳门莲花卫视,https://test.zapi.us.kg/index.m3u8?id=lotustv
+HKC 18台,https://test.zapi.us.kg/index.m3u8?id=hkc18
+港台电视 31,https://test.zapi.us.kg/index.m3u8?id=rthk31
+港台电视 32,https://test.zapi.us.kg/index.m3u8?id=rthk32
+Now 财经台,https://test.zapi.us.kg/index.m3u8?id=now-finance
+Now 爆谷台,https://test.zapi.us.kg/index.m3u8?id=baogu-movies
+Now 星影台,https://test.zapi.us.kg/index.m3u8?id=now-baogu-superstars
+Now 新闻台,https://test.zapi.us.kg/index.m3u8?id=now-news
+Now 直播台,https://test.zapi.us.kg/index.m3u8?id=now-direct
+Now华剧台,https://test.zapi.us.kg/index.m3u8?id=now-chinese-drama
+NowViu剧集台,https://test.zapi.us.kg/index.m3u8?id=now-viu-drama
+Now Sports精选,https://test.zapi.us.kg/index.m3u8?id=now-sports-prime
 斗鱼轮播,#genre#
 原始技术·澳洲小哥徒手建造,http://103.239.245.89:7885/huya/20985807
 粤语港剧,http://diyp.112114.xyz/douyu/7919720
