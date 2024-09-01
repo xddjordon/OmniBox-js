@@ -62,6 +62,14 @@
             "quickSearch": 1,
             "filterable": 0
         },
+         {
+            "key": "黑木耳克隆",
+            "name": "黑木耳克隆",
+            "type": 4,
+            "api": "http://zhangqun66.xyz/225.php",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 0},
         {"key":"php_heimuer","name":"🫐黑木耳(无广)","type":4,"api":"https://t4.doube.eu.org/app/index.php?site=webheimuer","searchable":1,"quickSearch":0,"filterable":0,"changeable":0},
         {"key":"88看球","name":"⚽88┃看球","type":3,"api":"csp_Kanqiu","searchable":1,"changeable":0,"style":{"type":"list"},
 "timeout":10},
