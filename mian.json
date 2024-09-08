@@ -77,6 +77,7 @@
 "searchable":0,"quickSearch":0,"changeable":0,"timeout":10},
 {"key":"超级影视","name":"超级影视","type":1,"api":"http://cjvip.free.hr/api.php/provide/vod/?ac=list","searchable":0,"changeable":0},
 {"key":"低端影视","name":"低端┃影视","type":3,"api":"http://zhangqun19.serv00.net/php/zq/api/drpy2.min.js","searchable":1,"changeable":1,"ext":"http://zhangqun19.serv00.net/php/zq/js/ddys.js"},
+{"key":"采集集合","name":"采集集合","type":1,"api":"http://zhangqun1818.serv00.net/cjjh.php","searchable":1,"changeable":1},
 		{"key":"团长资源","name":"团长资源|网盘","type":3,"api":"csp_TZFile", "quickSearch":1, "changeable":1, "filterable":1, "timeout":60,"ext":"./lib/tokenm.json$$$noproxy$$$1"},
 		{"key":"欧乐影院","name":"欧乐影院|海外","type":3,"api":"csp_Olevod", "quickSearch":1, "changeable":1, "filterable":1, "timeout":60,"ext":"./lib/tokenm.json$$$null$$$proxy$$$1"},
 		{"key":"Moli","name":"HDmoli|网盘","type":3,"api":"csp_Moli","quickSearch":1, "changeable":1, "filterable":1, "timeout":60, "ext":"./lib/tokenm.json$$$https://www.hdmoli.pro/$$$proxy$$$1$$$./lib/moli.json"},
