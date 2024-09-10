@@ -1,5 +1,5 @@
 {
-"spider":"./ceshi",
+"spider":"./ceshi.jar",
 "sites":[
 {"key":"南瓜","name":"南瓜┃App","type":3,"api":"csp_NanGua","searchable":1,"quickSearch":1,"playerType":1,"filterable":1,"ext":""},
 {"key":"天天","name":"天天┃App","type":3,"api":"csp_TTian","playerType":1,"ext":"baHR0cDovL29wLnlzZHFqcy5jbg=="},
