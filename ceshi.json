@@ -20,7 +20,7 @@
             "key": "金鹰克隆",
             "name": "金鹰克隆",
             "type": 4,
-            "api": "http://127.0.0.1:10079/p/0/null/http://zhangqun1818.serv00.net/jy.php",
+            "api": "http://zhangqun1818.serv00.net/jy.php",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 0
