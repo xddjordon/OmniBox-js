@@ -74,6 +74,24 @@
 "timeout":10},
         {"key":"310js","name":"⚽310┃看球","type":3,"api":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1720319529030/drpy2.min.txt?file=drpy2.min.js","ext":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1720319885145/310.txt","style":{"type":"list"},
 "searchable":0,"quickSearch":0,"changeable":0,"timeout":10},
+{
+            "key": "克隆合集",
+            "name": "克隆合集",
+            "type": 1,
+            "api": "http://127.0.0.1:10079/p/0/null/http://zhangqun1818.serv00.net/klhj.php",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 0
+        },
+               {
+            "key": "直播转点播",
+            "name": "直播转点播",
+            "type": 1,
+            "api": "http://127.0.0.1:10079/p/0/null/http://zhangqun1818.serv00.net/zh/2241-2.php",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 0
+        },
 		{
 			"key": "网盘配置",
 			"name": "网盘及彈幕配置",
