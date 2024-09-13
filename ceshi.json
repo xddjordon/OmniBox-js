@@ -10,17 +10,8 @@
 {
             "key": "克隆合集",
             "name": "克隆合集",
-            "type": 1,
-            "api": "http://127.0.0.1:10079/p/0/null/http://zhangqun1818.serv00.net/klhj.php",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 0
-        },
-               {
-            "key": "直播转点播",
-            "name": "直播转点播",
-            "type": 1,
-            "api": "http://127.0.0.1:10079/p/0/null/http://zhangqun1818.serv00.net/zh/2241-2.php",
+            "type": 4,
+            "api": "http://zhangqun66.xyz/klhj.php",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 0
