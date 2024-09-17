@@ -7,11 +7,11 @@
 {"key":"追剧","name":"追剧┃App","type":3,"api":"csp_TTian","playerType":1,"ext":"daHR0cDovL3oua3pqdHYuY29t"},
 {"key":"木叶","name":"木叶┃App","type":3,"api":"csp_Muye","playerType":1,"ext":"cMS4wLjl8aHR0cDovLzExMy40NS4xMzUuMTAwOjIzNTZ8NWNlOGJmYTB8MTAwOXw1Njg2ODU0MzRGRUM3QzhDMjkwQUU0RkIzMjVGRjEzMHxzaGlqaWVtYW90dnw2YTUwNWM3YjA2N2U2NWIx"},
 {"key":"php_heimuer","name":"🫐黑木耳(无广)","type":4,"api":"https://json.doube.eu.org/app/index.php?site=webheimuer","searchable":1,"quickSearch":0,"filterable":0,"changeable":0},
-{
+   {
             "key": "克隆合集",
             "name": "克隆合集",
             "type": 4,
-            "api": "http://zhangqun66.xyz/klhj.php",
+            "api": "https://api.paoyun.eu.org/klhj.php",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 0
