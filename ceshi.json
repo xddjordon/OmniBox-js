@@ -24,6 +24,53 @@
             "quickSearch": 1,
             "filterable": 0
         },
+        {
+            "key": "采集集合",
+            "name": "采集集合",
+            "type": 1,
+            "api": "https://api.paoyun.eu.org/cjjh.php",
+            "searchable": 1,
+            "changeable": 1
+        },
+         {
+            "key": "超级影视",
+            "name": "超级影视",
+            "type": 1,
+            "api": "http://cjvip.free.hr/api.php/provide/vod/?ac=list",
+            "searchable": 0,
+            "changeable": 0
+        },
+        {
+            "key": "低端影视",
+            "name": "低端┃影视",
+            "type": 3,
+            "api": "https://api.paoyun.eu.org/zq/api/drpy2.min.js",
+            "searchable": 1,
+            "changeable": 1,
+            "ext": "https://api.paoyun.eu.org/zq/js/ddys.js"
+        },
+        {
+            "key": "直播转点播1",
+            "name": "🐼️电视┃直播",
+            "type": 3,
+            "searchable": 0,
+            "timeout": 60,
+            "api": "https://api.paoyun.eu.org/zq/cat/live2vod.js",
+            "style": {
+                "type": "list",
+                "ratio": 1.1
+            },
+            "ext": "https://api.paoyun.eu.org/zq/cat/feimaolive.json"
+        },
+        {
+            "key": "bili",
+            "name": "🅱哔哩┃合集",
+            "type": 3,
+            "api": "csp_Bili",
+            "style": {
+                "type": "list",
+                "ratio": 1.1
+            },
 {
             "key": "金鹰克隆",
             "name": "金鹰克隆",
