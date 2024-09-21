@@ -356,8 +356,11 @@ HOY资讯,mitv://135.148.104.228:19806/f40dc92cdc224868b83be4156ec315dc
 娱乐新闻,mitv://135.148.104.228:19806/05e767dba8fa48e9ba386ed231c94318
 星河,mitv://135.148.104.228:19806/afcbb73766d64754bd8d35fc330aae1c
 电影,mitv://135.148.104.228:19806/3ae0f859370b4f17baec42495be6f043
+美亚电影,mitv://135.148.104.228:19806/81ea49b841454e1c901ac507f231a581
 翡翠台,mitv://135.148.104.228:19806/99b70f5afa114465aa463db0cfed6569
 明珠台,mitv://135.148.104.228:19806/6ea5ab8d22f04024b3fac9bfb2b243aa
+ViuTVsix,mitv://135.148.104.228:19806/ea75ceca822f454bb858845559d5fc55
+ViuTV,mitv://135.148.104.228:19806/956aa1340cd5439689da84cff7a5eaae
 NOW 星影,rtmp://69.230.192.222/live/xy
 广电翡翠,https://short-link.me/gdfct
 TVB 翡翠2,https://short-link.me/yifatvjade2
@@ -422,7 +425,10 @@ HOY,https://hoytv-live-stream.hoy.tv/ch78/index-fhd.m3u8
 HOY,http://123.202.245.120:8009/bysid/78
 super,#genre#
 斗鱼轮播,#genre#
-原始技术·澳洲小哥徒手建造,http://103.239.245.89:7885/huya/20985807
+1905国内电影,http://ygbh.live/1905.php?id=1905a
+1905国外电影,http://ygbh.live/1905.php?id=1905b
+星光视界,http://ali.hlspull.yximgs.com/live/zxcvbnm9852.flv
+重温经典,http://ali.hlspull.yximgs.com/live/awei_cwjd.flv
 粤语港剧,http://diyp.112114.xyz/douyu/7919720
 粤语原声，超清画质,http://diyp.112114.xyz/douyu/9843958
 粤语直播间,http://diyp.112114.xyz/douyu/9610808
@@ -562,6 +568,8 @@ super,#genre#
 奥斯卡获奖作品,http://epg.112114.xyz/douyu/3811092
 跟着贝尔去冒险,http://epg.112114.xyz/douyu/5464884
 虎牙电影轮播,#genre#
+CHC家庭影院,http://ygbh.live/aikmigu.php?id=chcjt
+CHC动作电影,http://ygbh.live/aikmigu.php?id=chcdz
 CHC高清电影,http://home.yulei.online:9999/rtp/226.0.2.93:8004
 CHC作电影,http://115.60.241.249:2000/rtp/225.1.4.208:1261
 CHC家庭影院,http://nas.hssvm.com:8888/udp/225.1.1.213:5002
