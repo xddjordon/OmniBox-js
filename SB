@@ -351,6 +351,9 @@ HOY资讯台,https://test.zapi.us.kg/?id=hoy-info
 广东新闻频道,http://111.229.155.66:7722/timetv.php?type=gdtv&channel=gdxw 
 广东体育频道,http://111.229.155.66:7722/timetv.php?type=gdtv&channel=gdty
 MITV,#genre#
+now新闻,mitv://135.148.104.228:19806/b9ba3f0b06b14fe69ac2cbf51c77d816
+HOY资讯,mitv://135.148.104.228:19806/f40dc92cdc224868b83be4156ec315dc
+娱乐新闻,mitv://135.148.104.228:19806/05e767dba8fa48e9ba386ed231c94318
 星河,mitv://135.148.104.228:19806/afcbb73766d64754bd8d35fc330aae1c
 电影,mitv://135.148.104.228:19806/3ae0f859370b4f17baec42495be6f043
 翡翠台,mitv://135.148.104.228:19806/99b70f5afa114465aa463db0cfed6569
