@@ -353,11 +353,12 @@ HOY资讯台,https://test.zapi.us.kg/?id=hoy-info
 MITV,#genre#
 now新闻,mitv://135.148.104.228:19806/b9ba3f0b06b14fe69ac2cbf51c77d816
 HOY资讯,mitv://135.148.104.228:19806/f40dc92cdc224868b83be4156ec315dc
-TVB娱乐新闻,mitv://135.148.104.228:19806/e77d39049c07479ab0ff57800c6e5b06
-TVB星河,mitv://135.148.104.228:19806/e94f4c244af8464fb06eff4c9da250a6
+TVB娱乐新闻,mitv://135.148.104.228:19806/05e767dba8fa48e9ba386ed231c94318
+TVB星河,mitv://135.148.104.228:19806/afcbb73766d64754bd8d35fc330aae1c
 千禧经典,mitv://135.148.104.228:19806/b3069418cdff4c69bb544e4b1ff04d56
 PopC,mitv://135.148.104.228:19806/3ae0f859370b4f17baec42495be6f043
-黄金翡翠,mitv://135.148.104.228:19806/1444d681fb1b44d4a20ff001c2bb2f7c
+黄金翡翠,mitv://135.148.104.228:19806/99b70f5afa114465aa463db0cfed6569
+明珠,mitv://135.148.104.228:19806/6ea5ab8d22f04024b3fac9bfb2b243aa
 NOW 星影,rtmp://69.230.192.222/live/xy
 广电翡翠,https://short-link.me/gdfct
 TVB 翡翠2,https://short-link.me/yifatvjade2
@@ -779,90 +780,40 @@ RTHK35,https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/stream02/st
 咪咕视频57_5M1080,http://120.196.232.124:8088/PLTV/13/224/3221227954/1.m3u8
 咪咕视频58_5M1080,http://120.196.232.124:8088/PLTV/13/224/3221227956/1.m3u8
 咪咕视频59_5M1080,http://120.196.232.124:8088/PLTV/13/224/3221227960/1.m3u8
-happy港台测试,#genre#
-翡翠台,zlive://38.114.114.155:6678/b79e039cf916301bdf2cd5003dcffcb8
-TVB Plus,zlive://38.114.114.155:6678/fe32c69a556bb89480ea1f91c286a2f0
-无线新闻,zlive://38.114.114.155:6678/fe3d78b8702e7fee9619efdbeb15aa8a
-HK TVB 明珠台,zlive://38.114.114.155:6678/1f84a5336f77af2188f9fcb061f540ba
-HK VIU TV,zlive://38.114.114.155:6678/ab9d631a4107e00bfda05be4cbfc8d06
-now新闻,zlive://38.114.114.155:6678/2dc6788364645f38b1d41715b2e8be23
-Now 财经台,zlive://38.114.114.155:6678/4a18ecc005cf816447a0c0332b09a5a4
-Now 直播台,zlive://38.114.114.155:6678/d8d2a0364aed4a7ecc2270274aba037d
-Now 爆谷星影台,zlive://38.114.114.155:6678/003f20232a0af63646db5ed350aadcfc
-Now 爆谷台,zlive://38.114.114.155:6678/1e4c5560fe858d265485cec9e47609ee
-Now 华剧台,zlive://38.114.114.155:6678/b4b00a2bef59b93569fde7908ffe597f
-Now Viu剧集台,zlive://38.114.114.155:6678/7478284fd70568248a9c4716530cfa69
-Now Sports 精选,zlive://38.114.114.155:6678/2361aeffe3f53749a977ef40b47833f3
-Now Sports 1,zlive://38.114.114.155:6678/16c0e489ccb810f8904462bc65ca95cb
-Now Sports 2,zlive://38.114.114.155:6678/ed852b7a3e762272f2030bfbd47f0850
-Now Sports 3,zlive://38.114.114.155:6678/6bc97b0a2948b027382788922f41c088
-Now Sports 4,zlive://38.114.114.155:6678/5a15231cba8c9a4a8b4d4d5791cc773b
-Now Sports 5,zlive://38.114.114.155:6678/ca2cf9bfb897403ad011ce290a651609
-Now Sports 6,zlive://38.114.114.155:6678/ce8e930e730adcd65102cf2e74f6688c
-Now Sports 7,zlive://38.114.114.155:6678/3b61628b1cfe3700fbf4e40002880567
-Now Sports 英超1台,zlive://38.114.114.155:6678/cf7ab07b68361570dc961419105469c0
-HKC 有线18台(低延时),zlive://38.114.114.155:6678/330680ccf4956126e92d479d720094c2
-HKC 有线18台,zlive://38.114.114.155:6678/16f0a8c2fdb07e9e6b3e221275eb6fee
-SPOTV 1,zlive://38.114.114.155:6678/7573550ce2f00077e861719c6ad34001
-SPOTV 2,zlive://38.114.114.155:6678/6bc36a5fa83441554f0458f483b87db0
-卫视体育台 1,zlive://38.114.114.155:6678/7082201c64dda4c2fb8e0257a50f9fd5
-卫视体育台 2,zlive://38.114.114.155:6678/82a50b3ac55471456ef35339343111a3
-Fight Sports,zlive://38.114.114.155:6678/5a6134cdb0701b5ebb6c2f27e95af2ae
-美亚电影台(粤),zlive://38.114.114.155:6678/f85b8124e71ac472eb3cfa0e16664039
-美亚电影台 (国),zlive://38.114.114.155:6678/d2d0a78b6006363018a18723099792b4
-HBO(粤),zlive://38.114.114.155:6678/32bcd2bcf47a5db4db7419fbc485a0e9
-Cinemax,zlive://38.114.114.155:6678/967cb22aa344eb2c3e88a715fa122035
-Celestial 天映频道(粤),zlive://38.114.114.155:6678/23b807f42fb46d21c3eff9656e26a77a
-Celestial 天映频道(国),zlive://38.114.114.155:6678/8d30cac1e593b2e82b2e894e31ddce98
-CCM 天映经典(粤),zlive://38.114.114.155:6678/dd54373672143f7f41c1fdf563d9bad6
-CCM 天映经典(国),zlive://38.114.114.155:6678/98aaa10c6345098ede9e3542ae585635
-中国电影频道,zlive://38.114.114.155:6678/b94704e71259efdb85ce835db2619be9
-POPC 电影频道,zlive://38.114.114.155:6678/5db3928bd38f723cc58096fde4a2cc08
-Thrill,zlive://38.114.114.155:6678/43b0192a4ad7daa4b375e33f27131ea4
-TVB 黄金翡翠台,zlive://38.114.114.155:6678/9e5d025c2829f35a23a9b765dce5fa2d
-TVB 亚洲剧台,zlive://38.114.114.155:6678/cc5c98253ff8e4420d18db1a0bcadf9e
-TVB 黄金华剧台,zlive://38.114.114.155:6678/3c7ef958f982c491918aa50acefdaac3
-TVB 功夫台 Asia Action TH,zlive://38.114.114.155:6678/41bd0b18f9c954c17f6aef21142480bf
-TVB 粤语片台,zlive://38.114.114.155:6678/d95874d8dfa8cc5976e6740e3ecb5ac9
-TVB 亚洲综艺,zlive://38.114.114.155:6678/9a0a55d5b3d8b02b7346cf7a5cd7d05b
-TVB 千禧经典台,zlive://38.114.114.155:6678/bcee6532e2dfb92425d4b0536cf99313
-TVB 华语剧台(粤),zlive://38.114.114.155:6678/d9e1aa407bc482358e70bc7641bf9c79
-TVB 华语剧台(国),zlive://38.114.114.155:6678/fcbdec3790d9141a52dde693c7d989e8
-TVB 娱乐新闻台,zlive://38.114.114.155:6678/cc49da63657864c7cbc42b640ffc60dc
-TVB 戏曲台,zlive://38.114.114.155:6678/457897a7d74db36e9f8bacddd0cf225e
-TVB 星河(粤),zlive://38.114.114.155:6678/d37357214902b7a9127b6b1d14ab6b6d
-TVB SUPER 18台,zlive://38.114.114.155:6678/dc9d5ebb339c7bcd8d9137c2572907db
-TVB 星河(国),zlive://38.114.114.155:6678/7d9ac8fe6303de5f3a31209185be6b37
-HOY 信息台,zlive://38.114.114.155:6678/e46c3e599bb20155af257929176c87fd
-HOY TV HD,zlive://38.114.114.155:6678/ed77fb6c16ab617317c15ec03227de88
-HOY 香港国际财经,zlive://38.114.114.155:6678/45534bb747f8d3928c4831f0914e11f2
-SUPER Kids Channel CH100,zlive://38.114.114.155:6678/597d9758b2d6daf49d1cfbaa1f7ea250
-Animax CH504,zlive://38.114.114.155:6678/827e6d30df31200e7506794e5703e71d
-ZooMoo CH101,zlive://38.114.114.155:6678/5bb64403178be57a47abd69a72546cc5
-HK 凤凰卫视,zlive://38.114.114.155:6678/800113cac9044f7ec599dce9c8427c59
-HK 凤凰资讯,zlive://38.114.114.155:6678/0b27f271109eb77805bdb59e527314e3
-HK 凤凰香港,zlive://38.114.114.155:6678/1dfce67e2c3c311bac6109e04c73768f
-凤凰卫视美洲台,zlive://38.114.114.155:6678/c6f890c9e81ed5b3aba0cdef378325ea
-RTHK 31,zlive://38.114.114.155:6678/9a13fff662f2afa5e352eaf33128699f
-RTHK 32,zlive://38.114.114.155:6678/87d30614764340b71970261cb9826322
-RTHK 33,zlive://38.114.114.155:6678/da2e9b31c4da6343c3fa1ccb1fe31bf1
-RTHK 34,zlive://38.114.114.155:6678/792c515a9f2d5e310e0c35d09020d69f
-RTHK 35,zlive://38.114.114.155:6678/0bbc87c8813c74eb60b2f806a2210941
-TVB 星河频道,http://v2h.jdshipin.com/xinghe/xinghe.stream/chunklist.m3u8
-TVB 亚洲武侠台,http://v2h.jdshipin.com/asia_action/asia_action.stream/chunklist.m3u8
-功夫台,http://v2h.jdshipin.com/asia_action/asia_action.stream/chunklist.m3u8
-星河频道,http://v2h.jdshipin.com/xinghe/xinghe.stream/chunklist.m3u8
-翡翠台,http://v2h.jdshipin.com/jade/jade.stream/chunklist.m3u8
-娱乐新闻台,http://v2h.jdshipin.com/enew/enew.stream/chunklist.m3u8
-直播台,http://v2h.jdshipin.com/liveshow/liveshow.stream/chunklist.m3u8
-Now SPORTS,http://119.23.61.191:8088/HK/nowbg/hls.m3u8 
-Now 新闻台,http://58.87.99.251:8090/HK/nowxingying/hls.m3u8
-HOYTV,https://hoytv-live-stream.hoy.tv/ch77/index-fhd.m3u8
-HOY资讯台,https://hoytv-live-stream.hoy.tv/ch78/index-fhd.m3u8
-TVBJ2,http://50.7.238.114:8278/j2_twn/playlist.m3u8?tid=MA8A1176878411768784&ct=19225&tsum=fea41bb592165942b9971148376f8b70
-动物星球,http://50.7.238.114:8278/animalplanet_twn/playlist.m3u8?tid=MABA3681856636818566&ct=18393&tsum=2066d4c793195f8449577d35af941288
-动物星球,http://198.16.100.90:8278/animalplanet_twn/playlist.m3u8?tid=m4da2c053371613331372&ct=17874&tsum=4481f502bb91c2c67964feecfbc4b702
-动物星球,http://198.16.100.90:8278/animalplanet_twn/playlist.m3u8?tid=MABA3681856636818566&ct=18393&tsum=2066d4c793195f8449577d35af941288
-翡翠台,http://198.16.100.90:8278/jade_twn/playlist.m3u8?tid=ME6E1330319113303191&ct=19225&tsum=d76985c4965fd63807e131035f66af09
-星河台,http://198.16.100.90:8278/tvbxinhe_twn/playlist.m3u8?tid=ME2E8352893183528931&ct=19225&tsum=5f852c878e02000708a055c6b08a9405
-
+港台测试,#genre#
+凤凰中文台,http://185.81.28.58/🥝.php?id=9936695abc4b24ad02c83f4a41796871
+凤凰资讯台,http://185.81.28.58/🥝.php?id=b52ed95ecc9995cb7a418061040c740f
+凤凰香港台,http://185.81.28.58/🥝.php?id=3e1c841a88936f2516958c3c589efc85
+香港卫视台,http://185.81.28.58/🥝.php?id=656b70679ca483c9280789dfc308a1e3
+星空卫视台,http://185.81.28.58/🥝.php?id=bc420cf8383e85e20fbd61ff9d072254
+有线新闻台,http://185.81.28.58/🥝.php?id=866cf26f36cfa99e8de0d0c36d4b9dc6
+无线新闻台,http://185.81.28.58/🥝.php?id=f7b4583df4a36084ee912dbe42ae7432
+now新闻台,http://185.81.28.58/🥝.php?id=56ea1688e2d6bffbbadf29655b0f4356
+Plus无线台,http://185.81.28.58/🥝.php?id=6c926e1cfe37408a9fc33d9666854c33
+TVB1_综台,http://185.81.28.58/🥝.php?id=8fd573ce089e562656ce0be2d7fa6a63
+TVBJ1综台,http://185.81.28.58/🥝.php?id=0981ce8102e6e0148d5f1ab4da5ee816
+TVB剧集台,http://185.81.28.58/🥝.php?id=fe642fba30e681b66b6381423be271a1
+VIUTV粤台,http://185.81.28.58/🥝.php?id=4f0dd8b20a195bdf2dcf5540f665ee0b
+有线综合台,http://185.81.28.58/🥝.php?id=c3c34350c64a0351fbe756481b422f61
+有线赛讯台,http://185.81.28.58/🥝.php?id=1e9bda97a3822f3a09e7e3a3714409b8
+无线翡翠台,http://185.81.28.58/🥝.php?id=ca9b19519b657d524c001ef858181b5d
+无线明珠台,http://185.81.28.58/🥝.php?id=cadf460aacc566024c43c7c43091734c
+无线生活台,http://185.81.28.58/🥝.php?id=77c4764dfdb53dcce1e0655b73e8bff0
+无线星河台,http://185.81.28.58/🥝.php?id=a3ac097f949ef65cad4cf98c3b8c68bb
+无线功夫台,http://185.81.28.58/🥝.php?id=f8b447ab6d47120a36e83ba78cbad622
+天映经典台,http://185.81.28.58/🥝.php?id=95fbe855a1df5dc78b38a61bc64e7e9e
+pₒₚc电影台,http://185.81.28.58/🥝.php?id=207f66479c7bc674042eafc3a84a1f83
+now爆谷台,http://185.81.28.58/🥝.php?id=2f7f73063b6a69d8fd0d3f30a160ba2e
+now星影台,http://185.81.28.58/🥝.php?id=44c87e7ae698b41e4bd6337676c349e8
+now华剧台,http://185.81.28.58/🥝.php?id=2bbbd81fc6c51c7da97839701c0bd5b3
+now剧集台,http://185.81.28.58/🥝.php?id=54799d0d4a8a5a23288e8538cb8033d6
+now紫金台,http://185.81.28.58/🥝.php?id=bac6bee6383501272f8f9d614bc38c7e
+now财经台,http://185.81.28.58/🥝.php?id=fc1bf388c4f67226b5604460d55f3418
+now直播台,http://185.81.28.58/🥝.php?id=ae09426f66653b94f8c6415374147556
+澳门莲花台,http://185.81.28.58/🥝.php?id=2d267162eb55f961871560106c143a50
+中国电影台,http://185.81.28.58/🥝.php?id=dfc5e2217c10d2abe2ed38e3c2ccde04
+thrill电影台,http://185.81.28.58/🥝.php?id=a5f799ea7465e196f726736ff8551980
+tvbs亚洲台,http://185.81.28.58/🥝.php?id=84c9990043a8c6efec2ae99d160efd9a
+WOWTV台,http://185.81.28.58/🥝.php?id=75ae60d391c1f2f40a1a0b522577a739
+KTSF_26台,http://185.81.28.58/🥝.php?id=f8e5cc3f6f73349b505e323e8c88025e
+Krall_TV台,http://185.81.28.58/🥝.php?id=91351414823bd4266b69f59ecc64f49b
