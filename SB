@@ -1,5 +1,4 @@
 广东移动央视卫视 V4,#genre#
-测试,http://avd.iptviptv.site:9694/hls/451/index.m3u8
 CCTV1,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226016/index.m3u8 
 CCTV2,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225588/index.m3u8 
 CCTV3,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226021/index.m3u8 
@@ -452,7 +451,34 @@ TVB无线新闻台,http://live.cooltv.top/tv/tvb.php?id=0&hq#http://live.cooltv.
 广东科教HD,http://benhaha.top:8888/udp/239.20.0.102:2002
 广东体育FHD,http://benhaha.top:8888/udp/239.20.0.97:3012
 广东体育HD,http://benhaha.top:8888/udp/239.20.0.103:2004
-油管地波代理,#genre#
+油管地波广电v6,#genre#
+翡翠台(广电),http://avd.iptviptv.site:9694/hls/99/index.m3u8
+明珠台,http://avd.iptviptv.site:9694/hls/103/index.m3u8
+翡翠台(原版),http://avd.iptviptv.site:9694/hls/98/index.m3u8
+千禧经典台,http://avd.iptviptv.site:9694/hls/901/index.m3u8
+翡翠台4k,http://avd.iptviptv.site:9694/hls/902/index.m3u8
+Animax,http://avd.iptviptv.site:9694/hls/903/index.m3u8
+美亚电影台,http://avd.iptviptv.site:9694/hls/904/index.m3u8
+TVB PLUS,http://avd.iptviptv.site:9694/hls/905/index.m3u8
+无线新闻台,http://avd.iptviptv.site:9694/hls/906/index.m3u8
+天映經典頻道,http://avd.iptviptv.site:9694/hls/914/index.m3u8
+黃金翡翠台,http://avd.iptviptv.site:9694/hls/916/index.m3u8
+凤凰香港,http://avd.iptviptv.site:9694/hls/730/index.m3u8
+凤凰中文,http://avd.iptviptv.site:9694/hls/731/index.m3u8
+凤凰资询,http://avd.iptviptv.site:9694/hls/732/index.m3u8
+新视觉,http://avd.iptviptv.site:9694/hls/717/index.m3u8
+CHC家庭影院,http://avd.iptviptv.site:9694/hls/700/index.m3u8
+CHC动作电影,http://avd.iptviptv.site:9694/hls/701/index.m3u8
+CHC影迷电影,http://avd.iptviptv.site:9694/hls/702/index.m3u8
+星空卫视,http://avd.iptviptv.site:9694/hls/703/index.m3u8
+广东珠江,http://avd.iptviptv.site:9694/hls/451/index.m3u8
+大湾区卫视,http://avd.iptviptv.site:9694/hls/452/index.m3u8
+广州综合,http://avd.iptviptv.site:9694/hls/453/index.m3u8
+广东新闻,http://avd.iptviptv.site:9694/hls/454/index.m3u8
+广东民生,http://avd.iptviptv.site:9694/hls/455/index.m3u8
+广东体育,http://avd.iptviptv.site:9694/hls/456/index.m3u8
+广东经济科教,http://avd.iptviptv.site:9694/hls/457/index.m3u8
+广东影视,http://avd.iptviptv.site:9694/hls/458/index.m3u8
 中新聞台,https://zf.315600.xyz/proxy/http://tvb1.315600.xyz/litv/4gtv-4gtv009
 中天電視,https://zf.315600.xyz/proxy/http://tvb1.315600.xyz/youtube/oIgbl7t0S_w
 寰宇新闻,https://4gtv.livednow.us.kg/litv/litv-longturn14
