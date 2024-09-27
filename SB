@@ -883,28 +883,21 @@ RTHK35,https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/stream02/st
 咪咕视频57_5M1080,http://120.196.232.124:8088/PLTV/13/224/3221227954/1.m3u8
 咪咕视频58_5M1080,http://120.196.232.124:8088/PLTV/13/224/3221227956/1.m3u8
 咪咕视频59_5M1080,http://120.196.232.124:8088/PLTV/13/224/3221227960/1.m3u8
-港台代理,#genre#
-有线新闻台,http://185.81.28.58/🥝.php?id=866cf26f36cfa99e8de0d0c36d4b9dc6
-无线新闻台,http://185.81.28.58/🥝.php?id=f7b4583df4a36084ee912dbe42ae7432
-now新闻台,http://185.81.28.58/🥝.php?id=56ea1688e2d6bffbbadf29655b0f4356
-Plus无线台,http://185.81.28.58/🥝.php?id=6c926e1cfe37408a9fc33d9666854c33
-TVB1_综台,http://185.81.28.58/🥝.php?id=8fd573ce089e562656ce0be2d7fa6a63
-TVBJ1综台,http://185.81.28.58/🥝.php?id=0981ce8102e6e0148d5f1ab4da5ee816
-TVB剧集台,http://185.81.28.58/🥝.php?id=fe642fba30e681b66b6381423be271a1
-VIUTV粤台,http://185.81.28.58/🥝.php?id=4f0dd8b20a195bdf2dcf5540f665ee0b
-有线综合台,http://185.81.28.58/🥝.php?id=c3c34350c64a0351fbe756481b422f61
-有线赛讯台,http://185.81.28.58/🥝.php?id=1e9bda97a3822f3a09e7e3a3714409b8
-无线翡翠台,http://185.81.28.58/🥝.php?id=ca9b19519b657d524c001ef858181b5d
-无线明珠台,http://185.81.28.58/🥝.php?id=cadf460aacc566024c43c7c43091734c
-无线生活台,http://185.81.28.58/🥝.php?id=77c4764dfdb53dcce1e0655b73e8bff0
-无线星河台,http://185.81.28.58/🥝.php?id=a3ac097f949ef65cad4cf98c3b8c68bb
-无线功夫台,http://185.81.28.58/🥝.php?id=f8b447ab6d47120a36e83ba78cbad622
-天映经典台,http://185.81.28.58/🥝.php?id=95fbe855a1df5dc78b38a61bc64e7e9e
-p电影台,http://185.81.28.58/🥝.php?id=207f66479c7bc674042eafc3a84a1f83
-now爆谷台,http://185.81.28.58/🥝.php?id=2f7f73063b6a69d8fd0d3f30a160ba2e
-now星影台,http://185.81.28.58/🥝.php?id=44c87e7ae698b41e4bd6337676c349e8
-now华剧台,http://185.81.28.58/🥝.php?id=2bbbd81fc6c51c7da97839701c0bd5b3
-now剧集台,http://185.81.28.58/🥝.php?id=54799d0d4a8a5a23288e8538cb8033d6
-now紫金台,http://185.81.28.58/🥝.php?id=bac6bee6383501272f8f9d614bc38c7e
-now财经台,http://185.81.28.58/🥝.php?id=fc1bf388c4f67226b5604460d55f3418
-now直播台,http://185.81.28.58/🥝.php?id=ae09426f66653b94f8c6415374147556
+SM港台,#genre#
+J2(備用),http://50.7.234.10:8278/j2_hkdavid/playlist.m3u8?tid=mc42afe745533&ct=11448811&tsum=755c8ef424899140b1193f5bb22c238d
+J2,http://50.7.234.10:8278/j2_twn/playlist.m3u8?tid=mc42afe745533&ct=11448811&tsum=738a199f35609d2a301521e92667c454
+RHK 31,http://50.7.234.10:8278/rhk31_twn/playlist.m3u8?tid=mc42afe745533&ct=11448811&tsum=0c2a4b33b11082ae75c8a6d414d27b03
+RHK 32,http://50.7.234.10:8278/rhk32_twn/playlist.m3u8?tid=mc42afe745533&ct=11448811&tsum=88f63086f8a2dda795627876840650b2
+TVB 星河,http://50.7.234.10:8278/tvbxinhe_twn/playlist.m3u8?tid=mc42afe745533&ct=11448811&tsum=f0adaad4c16ade012a84d73b2a266ba5
+VIUTV1,http://50.7.234.10:8278/viu1_twn/playlist.m3u8?tid=mc42afe745533&ct=11448811&tsum=9ed42d065b29ec57ca456df8780392ea
+Viu TV 69,http://50.7.234.10:8278/viutv69_hkdavid/playlist.m3u8?tid=mc42afe745533&ct=11448811&tsum=f8ca4b1c21e47dd5381faffaa00791ca
+Viu6,http://50.7.234.10:8278/viusix_twn/playlist.m3u8?tid=mc42afe745533&ct=11448811&tsum=717813846fc6b398ae2d3433772d8b99
+iNews 新聞台,http://50.7.234.10:8278/inews_twn/playlist.m3u8?tid=mc42afe745533&ct=11448811&tsum=102ad86f125243b994ebd0e9aab5d13d
+無線財經資訊台,http://50.7.234.10:8278/tvbcaijing_twn/playlist.m3u8?tid=mc42afe745533&ct=11448811&tsum=b2383938f58845ef03465d7a2deca55c
+珍珠台(備用),http://50.7.234.10:8278/pearl_hkdavid/playlist.m3u8?tid=mc42afe745533&ct=11448811&tsum=c32704a4099499ca56671d3921173939
+珍珠台,http://50.7.234.10:8278/pearl_twn/playlist.m3u8?tid=mc42afe745533&ct=11448811&tsum=d509b893d1027b1ea91458d6a0e3b02d
+翡翠台(備用),http://50.7.234.10:8278/jade_mike/playlist.m3u8?tid=mc42afe745533&ct=11448811&tsum=8d3d38940a39196535a2b9671a7137c6
+翡翠台,http://50.7.234.10:8278/jade_twn/playlist.m3u8?tid=mc42afe745533&ct=11448811&tsum=6955e849ff6cf5029870c9beea45140b
+鳳凰衛視,http://50.7.234.10:8278/phoenixtv_hd/playlist.m3u8?tid=mc42afe745533&ct=11448811&tsum=6d574b0937df2f808418d8e32115e975
+鳳凰資訊,http://50.7.234.10:8278/phoenixinfo_hd/playlist.m3u8?tid=mc42afe745533&ct=11448811&tsum=94c9b15cff25b978e637ccd4720b9f20
+鳳凰香港,http://50.7.234.10:8278/hkphoenix_twn/playlist.m3u8?tid=mc42afe745533&ct=11448811&tsum=abaf823db62b8b65a6960125af1a2933
