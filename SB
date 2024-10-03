@@ -1025,17 +1025,17 @@ RTHK35,https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/stream02/st
 咪咕视频57_5M1080,http://120.196.232.124:8088/PLTV/13/224/3221227954/1.m3u8
 咪咕视频58_5M1080,http://120.196.232.124:8088/PLTV/13/224/3221227956/1.m3u8
 咪咕视频59_5M1080,http://120.196.232.124:8088/PLTV/13/224/3221227960/1.m3u8
-安博港台,#genre#
+SMT港台,#genre#
 J2(備用),http://cookies.elementfx.com/chaojidianshi/chaojidianshi.php?id=j2_hkdavid
 J2,http://cookies.elementfx.com/chaojidianshi/chaojidianshi.php?id=j2_twn
-RHK 31,http://cookies.elementfx.com/chaojidianshi/chaojidianshi.php?id=rhk31_twn
-RHK 32,http://cookies.elementfx.com/chaojidianshi/chaojidianshi.php?id=rhk32_twn
-TVB 星河,http://cookies.elementfx.com/chaojidianshi/chaojidianshi.php?id=tvbxinhe_twn
+RHK31,http://cookies.elementfx.com/chaojidianshi/chaojidianshi.php?id=rhk31_twn
+RHK32,http://cookies.elementfx.com/chaojidianshi/chaojidianshi.php?id=rhk32_twn
+星河,http://cookies.elementfx.com/chaojidianshi/chaojidianshi.php?id=tvbxinhe_twn
 VIUTV1,http://cookies.elementfx.com/chaojidianshi/chaojidianshi.php?id=viu1_twn
-Viu TV 69,http://cookies.elementfx.com/chaojidianshi/chaojidianshi.php?id=viutv69_hkdavid
+ViuTV 69,http://cookies.elementfx.com/chaojidianshi/chaojidianshi.php?id=viutv69_hkdavid
 Viu6,http://cookies.elementfx.com/chaojidianshi/chaojidianshi.php?id=viusix_twn
 iNews 新聞台,http://cookies.elementfx.com/chaojidianshi/chaojidianshi.php?id=inews_twn
-無線財經資訊台,http://cookies.elementfx.com/chaojidianshi/chaojidianshi.php?id=tvbcaijing_twn
+財經資訊台,http://cookies.elementfx.com/chaojidianshi/chaojidianshi.php?id=tvbcaijing_twn
 珍珠台(備用),http://cookies.elementfx.com/chaojidianshi/chaojidianshi.php?id=pearl_hkdavid
 珍珠台,http://cookies.elementfx.com/chaojidianshi/chaojidianshi.php?id=pearl_twn
 翡翠台(備用),http://cookies.elementfx.com/chaojidianshi/chaojidianshi.php?id=jade_mike
