@@ -1102,6 +1102,24 @@ RTHK35,https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/stream02/st
 咪咕视频58_5M1080,http://120.196.232.124:8088/PLTV/13/224/3221227956/1.m3u8
 咪咕视频59_5M1080,http://120.196.232.124:8088/PLTV/13/224/3221227960/1.m3u8
 SMT港台,#genre#
+J2(備用),http://cdn9.1689.us.kg/smt1.1.php?id=j2_hkdavid
+J2,http://cdn9.1689.us.kg/smt1.1.php?id=j2_twn
+RHK31,http://cdn9.1689.us.kg/smt1.1.php?id=rhk31_twn
+RHK32,http://cdn9.1689.us.kg/smt1.1.php?id=rhk32_twn
+星河,http://cdn9.1689.us.kg/smt1.1.php?id=tvbxinhe_twn
+VIUTV1,http://cdn9.1689.us.kg/smt1.1.php?id=viu1_twn
+ViuTV 69,http://cdn9.1689.us.kg/smt1.1.php?id=viutv69_hkdavid
+Viu6,http://cdn9.1689.us.kg/smt1.1.php?id=viusix_twn
+iNews 新聞台,http://cdn9.1689.us.kg/smt1.1.php?id=inews_twn
+財經資訊台,http://cdn9.1689.us.kg/smt1.1.php?id=tvbcaijing_twn
+珍珠台(備用),http://cdn9.1689.us.kg/smt1.1.php?id=pearl_hkdavid
+珍珠台,http://cdn9.1689.us.kg/smt1.1.php?id=pearl_twn
+翡翠台(備用),http://cdn9.1689.us.kg/smt1.1.php?id=jade_mike
+翡翠台,http://cdn9.1689.us.kg/smt1.1.php?id=jade_twn
+鳳凰衛視,http://cdn9.1689.us.kg/smt1.1.php?id=phoenixtv_hd
+鳳凰資訊,http://cdn9.1689.us.kg/smt1.1.php?id=phoenixinfo_hd
+鳳凰XG,http://cdn9.1689.us.kg/smt1.1.php?id=hkphoenix_twn
+動物星球,http://cdn9.1689.us.kg/smt1.1.php?id=animalplanet_twn
 J2(備用),http://cookies.elementfx.com/chaojidianshi/chaojidianshi.php?id=j2_hkdavid
 J2,http://cookies.elementfx.com/chaojidianshi/chaojidianshi.php?id=j2_twn
 RHK31,http://cookies.elementfx.com/chaojidianshi/chaojidianshi.php?id=rhk31_twn
