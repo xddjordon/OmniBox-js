@@ -462,8 +462,9 @@ Y+剧场,https://json.doube.eu.org/live/migu/migu.php/index.m3u8?id=140151866&si
 劲爆体育,http://tvbox6.icu/tv/migu.php?id=jbty
 魅力足球,http://tvbox6.icu/tv/migu.php?id=mlzq
 TVB,#genre#
-资讯,http://114.33.60.49:8539/http/61.219.99.20:8078/hls/20/80/phoenixif.m3u8
-中文,http://114.33.60.49:8539/http/61.219.99.20:8078/hls/21/80/phoenixch.m3u8
+凤凰卫视中文,http://tv-pixman.111334.xyz:61193/tptv/HD-10000k-1080P-fhchinese5s?type=proxy
+凤凰卫视资讯,http://tv-pixman.111334.xyz:61193/tptv/HD-10000k-1080P-fhzixun5s?type=proxy
+凤凰卫视H,http://tv-pixman.111334.xyz:61193/tptv/HD-10000k-1080P-fhhongkong5s?type=proxy
 卫视H,http://php.jdshipin.com/TVOD/iptv.php?id=fhhk
 卫视资讯台,http://php.jdshipin.com:8880/TVOD/iptv.php?id=fhzx
 卫视中文台,http://php.jdshipin.com/TVOD/iptv.php?id=fhzw
