@@ -248,6 +248,15 @@ CCTV世界地理,http://120.76.248.139/live/bfgd/4200000177.m3u8
 星空,http://171.213.212.135:888/udp/239.93.1.10:2193
 星空卫视,http://vl15191373.imwork.net:8880/udp/239.93.0.156:2193
 星空卫视,http://vl15191373.imwork.net:8880/udp/239.93.1.10:2193
+广东南方HD,http://14.112.86.101:4022/rtp/239.77.0.215:5146
+广东南方HD标清,http://14.112.86.101:4022/rtp/239.77.0.9:5146
+广东体育HD,http://14.112.86.101:4022/rtp/239.77.0.168:5146
+广东体育标清,http://14.112.86.101:4022/rtp/239.77.0.6:5146
+广东公共HD,http://14.112.86.101:4022/rtp/239.77.0.225:5146
+广东公共HD标清,http://14.112.86.101:4022/rtp/239.77.0.5:5146
+广东新闻HD,http://14.112.86.101:4022/rtp/239.77.0.4:5146
+广东珠江HD,http://14.112.86.101:4022/rtp/239.77.0.114:5146
+广东珠江标清,http://14.112.86.101:4022/rtp/239.77.0.3:5146
 广东南方HD,http://mail.bfgpay.cn:2052/rtp/239.77.0.215:5146
 广东南方HD标清,http://mail.bfgpay.cn:2052/rtp/239.77.0.9:5146
 广东体育HD,http://mail.bfgpay.cn:2052/rtp/239.77.0.168:5146
@@ -492,17 +501,9 @@ TVBS HD,http://211.72.65.236:8575/.m3u8
 凤凰香港1,http://58.144.154.93:80/qctv.fengshows.cn/live/0701phk72.m3u8
 無線新聞,http://aktv.top/AKTV/live/aktv/null-1/AKTV.m3u8
 翡翠台广电,http://php.jdshipin.com:8880/TVOD/iptv.php?id=fct
-MITV,#genre#
 AKTVMITV,#genre#
 PopC,http://aktv.top/AKTV/live/aktv/popc/AKTV.m3u8
-TVB Plus,http://aktv.top/AKTV/live/aktv/tvbplus/AKTV.m3u8
-TVBS,http://aktv.top/AKTV/live/aktv/tvbs/AKTV.m3u8
-TVBS-新聞台,http://aktv.top/AKTV/live/aktv/tvbs-1/AKTV.m3u8
-三立綜合台,http://aktv.top/AKTV/live/aktv/null-13/AKTV.m3u8
-三立財經新聞,http://aktv.top/AKTV/live/aktv/null-14/AKTV.m3u8
-中天亞洲台,http://aktv.top/AKTV/live/aktv/null-12/AKTV.m3u8
-中天新聞台,http://aktv.top/AKTV/live/aktv/null-8/AKTV.m3u8
-中視,http://aktv.top/AKTV/live/aktv/null-10/AKTV.m3u8
+Hoy 78,http://aktv.top/AKTV/live/aktv/hoy78/AKTV.m3u8
 寰宇新聞台,http://aktv.top/AKTV/live/aktv/null-9/AKTV.m3u8
 无线新闻台(北美),http://aktv.top/AKTV/live/aktv/null-20/AKTV.m3u8
 明珠剧集台(北美),http://aktv.top/AKTV/live/aktv/null-19/AKTV.m3u8
@@ -512,12 +513,7 @@ TVBS-新聞台,http://aktv.top/AKTV/live/aktv/tvbs-1/AKTV.m3u8
 翡翠台,http://aktv.top/AKTV/live/aktv/null/AKTV.m3u8
 翡翠台(泰国),http://aktv.top/AKTV/live/aktv/null-16/AKTV.m3u8
 翡翠综合台(北美),http://aktv.top/AKTV/live/aktv/null-17/AKTV.m3u8
-華視,http://aktv.top/AKTV/live/aktv/null-11/AKTV.m3u8
-靖天電影台,http://aktv.top/AKTV/live/aktv/null-6/AKTV.m3u8
-鳳凰中文,http://aktv.top/AKTV/live/aktv/null-3/AKTV.m3u8
-鳳凰資訊,http://aktv.top/AKTV/live/aktv/null-4/AKTV.m3u8
-鳳凰,http://aktv.top/AKTV/live/aktv/null-5/AKTV.m3u8
-龍華經典台,http://aktv.top/AKTV/live/aktv/null-7/AKTV.m3u8
+娛樂新聞台(HK),http://aktv.top/AKTV/live/aktv/hk/AKTV.m3u8
 now新闻,mitv://135.148.104.228:19806/b9ba3f0b06b14fe69ac2cbf51c77d816
 now新闻,mitv://135.148.104.228:19806/86a69c6de155405ba916819e2634aa74
 无线新闻台,P2p://147.135.39.171:9906/665fe3b70003d98a2157b5c1769244d0
@@ -1082,15 +1078,6 @@ iNews 新聞台,http://cookies.elementfx.com/chaojidianshi/chaojidianshi.php?id=
 鳳凰XG,http://cookies.elementfx.com/chaojidianshi/chaojidianshi.php?id=hkphoenix_twn
 動物星球,http://cookies.elementfx.com/chaojidianshi/chaojidianshi.php?id=animalplanet_twn
 环球测试,#genre#
-广东南方HD,http://14.112.86.101:4022/rtp/239.77.0.215:5146
-广东南方HD标清,http://14.112.86.101:4022/rtp/239.77.0.9:5146
-广东体育HD,http://14.112.86.101:4022/rtp/239.77.0.168:5146
-广东体育标清,http://14.112.86.101:4022/rtp/239.77.0.6:5146
-广东公共HD,http://14.112.86.101:4022/rtp/239.77.0.225:5146
-广东公共HD标清,http://14.112.86.101:4022/rtp/239.77.0.5:5146
-广东新闻HD,http://14.112.86.101:4022/rtp/239.77.0.4:5146
-广东珠江HD,http://14.112.86.101:4022/rtp/239.77.0.114:5146
-广东珠江标清,http://14.112.86.101:4022/rtp/239.77.0.3:5146
 翡翠臺,http://yccloud.serv00.net/huanqiu.php?m3u8=/live/t6u5b1q4/b3ce88a4/index.m3u8
 翡翠臺(HD),http://yccloud.serv00.net/huanqiu.php?m3u8=/live/kwzq1rse/5tg7hf6c/index.m3u8
 TVB J2,http://yccloud.serv00.net/huanqiu.php?m3u8=/live/t6u5b1q4/0087ab5b/index.m3u8
