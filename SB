@@ -1,5 +1,4 @@
 移动央视卫视V4,#genre#
-测试1,http://2018.yundown.cf/web/sttv?id=1
 CCTV1,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226016/index.m3u8 
 CCTV2,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225588/index.m3u8 
 CCTV3,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226021/index.m3u8 
@@ -1043,6 +1042,7 @@ iNews 新聞台,http://cookies.elementfx.com/chaojidianshi/chaojidianshi.php?id=
 鳳凰XG,http://cookies.elementfx.com/chaojidianshi/chaojidianshi.php?id=hkphoenix_twn
 動物星球,http://cookies.elementfx.com/chaojidianshi/chaojidianshi.php?id=animalplanet_twn
 环球测试,#genre#
+测试1,http://2018.yundown.cf/web/sttv?id=1
 翡翠臺,http://yccloud.serv00.net/huanqiu.php?m3u8=/live/t6u5b1q4/b3ce88a4/index.m3u8
 翡翠臺(HD),http://yccloud.serv00.net/huanqiu.php?m3u8=/live/kwzq1rse/5tg7hf6c/index.m3u8
 TVB J2,http://yccloud.serv00.net/huanqiu.php?m3u8=/live/t6u5b1q4/0087ab5b/index.m3u8
