@@ -389,6 +389,10 @@ Now 爆谷,http://223.244.26.190:8082/now包谷.盗源者死全家/易發TV/hls.
 无线 新闻,http://101.42.243.2:10801/无新闻-盗源者死全家/易發TV/hls.m3u8
 HOY 78,http://101.42.243.2:10801/78-盗源者死全家/易發TV/hls.m3u8
 广东广电,#genre#
+求纪录,http://[2409:8087:5e01:24::16]:6610/000000001000/2000000004000000010/index.m3u8?stbId=3&livemode=1&HlsProfileId=&channel-id=hnbblive&Contentid=2000000004000000010&IASHttpSessionId=OTT19019320240419154124000281
+求生活,http://[2409:8087:5e01:24::16]:6610/000000001000/2000000004000000008/index.m3u8?stbId=3&livemode=1&HlsProfileId=&channel-id=hnbblive&Contentid=2000000004000000008&IASHttpSessionId=OTT19019320240419154124000281
+求,http://[2409:8087:5e01:24::16]:6610/000000001000/2000000004000000009/index.m3u8?stbId=3&livemode=1&HlsProfileId=&channel-id=hnbblive&Contentid=2000000004000000009&IASHttpSessionId=OTT19019320240419154124000281
+求科学,http://[2409:8087:5e01:24::16]:6610/000000001000/2000000004000000011/index.m3u8?stbId=3&livemode=1&HlsProfileId=&channel-id=hnbblive&Contentid=2000000004000000011&IASHttpSessionId=OTT19019320240419154124000281
 中文,http://223.105.252.59/PLTV/3/224/3221228527/index.m3u8
 资讯,http://223.105.252.59/PLTV/3/224/3221228524/index.m3u8
 三件,http://223.105.252.59/PLTV/3/224/3221228530/index.m3u8
