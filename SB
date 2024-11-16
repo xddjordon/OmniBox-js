@@ -717,9 +717,9 @@ super,#genre#
 奥斯卡获奖作品,http://epg.112114.xyz/douyu/3811092
 跟着贝尔去冒险,http://epg.112114.xyz/douyu/5464884
 虎牙电影轮播,#genre#
-CHC高清电影,http://60.255.240.247:8090/live/lnwsCHC-HDH265_4000.m3u8
-CHC动作电影,http://60.255.240.247:8090/live/wqCHCdzdyH265_4000.m3u8
-CHC家庭影院,http://60.255.240.247:8090/live/jbtygqCHCjtyyH265_4000.m3u8
+CHC家庭影院,http://[2409:8087:3c02:21:0:1:0:1028]:6610/shandong_cabletv.live.zte.com////CHANNEL00002028/index.m3u8?IAS
+CHC影迷电影,http://[2409:8087:3c02:21:0:1:0:1028]:6610/shandong_cabletv.live.zte.com////CHANNEL00002029/index.m3u8?IAS
+CHC动作电影,http://[2409:8087:3c02:21:0:1:0:1028]:6610/shandong_cabletv.live.zte.com////CHANNEL00002030/index.m3u8?IAS
 粤语电影,https://live.metshop.top/huya/11352894
 荒野求生,https://live.metshop.top/huya/593667
 李连杰功夫大片,https://live.metshop.top/huya/11342390
