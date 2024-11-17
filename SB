@@ -1,5 +1,4 @@
 移动央视卫视 V4,#genre#
-凤凰中文,http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236260/index.m3u8
 广东民生标清,http://119.32.12.44:2901/udp/224.1.100.4:11111
 广东民生,http://119.32.12.32:2901/udp/224.1.100.4:11111
 广东珠江标清,http://119.32.12.32:2901/udp/224.1.100.23:11111
@@ -659,45 +658,6 @@ Hoy 78,http://aktv.top/AKTV/live/aktv/hoy78/AKTV.m3u8
 翡翠台(泰国),http://aktv.top/AKTV/live/aktv/null-16/AKTV.m3u8
 翡翠综合台(北美),http://aktv.top/AKTV/live/aktv/null-17/AKTV.m3u8
 娛樂新聞台(HK),http://aktv.top/AKTV/live/aktv/hk/AKTV.m3u8
-now新闻,mitv://135.148.104.228:19806/b9ba3f0b06b14fe69ac2cbf51c77d816
-now新闻,mitv://135.148.104.228:19806/86a69c6de155405ba916819e2634aa74
-无线新闻台,P2p://147.135.39.171:9906/665fe3b70003d98a2157b5c1769244d0
-无线新闻备,P2p://147.135.39.171:9906/66141a3d000c7a12f94c49ad085f4fe9
-HOY资讯,mitv://135.148.104.228:19806/f40dc92cdc224868b83be4156ec315dc
-娱乐新闻,mitv://135.148.104.228:19806/05e767dba8fa48e9ba386ed231c94318
-星河,mitv://135.148.104.228:19806/afcbb73766d64754bd8d35fc330aae1c
-电影,mitv://135.148.104.228:19806/3ae0f859370b4f17baec42495be6f043
-美亚,mitv://135.148.104.228:19806/81ea49b841454e1c901ac507f231a581
-翡翠台,mitv://135.148.104.228:19806/99b70f5afa114465aa463db0cfed6569
-明珠台,mitv://135.148.104.228:19806/6ea5ab8d22f04024b3fac9bfb2b243aa
-ViuTVsix,mitv://135.148.104.228:19806/ea75ceca822f454bb858845559d5fc55
-ViuTV,mitv://135.148.104.228:19806/956aa1340cd5439689da84cff7a5eaae
-NOW 星影,rtmp://69.230.192.222/live/xy
-广电翡翠,https://short-link.me/gdfct
-TVB 翡翠2,https://short-link.me/yifatvjade2
-HOY 77,https://short-link.me/yifatvhoy77
-Now 星影台,https://short-link.me/yifaxyt
-TVB无线新闻台,http://live.cooltv.top/tv/tvb.php?id=0&hq#http://live.cooltv.top/tv/tvb.php?id=0#https://test.zapi.us.kg/?id=tvb-news
-凤凰中文,https://shenxian.serv00.net/fhx.php?id=zw
-凤凰资讯,https://shenxian.serv00.net/fhx.php?id=zx
-凤凰资讯,http://183.234.238.18:8926/live1128.m3u8
-凤凰中文,http://183.234.238.18:8927/live1129.m3u8
-凤凰中文组播,http://www.erbao1981.top:8188/udp/239.76.246.135:1234
-凤凰资讯组播,http://www.erbao1981.top:8188/udp/239.76.246.134:1234
-广东卫视FHD,http://benhaha.top:8888/udp/239.20.0.99:3004
-广东卫视HD,http://benhaha.top:8888/udp/239.20.0.101:2000
-广东珠江FHD,http://benhaha.top:8888/udp/239.20.0.63:3148
-广东珠江HD,http://benhaha.top:8888/udp/239.20.0.64:3144
-大湾区卫视HD,http://benhaha.top:8888/udp/239.21.0.84:3676
-广东影视HD,http://benhaha.top:8888/udp/239.21.0.85:3680
-广东公共HD,http://benhaha.top:8888/udp/239.21.0.86:3684
-广东少儿HD,http://benhaha.top:8888/udp/239.21.0.87:3688
-嘉佳卡通HD,http://benhaha.top:8888/udp/239.21.0.94:3716
-广东新闻HD,http://benhaha.top:8888/udp/239.21.0.93:3712
-广东科教FHD,http://benhaha.top:8888/udp/239.20.0.98:3008
-广东科教HD,http://benhaha.top:8888/udp/239.20.0.102:2002
-广东体育FHD,http://benhaha.top:8888/udp/239.20.0.97:3012
-广东体育HD,http://benhaha.top:8888/udp/239.20.0.103:2004
 油管地波广电v6,#genre#
 翡翠台,https://live.hkdvb.com/hls/live/81.m3u8?token=275839252942857
 翡翠台4k,https://live.hkdvb.com/hls/live/800.m3u8?token=275839252942857
