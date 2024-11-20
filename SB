@@ -1,4 +1,5 @@
 移动央视卫视 V4,#genre#
+大湾区卫视,http://tvbox6.icu/tv/dwqws.m3u8
 广东民生高清,http://113.119.195.20:9999/udp/239.77.0.5:5146
 广东民生标清,http://119.32.12.44:2901/udp/224.1.100.4:11111
 广东民生,http://119.32.12.32:2901/udp/224.1.100.4:11111
@@ -721,6 +722,10 @@ Hoy 78,http://aktv.top/AKTV/live/aktv/hoy78/AKTV.m3u8
 翡翠台(泰国),http://aktv.top/AKTV/live/aktv/null-16/AKTV.m3u8
 翡翠综合台(北美),http://aktv.top/AKTV/live/aktv/null-17/AKTV.m3u8
 娛樂新聞台(HK),http://aktv.top/AKTV/live/aktv/hk/AKTV.m3u8
+VIUTV99,http://aktv.top/AKTV/live/aktv2/viutv99/AKTV.m3u8
+VIUTV696,http://aktv.top/AKTV/live/aktv2/viutv696/AKTV.m3u8
+TVBPLUS,http://aktv.top/AKTV/live/aktv/tvbplus/AKTV.m3u8
+中天新聞台,http://aktv.top/AKTV/live/aktv/null-8/AKTV.m3u8
 油管地波广电v6,#genre#
 翡翠台,https://live.hkdvb.com/hls/live/81.m3u8?token=275839252942857
 翡翠台4k,https://live.hkdvb.com/hls/live/800.m3u8?token=275839252942857
@@ -991,6 +996,36 @@ super,#genre#
 CHC家庭影院,http://[2409:8087:3c02:21:0:1:0:1028]:6610/shandong_cabletv.live.zte.com////CHANNEL00002028/index.m3u8?IAS
 CHC影迷电影,http://[2409:8087:3c02:21:0:1:0:1028]:6610/shandong_cabletv.live.zte.com////CHANNEL00002029/index.m3u8?IAS
 CHC动作电影,http://[2409:8087:3c02:21:0:1:0:1028]:6610/shandong_cabletv.live.zte.com////CHANNEL00002030/index.m3u8?IAS
+粤语电影,http://120.77.28.4:8648/huya.php?id=11352894
+荒野求生,http://120.77.28.4:8648/huya.php?id=593667
+李连杰功夫大片,http://120.77.28.4:8648/huya.php?id=11342390
+洪金宝系列,http://120.77.28.4:8648/huya.php?id=11342427
+成龙,http://120.77.28.4:8648/huya.php?id=11342386
+刘德华电影,http://120.77.28.4:8648/huya.php?id=11342424
+甄子丹,http://120.77.28.4:8648/huya.php?id=11352935
+电影,http://120.77.28.4:8648/huya.php?id=11352893
+重案六组,http://120.77.28.4:8648/huya.php?id=11336587
+案发现场,http://120.77.28.4:8648/huya.php?id=11352975
+动作悬疑片,http://120.77.28.4:8648/huya.php?id=11602077
+狄仁杰,http://120.77.28.4:8648/huya.php?id=11352958
+谍影重重,http://120.77.28.4:8648/huya.php?id=22889219
+老电影,http://120.77.28.4:8648/huya.php?id=23017124
+系列,http://120.77.28.4:8648/huya.php?id=22897556
+巨石强森系列,http://120.77.28.4:8648/huya.php?id=21059581
+杰森·斯坦森,http://120.77.28.4:8648/huya.php?id=21059588
+灾难大片,http://120.77.28.4:8648/huya.php?id=11352887
+怪兽系列 巨蟒和大白鲨来袭,http://120.77.28.4:8648/huya.php?id=21059554
+高清修复看经典,http://120.77.28.4:8648/huya.php?id=24380318
+经典的破案爱情,http://120.77.28.4:8648/huya.php?id=11336578
+汤姆克鲁斯史泰龙,http://120.77.28.4:8648/huya.php?id=11352959
+大片全明星阵容,http://120.77.28.4:8648/huya.php?id=21059563
+大片,http://120.77.28.4:8648/huya.php?id=11352869
+武僧电影·天下武功出少林,http://120.77.28.4:8648/huya.php?id=11602055
+武侠·帅到飞起,http://120.77.28.4:8648/huya.php?id=11352897
+枪林弹雨战争片,http://120.77.28.4:8648/huya.php?id=22295876
+电影最TOP,http://120.77.28.4:8648/huya.php?id=11774959
+科幻系列 硬核浪漫,http://120.77.28.4:8648/huya.php?id=11352895
+
 粤语电影,https://live.metshop.top/huya/11352894
 荒野求生,https://live.metshop.top/huya/593667
 李连杰功夫大片,https://live.metshop.top/huya/11342390
@@ -1050,12 +1085,10 @@ CHC动作电影,http://[2409:8087:3c02:21:0:1:0:1028]:6610/shandong_cabletv.live
 电影最TOP,https://tv.315600.xyz/huya/11774959
 科幻系列 硬核浪漫,https://tv.315600.xyz/huya/11352895
 体育咪咕新,#genre#
-SiTV新视觉 HD,http://yzcg.jydjd.top:2902/udp/225.1.101.162:7523
+新视觉,http://60.255.240.247:8090/live/ycxsjH265_4000.m3u8
+新视觉,http://tvbox6.icu/tv/gdmzyd.php?id=97
 劲爆体育V6,http://[2409:8087:5e01:24::16]:6610/000000001000/2000000002000000008/index.m3u8?stbId=3&livemode=1&HlsProfileId=&channel-id=hnbblive&Contentid=2000000002000000008&IASHttpSessionId=OTT19019320240419154124000281
 五星体育[移动],http://[2409:8087:5e01:24::16]:6610/000000001000/2000000002000000007/index.m3u8?stbId=3&livemode=1&HlsProfileId=&channel-
-新视觉组播,http://202.168.187.221:4001/rtp/239.12.22.33:10001
-新视觉,http://117.161.12.124/live/program/live/xsjhd8m/8000000/mnf.m3u8
-新视觉百事,http://117.161.12.116/live/program/live/xsjhd8m/8000000/mnf.m3u8
 咪咕直播-1,http://111.13.111.242/000000001000/3000000001000005308/index.m3u8?channel-id=FifastbLive&livemode=1&stbId=3&HlsProfileId=
 咪咕直播-2,http://111.13.111.242/000000001000/3000000001000005969/index.m3u8?channel-id=FifastbLive&livemode=1&stbId=3&HlsProfileId=
 咪咕直播-3,http://111.13.111.242/000000001000/3000000001000007218/index.m3u8?channel-id=FifastbLive&livemode=1&stbId=3&HlsProfileId=
