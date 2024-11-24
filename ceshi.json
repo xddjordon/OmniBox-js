@@ -68,11 +68,11 @@
             "quickSearch": 1,
             "filterable": 0
         },
-        {
+       {
             "key": "采集集合",
             "name": "采集集合",
             "type": 1,
-            "api": "https://api.paoyun.eu.org/cjjh.php",
+            "api": "http://zhangqun66.xyz/cjjh.php",
             "searchable": 1,
             "changeable": 1
         },
