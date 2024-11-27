@@ -1217,32 +1217,58 @@ iNews 新聞台,http://cookies.elementfx.com/chaojidianshi/chaojidianshi.php?id=
 鳳凰XG,http://cookies.elementfx.com/chaojidianshi/chaojidianshi.php?id=hkphoenix_twn
 動物星球,http://cookies.elementfx.com/chaojidianshi/chaojidianshi.php?id=animalplanet_twn
 香港测试,#genre#
-Plus综合,p2p://142.54.189.229:3456/64df145e0003949404adb826220f65c7.ts
-无线翡翠,p2p://142.54.189.229:3456/64df143900021cb404ad274066611259.ts
-无线明珠,p2p://142.54.189.229:3456/64df14020000dd2d04ac501a15c52a06.ts
-影迷电影,p2p://142.54.189.229:3456/64df526f0007690e05a02b8862980d8c.ts
-东森电影,p2p://142.54.189.229:3456/64df13a000050e5604aad25477514fbe.ts
-纬来电影,p2p://142.54.189.229:3456/64df13210009342a04a8e3556bf668f8.ts
-tvbs新闻,p2p://142.54.189.229:3456/64df0c5d000a530d048e75f37b155008.ts
-三立新闻,p2p://142.54.189.229:3456/64df114a00089e6504a1b34e5ec80344.ts
-年代新闻,p2p://142.54.189.229:3456/64df11830008ea4904a2921502394fe8.ts
-tvbs闽南,p2p://142.54.189.229:3456/64ee8f86000f01404126cf5454652cbc.ts
-民视闽南,p2p://142.54.189.229:3456/64ee9157000c6779412de71057993aba.ts
-台视闽南,p2p://142.54.189.229:3456/64df1280000382f804a66cf66f723cd5.ts
-三立闽南,p2p://142.54.189.229:3456/64df120c000d1ba704a4aa47660f072a.ts
-三立都会,p2p://142.54.189.229:3456/64df11b100009de604a343a26d5e011f.ts
-八大第一,p2p://142.54.189.229:3456/64df428e000c6d3f056225e83e547c64.ts
-八大戏剧,p2p://142.54.189.229:3456/64df42c10009db1b0562ec745e7901e2.ts
-八大综合,p2p://142.54.189.229:3456/64df42f20009ad300563abdc15e323c9.ts
-东风综合,p2p://142.54.189.229:3456/64df454c000c128a056cdc0835e81587.ts
-华艺综合,p2p://142.54.189.229:3456/64df12f700010de304a83d325efd0c7f.ts
-非凡商业,p2p://142.54.189.229:3456/64df45be00022c98056e96c83cf40f33.ts
-东森洋片,p2p://142.54.189.229:3456/64df13790003d2fa04aa39ae2da01a11.ts
-纬来综合,p2p://142.54.189.229:3456/64df43e300075980056758a83a2b540c.ts
-纬来戏剧,p2p://142.54.189.229:3456/64df437200095ddd05659fbd043c428f.ts
-纬来育乐,p2p://142.54.189.229:3456/64df43ac00074b2b056681d0209227db.ts
-纬来日本,p2p://142.54.189.229:3456/64df443f00095d370568c085157977f8.ts
-亚洲旅游,p2p://142.54.189.229:3456/64df458d0000b197056dd70234661fa7.ts
-靖天卡通,p2p://142.54.189.229:3456/64df5c370009277b05c661456c657811.ts
-MO-亲子,p2p://142.54.189.229:3456/64df44f10007b01e056b776826a703aa.ts
-好莱电影,p2p://142.54.189.229:3456/64df134600097ad804a973ed5c03697a.ts
+1. MyTVSUPER,http://103.121.92.24/live/gt/ami.php?id=477554.m3u8
+2. TVB翡翠台HD,http://103.121.92.24/live/gt/ami.php?id=476929.m3u8
+3. TVB翡翠台4K,http://103.121.92.24/live/gt/ami.php?id=476927.m3u8
+4. TVB翡翠台HD,http://103.121.92.24/live/gt/ami.php?id=476930.m3u8
+5. TVB明珠台HD,http://103.121.92.24/live/gt/ami.php?id=476935.m3u8
+6. TVB明珠台HD,http://103.121.92.24/live/gt/ami.php?id=476936.m3u8
+7. 无线新闻台HD,http://103.121.92.24/live/gt/ami.php?id=476926.m3u8
+8. 无线新闻台HD,http://103.121.92.24/live/gt/ami.php?id=476925.m3u8
+9. HOY 78,http://103.121.92.24/live/gt/ami.php?id=476957.m3u8
+10. ViUTV,http://103.121.92.24/live/gt/ami.php?id=477538.m3u8
+11. ViUTV HD,http://103.121.92.24/live/gt/ami.php?id=476937.m3u8
+12. 凤凰新闻,http://103.121.92.24/live/gt/ami.php?id=683511.m3u8
+13. 香港台,http://103.121.92.24/live/gt/ami.php?id=476924.m3u8
+14. 香港台,http://103.121.92.24/live/gt/ami.php?id=476923.m3u8
+15. TVBPlUS 4K ,http://103.121.92.24/live/gt/ami.php?id=476931.m3u8
+16. TVBPlUS HD+,http://103.121.92.24/live/gt/ami.php?id=476932.m3u8
+17. TVBPlUS HD,http://103.121.92.24/live/gt/ami.php?id=476933.m3u8
+18. TVBPlUS HD,http://103.121.92.24/live/gt/ami.php?id=476934.m3u8
+19. NOW新聞台,http://103.121.92.24/live/gt/ami.php?id=477061.m3u8
+20. NOW新闻台,http://103.121.92.24/live/gt/ami.php?id=4728906.m3u8
+21. NOW財經台,http://103.121.92.24/live/gt/ami.php?id=477534.m3u8
+22. 香港台,http://103.121.92.24/live/gt/ami.php?id=476963.m3u8
+23. 凤凰香港高清,http://103.121.92.24/live/gt/ami.php?id=476960.m3u8
+24. 鳳凰中文HD,http://103.121.92.24/live/gt/ami.php?id=476962.m3u8
+25. 凤凰資訊HD,http://103.121.92.24/live/gt/ami.php?id=476961.m3u8
+26. HKC娛樂,http://103.121.92.24/live/gt/ami.php?id=476213.m3u8
+27. 18台,http://103.121.92.24/live/gt/ami.php?id=477555.m3u8
+28. 澳门莲花,http://103.121.92.24/live/gt/ami.php?id=476223.m3u8
+29. ViUTV6 HD+,http://103.121.92.24/live/gt/ami.php?id=476939.m3u8
+30. TVB粤语片,http://103.121.92.24/live/gt/ami.php?id=476225.m3u8
+31. TVB功夫台,http://103.121.92.24/live/gt/ami.php?id=476226.m3u8
+32. TVB1,http://103.121.92.24/live/gt/ami.php?id=476199.m3u8
+33. 新時代2,http://103.121.92.24/live/gt/ami.php?id=476215.m3u8
+34. 新时代温哥华,http://103.121.92.24/live/gt/ami.php?id=477610.m3u8
+35. 新时代多倫多,http://103.121.92.24/live/gt/ami.php?id=477609.m3u8
+36. TVB星河,http://103.121.92.24/live/gt/ami.php?id=476200.m3u8
+37. TVB经典,http://103.121.92.24/live/gt/ami.php?id=476210.m3u8
+38. TVB经典,http://103.121.92.24/live/gt/ami.php?id=477043.m3u8
+39. TVB戏曲台,http://103.121.92.24/live/gt/ami.php?id=477553.m3u8
+40. TVB亚洲综艺台,http://103.121.92.24/live/gt/ami.php?id=477547.m3u8
+41. TVB亚洲剧台,http://103.121.92.24/live/gt/ami.php?id=477549.m3u8
+42. TVB华语台,http://103.121.92.24/live/gt/ami.php?id=477550.m3u8
+43. 澳门莲花,http://103.121.92.24/live/gt/ami.php?id=476223.m3u8
+44. 美亚高清电影台(香港),http://103.121.92.24/live/gt/ami.php?id=476212.m3u8
+45. 美亞電影台,http://103.121.92.24/live/gt/ami.php?id=477078.m3u8
+46. 星河频道,http://103.121.92.24/live/gt/ami.php?id=476993.m3u8
+47. 天映頻道,http://103.121.92.24/live/gt/ami.php?id=476310.m3u8
+48. 天映频道 粤,http://103.121.92.24/live/gt/ami.php?id=636710.m3u8
+49. MYTV SUPER ,http://103.121.92.24/live/gt/ami.php?id=477551.m3u8
+50. 华纳WBTV,http://103.121.92.24/live/gt/ami.php?id=476977.m3u8
+51. 尼克动画高清,http://103.121.92.24/live/gt/ami.php?id=477025.m3u8
+52. HOY资讯台,http://103.121.92.24/live/gt/ami.php?id=481867.m3u8
+53. TVB综合,http://103.121.92.24/live/gt/ami.php?id=479226.m3u8
+54. 香港卫视,http://zhibo.hkstv.tv/livestream/mutfysrq/playlist.m3u8
+55. HOY TV,http://103.121.92.24/live/gt/ami.php?id=645372.m3u8
