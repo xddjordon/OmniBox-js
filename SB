@@ -725,6 +725,9 @@ VIUTV696,http://aktv.top/AKTV/live/aktv2/viutv696/AKTV.m3u8
 TVBPLUS,http://aktv.top/AKTV/live/aktv/tvbplus/AKTV.m3u8
 中天新聞台,http://aktv.top/AKTV/live/aktv/null-8/AKTV.m3u8
 油管地波广电v6,#genre#
+中文http://107.148.130.31:15826/tw/mk592.php?id=71
+咨询,http://107.148.130.31:15826/tw/mk592.php?id=72
+粤语,http://107.148.130.31:15826/tw/mk592.php?id=73
 中新聞台,https://zf.315600.xyz/proxy/http://tvb1.315600.xyz/litv/4gtv-4gtv009
 中天電視,https://zf.315600.xyz/proxy/http://tvb1.315600.xyz/youtube/oIgbl7t0S_w
 寰新聞,https://zf.315600.xyz/proxy/http://tvb1.315600.xyz/litv/litv-longturn14
@@ -732,6 +735,7 @@ VIUTV,http://cdn12.1678520.xyz/live/?id=viu
 Viu剧集台,http://cdn12.1678520.xyz/live/?id=viu2
 寰宇新闻,http://jpfast.202080.xyz:9090/live.m3u8?c=10
 寰宇台湾台,http://jpfast.202080.xyz:9090/live.m3u8?c=11
+寰宇新闻台,http://107.148.130.31:15826/tw/mk592.php?id=47
 TVBS新闻,http://107.148.130.31:15826/tw/mk592.php?id=42
 东森新闻,http://107.148.130.31:15826/tw/mk592.php?id=38
 东风卫视,http://107.148.130.31:15826/tw/mk592.php?id=26
@@ -739,6 +743,10 @@ DISCOVERY,http://107.148.130.31:15826/tw/mk592.php?id=9
 旅遊生活,http://107.148.130.31:15826/tw/mk592.php?id=10
 動物星球,http://107.148.130.31:15826/tw/mk592.php?id=11
 亞洲旅遊,http://107.148.130.31:15826/tw/mk592.php?id=12
+cinemax,http://107.148.130.31:15826/tw/mk592.php?id=57
+HBO,http://107.148.130.31:15826/tw/mk592.php?id=55
+AXN,http://107.148.130.31:15826/tw/mk592.php?id=56
+好莱坞,http://107.148.130.31:15826/tw/mk592.php?id=52
 super,#genre#
 斗鱼轮播,#genre#
 1905国内电影,http://php.jdshipin.com:8880/1905.php?id=1905dy
