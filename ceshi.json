@@ -13,8 +13,61 @@
 "jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1732006787778/okpng.txt;md5;6a8570ff0af5af3a0d72ccdfda84e07e"},
 {"key":"360","name":"🛝360┃采集🛝","type":1,"api":"https://360zy.com/api.php/provide/vod?","searchable":1,"changeable":1,"categories":["动作片","喜剧片","爱情片","科幻片","恐怖片","剧情片","战争片","古装片","悬疑片","犯罪片","灾难片","国产剧","香港剧","韩国剧","欧美剧","台湾剧","日本剧","海外剧","泰国剧","大陆综艺","港台综艺","日韩综艺","欧美综艺","国产动漫","欧美动漫","日韩动漫","现代都市","脑洞悬疑","年代穿越","古装仙侠","女频恋爱","成长逆袭","反转爽剧"],
 "jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1731848960931/wex.txt;md5;ad89290b2827c73514863bf47d58d336"},
-{"key":"php_heimuer","name":"🫐黑木耳(无广)","type":4,"api":"https://json.doube.eu.org/app/index.php?site=webheimuer","searchable":1,"quickSearch":0,"filterable":0,"changeable":0},
-{"key":"php_bttwoo","name":"TwoBT(T4)沐辰","type":4,"api":"https://json.doube.eu.org/app/index.php?site=bttwoo","searchable":1,"quickSearch":0,"filterable":0,"changeable":0},
+{
+         "key":"hmys1",
+         "name":"自营黑木影视",
+         "type":1,
+         "api":"https://heimuer.ggff.net/api.php/tvbox",
+         "searchable":1,
+         "quickSearch":1,
+         "filterable":0,
+         "jar":"https://4tvbox.ggff.net/GM.jar"
+      },
+      {
+         "key":"T4-heimuer",
+         "name":"唐三黑木影视",
+         "type":4,
+         "api":"https://tang.hz.cz/power/hme?token=48da13fc",
+         "searchable":1,
+         "quickSearch":1,
+         "filterable":1,
+         "changeable":0,
+         "ext":false,
+         "jar":"https://4tvbox.ggff.net/GM.jar"
+      },
+      {
+         "key":"T4-独播库",
+         "name":"唐三独播库",
+         "type":4,
+         "api":"https://tang.hz.cz/power/duboku?token=48da13fc",
+         "searchable":1,
+         "quickSearch":1,
+         "filterable":1,
+         "changeable":0,
+         "jar":"https://4tvbox.ggff.net/GM.jar"
+      },
+      {
+         "key":"T4-欧乐",
+         "name":"唐三欧乐影视",
+         "type":4,
+         "api":"https://tang.hz.cz/power/olelive?token=48da13fc",
+         "searchable":1,
+         "quickSearch":1,
+         "filterable":1,
+         "changeable":0,
+         "jar":"https://4tvbox.ggff.net/GM.jar"
+      },
+      {
+         "key":"T4-安博",
+         "name":"唐三安博影视",
+         "type":4,
+         "api":"https://tang.hz.cz/power/ub18?token=48da13fc",
+         "searchable":1,
+         "quickSearch":1,
+         "filterable":1,
+         "changeable":0,
+         "jar":"https://4tvbox.ggff.net/GM.jar"
+      },
    {
             "key": "直播转点播",
             "name": "直播转点播",
