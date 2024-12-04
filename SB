@@ -679,6 +679,8 @@ CCTV17,http://[2409:8087:3c02:0021:0000:0001:0000:100a]:6410/shandong_cabletv.li
 农林卫视 576,http://[2409:8087:3c02:0021:0000:0001:0000:100a]:6410/shandong_cabletv.live.zte.com////CHANNEL00000072/index.m3u8?IASHttpSessionId=
 陕西卫视 576,http://[2409:8087:3c02:0021:0000:0001:0000:100a]:6410/shandong_cabletv.live.zte.com////CHANNEL00000029/index.m3u8?IASHttpSessionId=
 TVB,#genre#
+无线新闻,http://php.jdshipin.com/TVOD/iptv.php?id=tvbxw
+无线新闻,http://php.jdshipin.com/TVOD/iptv.php?id=wxxwt
 卫视H,http://php.jdshipin.com/TVOD/iptv.php?id=fhhk
 卫视资讯台,http://php.jdshipin.com:8880/TVOD/iptv.php?id=fhzx
 卫视中文台,http://php.jdshipin.com/TVOD/iptv.php?id=fhzw
