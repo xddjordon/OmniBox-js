@@ -1,7 +1,7 @@
 {
 "spider":"./ceshi.jar",
 "sites":[
-{"key":"南瓜","name":"南瓜┃App","type":3,"api":"csp_NanGua","searchable":1,"quickSearch":1,"playerType":1,"filterable":1,"ext":""},
+{"key":"南瓜","name":"南瓜┃App","type":3,"api":"csp_NanGua","searchable":1,"quickSearch":1,"playerType":1,"filterable":1,"ext":""}
 ],
 "parses":[
 {"name":"解析聚合","type":3,"url":"Demo"},
