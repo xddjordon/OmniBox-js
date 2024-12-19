@@ -192,6 +192,15 @@ http://[2409:8087:5e00:24::1e]:6060/200000001898/460000089800010108/1.m3u8
 星空,http://171.213.212.135:888/udp/239.93.1.10:2193
 星空卫视,http://vl15191373.imwork.net:8880/udp/239.93.0.156:2193
 星空卫视,http://vl15191373.imwork.net:8880/udp/239.93.1.10:2193
+广东南方HD,http://www.szzb123ok.aning.me:9098/rtp/239.77.0.215:5146
+广东南方HD标清,http://www.szzb123ok.aning.me:9098/rtp/239.77.0.9:5146
+广东体育HD,http://www.szzb123ok.aning.me:9098/rtp/239.77.0.168:5146
+广东体育标清,http://www.szzb123ok.aning.me:9098/rtp/239.77.0.6:5146
+广东公共HD,http://www.szzb123ok.aning.me:9098/rtp/239.77.0.225:5146
+广东公共HD标清,http://www.szzb123ok.aning.me:9098/rtp/239.77.0.5:5146
+广东新闻HD,http://www.szzb123ok.aning.me:9098/rtp/239.77.0.4:5146
+广东珠江HD,http://www.szzb123ok.aning.me:9098/rtp/239.77.0.114:5146
+广东珠江标清,http://www.szzb123ok.aning.me:9098/rtp/239.77.0.3:5146
 广东南方HD,http://14.112.86.101:4022/rtp/239.77.0.215:5146
 广东南方HD标清,http://14.112.86.101:4022/rtp/239.77.0.9:5146
 广东体育HD,http://14.112.86.101:4022/rtp/239.77.0.168:5146
