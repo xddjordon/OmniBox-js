@@ -1,4 +1,6 @@
 移动央视卫视 V4,#genre#
+广东珠江_2.5M720_湖南bblive,http://itv.mytvsuper.xyz/2000000003000000033/hnbblive/index.m3u8
+广东珠江_2.5M720_易视腾,http://itv.mytvsuper.xyz/1000000004000011655/ystenlive/index.m3u8
 广东民生高清,https://tcdn2019.haovm.gq/wap/demo.php?id=gdms
 广东民生荔枝,https://tcdn2019.haovm.gq/wap/demo.php?id=gdms2
 广东民生,http://hls.cnlive.club/channel/b666699/index.m3u8?q=1733297159419
@@ -189,13 +191,11 @@ CCTV世界地理,http://120.76.248.139/live/bfgd/4200000177.m3u8
 西藏卫视,http://120.76.248.139/live/bfgd/4200000121.m3u8
 重温经典,http://120.76.248.139/live/bfgd/4200000635.m3u8
 重温经典,http://120.76.248.139/live/bfgd/4200000636.m3u8
-广东本地 ,#genre#
-凤凰中文,http://115.230.189.89:9999/rtp/233.50.200.191:5140
-凤凰资讯,http://115.230.189.89:9999/rtp/233.50.200.192:5140
-凤凰中文,http://171.88.123.87:4022/udp/239.93.0.162:2192
-凤凰中文,http://171.88.123.87:4022/udp/239.93.1.9:2192
-凤凰资讯,http://171.88.123.87:4022/udp/239.93.0.118:2191
-凤凰资讯,http://171.88.123.87:4022/udp/239.93.1.4:2191
+广东本地judy ,#genre#
+凤凰卫视资讯台,https://iptv.vip-tptv.xyz/cao.php?id=phtv-info
+凤凰卫视中文台,https://iptv.vip-tptv.xyz/cao.php?id=phtv-cn
+凤凰卫视香港台,https://iptv.vip-tptv.xyz/cao.php?id=phtv-hk
+Now 新闻台,https://iptv.vip-tptv.xyz/cao.php?id=now-news
 广东珠江V6,http://[2409:8087:5e00:24::1e]:6060/200000001898/460000089800010091/1.m3u8
 珠江V6,http://[2409:8087:5e00:24::1e]:6060/200000001898/460000089800010091/index.m3u8
 广东珠江V6,http://[2409:8087:5e00:24::1e]:6060/200000001898/460000089800010091/1.m3u8
