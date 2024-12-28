@@ -1223,21 +1223,36 @@ Astro AOD,http://php.jdshipin.com:8880/TVOD/iptv.php?id=aod
 凤凰资讯,http://php.jdshipin.com:8880/smt.php?id=phoenixinfo_hd
 凤凰香港,http://php.jdshipin.com:8880/smt.php?id=hkphoenix_twn
 ViuTVSix,http://php.jdshipin.com:8880/smt.php?id=viusix_twn
-SMART,#genre#
-南方卫视,http://wanjiatv.net/smrt.php?playurl=http://50.7.234.10:8278/nanfang_twn/playlist.m3u8
-珠江台,http://wanjiatv.net/smrt.php?playurl=http://50.7.234.10:8278/Zhujiang/playlist.m3u8
-广东体育 GDSports,http://wanjiatv.net/smrt.php?playurl=http://50.7.234.10:8278/gdsports/playlist.m3u8
-翡翠台,http://wanjiatv.net/smrt.php?playurl=http://50.7.234.10:8278/jade_zero/playlist.m3u8
-Jade Backup,http://wanjiatv.net/smrt.php?playurl=http://50.7.234.10:8278/jade_zero/playlist.m3u8
-iNews 新闻台,http://wanjiatv.net/smrt.php?playurl=http://50.7.234.10:8278/inews_zero/playlist.m3u8
-J 2,http://wanjiatv.net/smrt.php?playurl=http://50.7.234.10:8278/j2_twn/playlist.m3u8
-J 5,http://wanjiatv.net/smrt.php?playurl=http://50.7.234.10:8278/j5_twn/playlist.m3u8
-珍珠台,http://wanjiatv.net/smrt.php?playurl=http://50.7.234.10:8278/pearl_twn/playlist.m3u8
-凤凰香港,http://wanjiatv.net/smrt.php?playurl=http://50.7.234.10:8278/hkphoenix_twn/playlist.m3u8
-无线财经资讯台,http://wanjiatv.net/smrt.php?playurl=http://50.7.234.10:8278/tvbcaijing_twn/playlist.m3u8
-TVB 星河,http://wanjiatv.net/smrt.php?playurl=http://50.7.234.10:8278/tvbxinhe_twn/playlist.m3u8
-Viu,http://wanjiatv.net/smrt.php?playurl=http://50.7.234.10:8278/viu_twn/playlist.m3u8
-RHK 31,http://wanjiatv.net/smrt.php?playurl=http://50.7.234.10:8278/rhk31_twn/playlist.m3u8
-凤凰卫视,http://wanjiatv.net/smrt.php?playurl=http://50.7.234.10:8278/phoenixtv_hd/playlist.m3u8
-凤凰资讯,http://wanjiatv.net/smrt.php?playurl=http://50.7.234.10:8278/phoenixinfo_hd/playlist.m3u8
-VIUTV1,http://wanjiatv.net/smrt.php?playurl=http://50.7.234.10:8278/viu1_twn/playlist.m3u8
+173,#genre#
+无线翡翠台,http://php.jdshipin.com:8880/TVOD/iptv.php?id=fct3
+无线翡翠台,p3p://173.208.176.178:31809/653e4c02000ea0440c8c63fd3e5d709d
+无线新闻台,p3p://173.208.176.178:31809/653e4818000b73240c7d19181340415e
+now新闻台,p3p://173.208.176.178:31809/653e4f3d0003bdbf0c98ffaf583a6e3a
+凤凰美洲台,p3p://173.208.176.178:31809/5fe00fca0004e627722fbe5a480a642f
+凤凰资讯台,p3p://173.208.176.178:31809/5fffbf860003807cedf4e1016c3c3ed2
+凤凰资讯台,http://171.213.137.173:8088/udp/239.93.1.4:2191
+凤凰卫视台,p3p://173.208.176.178:31809/602c73500002f4d29c90fa1270f21160
+凤凰卫视台,http://171.213.137.173:8088/udp/239.93.1.9:2192
+凤凰香港台,p3p://173.208.176.178:31809/5fe0b82c000cac9774c17f262e43314d
+香港卫视台,http://zhibo.hkstv.tv/livestream/mutfysrq/playlist.m3u8
+香港卫视台,p3p://173.208.176.178:31809/655f9ff5000f136f8ebbd33f2f097512
+星空卫视台,http://122.224.58.42:85/tsfile/live/1024_1.m3u8?key=txiptv&playlive=1&authid=0
+广东珠江台,http://14.19.179.71:4022/udp/239.77.0.1:5146
+广东珠江台,p3p://173.208.176.178:31809/63fa66de000b08831b5b475e54e67ef1
+广东体育台,http://14.19.179.71:4022/udp/239.77.0.112:5146
+广东体育台,p3p://173.208.176.178:31809/63ec4b8400036b28e440c19a1b512b44
+中天新闻台,p3p://173.208.176.178:31809/613dba64000abeb1c801c02934bb45fc
+有线新闻台,p3p://173.208.176.178:31809/655bd22c000147307fdff68936807320
+无线华丽台,http://php.jdshipin.com:8880/TVOD/iptv.php?id=huali
+无线Plus台,p3p://173.208.176.178:31809/6649bce20008d56453eeebfc022701f1
+无线Plus台,p3p://173.208.176.178:31809/653e4d3e000b344f0c91357e73163f82
+无线Plus台,p3p://173.208.176.178:31809/5ffbee4900066c0ddf0b8b84423c06f3
+无线Plus台,p3p://173.208.176.178:31809/611d989d0005244a4a7f24d111282ffb
+无线明珠台,p3p://173.208.176.178:31809/611d99f3000116024a845bb9627404c9
+无线明珠台,p3p://173.208.176.178:31809/602f1ba9000814efa6f2970333d309d9
+无线赛马台,p3p://173.208.176.178:31809/6506d591000d6d7733e6bdfb4725689e
+now赛马台,p3p://173.208.176.178:31809/6318b7730000b372fb7ca7e170c66e54
+有线赛马台,p3p://173.208.176.178:31809/64db58eb000d759e8a08afbc7bd65062
+有线综合台,p3p://173.208.176.178:31809/62184bc3000cd48f11e47b06202b7e18
+有线综合台,http://php.jdshipin.com:8880/TVOD/iptv.php?id=hoytv
+popc电影国,p3p://173.208.176.178:31809/663e9212000a54b4285005cd59217563
