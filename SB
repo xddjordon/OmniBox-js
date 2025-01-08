@@ -1,6 +1,8 @@
 移动央视卫视 V4,#genre#
 广东民生荔枝,http://154.40.47.19:668/tv/qq4492_CJap/%E8%A7%A6%E7%94%B5%E6%96%B0%E9%97%BB.php?id=gdms
 广东民生,http://hls.cnlive.club/channel/b666699/index.m3u8?q=1733297159419
+广东珠江代理,http://php.jdshipin.com/TVOD/iptv.php?id=gdzj
+广东体育代理,http://php.jdshipin.com/TVOD/iptv.php?id=gdty
 广东珠江荔枝,http://154.40.47.19:668/tv/qq4492_CJap/%E8%A7%A6%E7%94%B5%E6%96%B0%E9%97%BB.php?id=gdzj
 广东珠江,http://hls.cnlive.club/channel/b674fea/index.m3u8?q=1733297159419
 广东珠江移动,http://39.134.136.161:6610/000000001000/1000000004000011655/index.m3u8?livemode=1&stbId=10&channel-id=ystenlive&Contentid=1000000004000011655
@@ -1172,8 +1174,4 @@ Astro AOD,http://php.jdshipin.com:8880/TVOD/iptv.php?id=aod
 凤凰香港,http://php.jdshipin.com:8880/smt.php?id=hkphoenix_twn
 ViuTVSix,http://php.jdshipin.com:8880/smt.php?id=viusix_twn
 mpd,#genre#
-翡翠台 4K
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=2c045f5adb26d391cc41cd01f00416fa:fc146771a9b096fc4cb57ffe769861be
-https://gongyi.pendy.us.kg/JUHD
+翡翠台 4K,https://gongyi.pendy.us.kg/JUHD
