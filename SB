@@ -669,10 +669,22 @@ Tvbs新闻台,https://py.doube.eu.org/litv/4gtv-4gtv072,1,2/index.m3u8
 资讯,http://223.105.252.59/PLTV/3/224/3221228524/index.m3u8
 三件,http://223.105.252.59/PLTV/3/224/3221228530/index.m3u8
 AKTVMITV,#genre#
-纪录,http://[2409:8087:5e01:24::8]:6610/000000001000/2000000004000000010/index.m3u8?stbId=3&livemode=1&HlsProfileId=&channel-id=hnbblive&Contentid=2000000004000000010&IASHttpSessionId=OTT19019320240419154124000281
-生活,http://[2409:8087:5e01:24::8]:6610/000000001000/2000000004000000008/index.m3u8?stbId=3&livemode=1&HlsProfileId=&channel-id=hnbblive&Contentid=2000000004000000008&IASHttpSessionId=OTT19019320240419154124000281
-动物,http://[2409:8087:5e01:24::8]:6610/000000001000/2000000004000000009/index.m3u8?stbId=3&livemode=1&HlsProfileId=&channel-id=hnbblive&Contentid=2000000004000000009&IASHttpSessionId=OTT19019320240419154124000281
-科学,http://[2409:8087:5e01:24::8]:6610/000000001000/2000000004000000011/index.m3u8?stbId=3&livemode=1&HlsProfileId=&channel-id=hnbblive&Contentid=2000000004000000011&IASHttpSessionId=OTT19019320240419154124000281
+求索动物 7.5M,http://39.134.136.161:6610/000000001000/2000000004000000009/index.m3u8?livemode=1&stbId=10&channel-id=hnbblive&Contentid=2000000004000000009
+求索动物 8M,http://39.134.136.161:6610/000000001000/6000000002000010046/index.m3u8?livemode=1&stbId=10&channel-id=wasusyt&Contentid=6000000002000010046
+求索生活 7.5M,http://39.134.136.161:6610/000000001000/2000000004000000008/index.m3u8?livemode=1&stbId=10&channel-id=hnbblive&Contentid=2000000004000000008
+求索生活 8M,http://39.134.136.161:6610/000000001000/6000000002000003382/index.m3u8?livemode=1&stbId=10&channel-id=wasusyt&Contentid=6000000002000003382
+求索科学 7.5M,http://39.134.136.161:6610/000000001000/2000000004000000011/index.m3u8?livemode=1&stbId=10&channel-id=hnbblive&Contentid=2000000004000000011
+求索科学 8M,http://39.134.136.161:6610/000000001000/6000000002000032344/index.m3u8?livemode=1&stbId=10&channel-id=wasusyt&Contentid=6000000002000032344
+求索纪录 7.5M,http://39.134.136.161:6610/000000001000/2000000004000000010/index.m3u8?livemode=1&stbId=10&channel-id=hnbblive&Contentid=2000000004000000010
+求索纪录 8M,http://39.134.136.161:6610/000000001000/6000000002000032052/index.m3u8?livemode=1&stbId=10&channel-id=wasusyt&Contentid=6000000002000032052
+求索动物,http://168.138.9.147:50001/6000000002000010046/wasusyt/index.m3u8$8M1080_华数
+求索动物,http://168.138.9.147:50001/2000000004000000009/hnbblive/index.m3u8$7.5M1080_湖南bblive
+求索纪录,http://168.138.9.147:50001/6000000002000032052/wasusyt/index.m3u8$8M1080_华数
+求索纪录,http://168.138.9.147:50001/2000000004000000010/hnbblive/index.m3u8$7.5M1080_湖南bblive
+求索科学,http://168.138.9.147:50001/6000000002000032344/wasusyt/index.m3u8$8M1080_华数
+求索科学,http://168.138.9.147:50001/2000000004000000011/hnbblive/index.m3u8$7.5M1080_湖南bblive
+求索生活,http://168.138.9.147:50001/6000000002000003382/wasusyt/index.m3u8$8M1080_华数
+求索生活,http://168.138.9.147:50001/2000000004000000008/hnbblive/index.m3u8$7.5M1080_湖南bblive
 PopC,http://aktv.top/AKTV/live/aktv/popc/AKTV.m3u8
 Hoy 78,http://aktv.top/AKTV/live/aktv/hoy78/AKTV.m3u8
 寰宇新聞台,http://aktv.top/AKTV/live/aktv/null-9/AKTV.m3u8
