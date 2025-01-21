@@ -5,6 +5,7 @@
 "jar":"http://cdn.qiaoji8.com/fix241213.jar;md5;5d2689468818731b89ee0c08afd05090"},
 { "key": "hipy_js_KTV歌厅[听]1", "name": "🎤KTV歌厅在线", "type": 3, "api": "http://kxrj.site:55/lib/drpy2.min.js", "searchable": 1, "quickSearch": 1, "filterable": 1, "order_num": 0, "ext": "http://kxrj.site:55/lib/js/KTV歌厅[听].js" },
 {"key":"py_PPXYs","name":"皮皮虾影视","type":4,"api":"https://py.doube.eu.org/spider?site=PPXYs","searchable":1,"quickSearch":0,"filterable":0,"changeable":0},
+{"key":"py_BaHaoTV","name":"八号影院","type":4,"api":"https://py.doube.eu.org/spider?site=BaHaoTV","searchable":1,"quickSearch":0,"filterable":0,"changeable":0},
 {"key":"csp_SuBaiBai","name":"☁️白白┃1080P","type":3,"searchable":1,"api":"csp_SuBaiBai","playerType":2,"ext":"https://www.subaibaiys.com/",
 "jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1734861856358/XMKY.jar;md5;0a762b54cf53124bc90868821a884d43"},
 {"key":"csp_猎手","name":"💰猎手┃PYTHON","type":3,"searchable":1,"changeable":1,"quickSearch":1,"api":"https://drive.almondcloud.cn/f/mnyRt1/py_%E7%94%B5%E5%BD%B1%E7%8C%8E%E6%89%8B.py","playerType":2,"filterable":1,
