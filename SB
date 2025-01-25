@@ -350,6 +350,15 @@ CGTN俄语,http://otttv.bj.chinamobile.com/PLTV/88888888/224/3221227038/1.m3u8?G
 康巴卫视,http://otttv.bj.chinamobile.com/PLTV/88888888/224/3221227027/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EkHMvBpWz4rccMxNvSRekpQ%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
 CETV-1,http://otttv.bj.chinamobile.com/PLTV/88888888/224/3221227021/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7ELlgU9sgTT7iMtFgKHFa-dA%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
 CETV-4,http://otttv.bj.chinamobile.com/PLTV/88888888/224/3221226997/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EAw_OvjRgJVjtlaOa0dcgzg%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
+itv,#genre#
+求索动物,http://113.109.13.92:35455/itv/6000000002000010046.m3u8?cdn=wasusyt
+求索纪录,http://113.109.13.92:35455/itv/6000000002000032052.m3u8?cdn=wasusyt
+求索科学,http://113.109.13.92:35455/itv/6000000002000032344.m3u8?cdn=wasusyt
+求索生活,http://113.109.13.92:35455/itv/6000000002000003382.m3u8?cdn=wasusyt
+凤凰卫视中文,http://113.109.13.92:35455/rptv/HD-10000k-1080P-fhchinese5s.m3u8?license=cntv
+凤凰卫视资讯,http://113.109.13.92:35455/rptv/HD-10000k-1080P-fhzixun5s.m3u8?license=cntv
+凤凰卫视香港,http://113.109.13.92:35455/rptv/HD-10000k-1080P-fhhongkong5s.m3u8?license=cntv
+上海五星体育,http://113.109.13.92:35455/itv/5000000010000017540.m3u8?cdn=bestzb
 咪咕央卫,#genre#
 CCTV1,http://211.101.234.24:68/公众号猫月牙/mg.php?id=CCTV1
 CCTV2,http://211.101.234.24:68/公众号猫月牙/mg.php?id=CCTV2
