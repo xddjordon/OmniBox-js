@@ -1,15 +1,9 @@
 {
 "spider":"./ceshi.jar",
 "sites":[
-{"key":"南瓜","name":"南瓜┃App","type":3,"api":"csp_NanGua","searchable":1,"quickSearch":1,"playerType":2,"filterable":1,"ext":"",
+{"key":"天天","name":"天天┃App","type":3,"api":"csp_TTian","playerType":1,"ext":"baHR0cDovL3R0LnlzZHFqcy5jbg==",
 "jar":"http://cdn.qiaoji8.com/fix250221.jar;md5;7c25913285b8e695fae08e05f9a3df83"},
-{
-"key": "客星",
-      "name": "客星┃App",
-      "type": 3,
-      "api": "csp_Xdai",
-      "playerType": 1,
-      "ext": "caHR0cDovLzIxMS45OS45OC40Nzo5OTk5L2FwaS50eHR8ZTQ2MWM3YzBlZjBiNmNkMXxlNDYxYzdjMGVmMGI2Y2QxfDEwNg==",
+{"key":"巧技","name":"巧技┃专线","type":3,"api":"csp_qiao2","playerType":2,"ext":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1740038979341/cksp.txt",
 "jar":"http://cdn.qiaoji8.com/fix250221.jar;md5;7c25913285b8e695fae08e05f9a3df83"},
 {
 "key": "木叶",
