@@ -3,11 +3,8 @@
 抖音广东珠江,http://dns.yiandrive.com:15907/douyin/gdtvzjpd
 广东珠江cdn2,http://cdn2.163189.xyz/live/gdzj/stream.m3u8
 广东民生测速,http://qjrhc.jydjd.top:2911/udp/224.1.100.152:11111
-广东大湾区卫视,http://154.12.37.195:50003/TVOD/2000000003000000045/hnbblive/index.m3u8?OtherName=4M576_湖南bblive
-广东大湾区卫视,http://154.12.37.195:50003/TVOD/1000000002000011619/ystenlive/index.m3u8?OtherName=4M576_易视腾
-广东珠江,http://154.12.37.195:50003/TVOD/2000000003000000033/hnbblive/index.m3u8?OtherName=2.5M720_湖南bblive
-广东珠江,http://154.12.37.195:50003/TVOD/1000000004000011655/ystenlive/index.m3u8?OtherName=2.5M720_易视腾
-
+广东珠江有线,http://qjrhc.jydjd.top:2911/udp/224.1.100.23:11111
+广东民生标清有线,http://qjrhc.jydjd.top:2911/udp/224.1.100.4:11111
 广东大湾区卫视,http://154.12.37.195:50001/TVOD/2000000003000000045/hnbblive/index.m3u8$4M576_湖南bblive 
 广东大湾区卫视,http://154.12.37.195:50001/TVOD/1000000002000011619/ystenlive/index.m3u8$4M576_易视腾 
 
