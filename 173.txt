@@ -117,5 +117,6 @@ TVB J1,http://cdn3.163189.xyz/live/j1/stream.m3u8
 明珠台,https://cdn5.163189.xyz/live/mzt/stream.m3u8
 Now Sports 651,https://dko29we9nm1rd.cloudfront.net/hls/CH651/index.m3u8
 Now Sports 652,https://dko29we9nm1rd.cloudfront.net/hls/CH652/index.m3u8
-iNews 新聞台,http://php.jdshipin.com:8880/smt.php?id=inews_twn
+無線新聞台,http://aktv_stream1.m16tv.cfd:80/stream/aktv/null-1/AKTV.m3u8
+娛樂新聞台(HK),http://aktv_stream1.m16tv.cfd:80/stream/aktv/hk/AKTV.m3u8
 
