@@ -84,9 +84,6 @@ CGTN阿语,webview://https://yangshipin.cn/tv/home?pid=600084782
 兵团卫视,webview://https://www.yangshipin.cn/tv/home?pid=600193252
 
 广东,#genre#
-FH卫视资讯,webview://http://tv.haoqu99.com/4/fhzx.html
-FH卫视中文,webview://http://tv.haoqu99.com/4/fhzw.html
-FH卫视HK,webview://http://tv.haoqu99.com/4/fhxg.html
 广东卫视,webview://https://www.gdtv.cn/tvChannelDetail/43
 广东珠江,webview://https://www.gdtv.cn/tvChannelDetail/44
 广东新闻,webview://https://www.gdtv.cn/tvChannelDetail/45
