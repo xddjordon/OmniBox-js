@@ -102,9 +102,9 @@ GRTN教育频道,webview://https://www.gdtv.cn/tvChannelDetail/104
 嘉佳卡通,webview://https://www.gdtv.cn/tvChannelDetail/66
 
 港台免梯,#genre#
-FH卫视资讯,webview://http://tv.haoqu99.com/4/fhzx
-FH卫视中文,webview://http://tv.haoqu99.com/4/fhzw
-FH卫视HK,webview://http://tv.haoqu99.com/4/fhxg
+FH卫视资讯,webview://http://tv.haoqu99.com/4/fhzx.html
+FH卫视中文,webview://http://tv.haoqu99.com/4/fhzw.html
+FH卫视HK,webview://http://tv.haoqu99.com/4/fhxg.html
 凤凰资讯720,http://203.205.191.53/qctv.fengshows.cn/live/0701pin72.m3u8
 凤凰香港720,http://203.205.191.53/qctv.fengshows.cn/live/0701phk72.m3u8
 凤凰中文720,http://162.62.120.19/qctv.fengshows.cn/live/0701pcc72.flv
