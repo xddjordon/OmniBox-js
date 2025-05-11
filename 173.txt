@@ -195,4 +195,20 @@ ViuTV,http://php.jdshipin.com/TVOD/iptv.php?id=viutv
 ViuTV,https://hkfa.2025link.site/43rd_HK_Film_Awards/viutv_99
 天映频道,https://hkfa.2025link.site/43rd_HK_Film_Awards/astro_celestial_movies
 凤凰香港,https://cdn6.163189.xyz/live/fhhk/stream.m3u8
+轮播,#genre#
+纪录片,https://judy.livednow.dpdns.org/douyu/454867
+纪录片2,https://judy.livednow.dpdns.org/douyu/4837387
+贝爷,https://judy.livednow.dpdns.org/douyu/9252708
+国粤语港剧,https://judy.livednow.dpdns.org/douyu/6588759
+国粤语港剧,https://judy.livednow.dpdns.org/douyu/6478650
+大自然纪录片,https://judy.livednow.dpdns.org/douyu/4837387
+德爷,https://judy.livednow.dpdns.org/huya/16289380
+德爷英文,https://judy.livednow.dpdns.org/huya/21059578
+贝爷英文,https://judy.livednow.dpdns.org/huya/30080237
+史诗级纪录片,https://judy.livednow.dpdns.org/huya/26355851
+动物世界,https://judy.livednow.dpdns.org/yy/1382743138
+奇趣动物,https://judy.livednow.dpdns.org/yy/1382735545
+猎食场面,https://judy.livednow.dpdns.org/yy/1382749898
+小生物的故事,https://judy.livednow.dpdns.org/yy/1382736834
+国内动作电影,https://judy.livednow.dpdns.org/yy/1382736804
 
