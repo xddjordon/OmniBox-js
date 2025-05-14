@@ -209,6 +209,6 @@ ViuTV,https://hkfa.2025link.site/43rd_HK_Film_Awards/viutv_99
 动物世界,https://judy.livednow.dpdns.org/yy/1382743138
 奇趣动物,https://judy.livednow.dpdns.org/yy/1382735545
 猎食场面,https://judy.livednow.dpdns.org/yy/1382749898
-小生物的故事,webview://https://www.yy.com/1382736834/1382736834
+小生物的故事,https://judy.livednow.dpdns.org/yy/1382736834
 国内动作电影,https://judy.livednow.dpdns.org/yy/1382736804
 
