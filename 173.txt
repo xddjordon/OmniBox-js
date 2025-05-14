@@ -196,7 +196,6 @@ ViuTV,https://hkfa.2025link.site/43rd_HK_Film_Awards/viutv_99
 天映频道,https://hkfa.2025link.site/43rd_HK_Film_Awards/astro_celestial_movies
 凤凰香港,https://cdn6.163189.xyz/live/fhhk/stream.m3u8
 轮播,#genre#
-重温经典,http://php.jdshipin.com/TVOD/iptv.php?id=cwjd
 纪录片,https://judy.livednow.dpdns.org/douyu/454867
 纪录片2,https://judy.livednow.dpdns.org/douyu/4837387
 贝爷,https://judy.livednow.dpdns.org/douyu/9252708
