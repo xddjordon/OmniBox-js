@@ -195,7 +195,7 @@ popc,http://live.tvfix.org/live/popc/index.m3u8
 ViuTV,http://php.jdshipin.com/TVOD/iptv.php?id=viutv
 ViuTV,https://hkfa.2025link.site/43rd_HK_Film_Awards/viutv_99
 天映频道,https://hkfa.2025link.site/43rd_HK_Film_Awards/astro_celestial_movies
-凤凰香港,https://cdn6.163189.xyz/live/fhhk/stream.m3u8
+凤凰HK,https://cdn6.163189.xyz/live/fhhk/stream.m3u8
 轮播,#genre#
 CHC动作电影,http://z.b.bkpcp.top/m.php?id=dzdy#http://goo.bkpcp.top/mg/dzdy
 CHC家庭影院,http://z.b.bkpcp.top/m.php?id=jtyy#http://goo.bkpcp.top/mg/jtyy
