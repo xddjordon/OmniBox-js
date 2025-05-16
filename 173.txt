@@ -194,8 +194,7 @@ popc,http://live.tvfix.org/live/popc/index.m3u8
 ViuTV,http://php.jdshipin.com/TVOD/iptv.php?id=viutv
 ViuTV,https://hkfa.2025link.site/43rd_HK_Film_Awards/viutv_99
 天映频道,https://hkfa.2025link.site/43rd_HK_Film_Awards/astro_celestial_movies
-凤凰香港,https://cdn6.163189.xyz/live/fhhk/stream.m3u8
-轮播,#genre#
+凤凰,https://cdn6.163189.xyz/live/fhhk/stream.m3u8
 轮播,#genre#
 CHC动作电影,http://z.b.bkpcp.top/m.php?id=dzdy#http://goo.bkpcp.top/mg/dzdy
 CHC家庭影院,http://z.b.bkpcp.top/m.php?id=jtyy#http://goo.bkpcp.top/mg/jtyy
@@ -231,8 +230,8 @@ CHC家庭影院,http://z.b.bkpcp.top/m.php?id=jtyy#http://goo.bkpcp.top/mg/jtyy
 纪录片,https://judy.livednow.dpdns.org/douyu/454867
 纪录片2,https://judy.livednow.dpdns.org/douyu/4837387
 贝爷,https://judy.livednow.dpdns.org/douyu/9252708
-国粤语港剧,https://judy.livednow.dpdns.org/douyu/6588759
-国粤语港剧,https://judy.livednow.dpdns.org/douyu/6478650
+国粤语剧,https://judy.livednow.dpdns.org/douyu/6588759
+国粤语剧,https://judy.livednow.dpdns.org/douyu/6478650
 大自然纪录片,https://judy.livednow.dpdns.org/douyu/4837387
 德爷,https://judy.livednow.dpdns.org/huya/16289380
 德爷英文,https://judy.livednow.dpdns.org/huya/21059578
