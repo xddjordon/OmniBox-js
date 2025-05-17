@@ -131,7 +131,7 @@ now新闻,video://http://f1efcd94ea205558e63e45cfffefba8d.everydaytv.top/play-2-
 千禧经典台,video://http://f1efcd94ea205558e63e45cfffefba8d.everydaytv.top/play-2-18-0.html
 星河频道,video://http://f1efcd94ea205558e63e45cfffefba8d.everydaytv.top/play-2-31-0.html
 动物星球,video://http://d0dbe915091d400bd8ee7f27f0791303.everydaytv.top/play-3-40-0.html
-无线新闻台,video://http://d0dbe915091d400bd8ee7f27f0791303.everydaytv.top/play-2-29-0.html
+无线新闻台,video://d0dbe915091d400bd8ee7f27f0791303.everydaytv.top/play-2-29-1.html
 凤凰中文台,video://http://f1efcd94ea205558e63e45cfffefba8d.everydaytv.top/play-2-4-0.html
 凤凰资讯台,video://http://f1efcd94ea205558e63e45cfffefba8d.everydaytv.top/play-2-5-0.html
 judy,#genre#
