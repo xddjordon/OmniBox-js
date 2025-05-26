@@ -19,7 +19,6 @@ CCTV-16奥林匹克,webview://https://tv.cctv.com/live/cctv16/
 CCTV-17农业农村,webview://https://tv.cctv.com/live/cctv17/
 CCTV4欧洲,webview://https://tv.cctv.com/live/cctveurope/index.shtml
 CCTV4美洲,webview://https://tv.cctv.com/live/cctvamerica/
-
 CCTV-1综合,webview://https://yangshipin.cn/tv/home?pid=600001859
 CCTV-2财经,webview://https://yangshipin.cn/tv/home?pid=600001800
 CCTV-4中文国际,webview://https://yangshipin.cn/tv/home?pid=600001814
