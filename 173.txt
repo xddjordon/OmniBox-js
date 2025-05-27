@@ -175,11 +175,11 @@ HOY78,http://live4play.uk/livehttpplay?channel_id=20191
 HOY 78,video://http://a68c7fdd1bed6600da71182507b4eab9.everydaytv.top/play-2-9-0.html
 寰宇新闻,video://http://d0dbe915091d400bd8ee7f27f0791303.everydaytv.top/play-3-83-0.html
 now新闻,video://http://99754106633f94d350db34d548d6091a.everydaytv.top/play-2-16-0.html
-千禧经典台,video://http://f1efcd94ea205558e63e45cfffefba8d.everydaytv.top/play-2-18-0.html
+千禧经典台,video://http://d0dbe915091d400bd8ee7f27f0791303.everydaytv.top/play-2-18-0.html
 星河频道,video://http://f1efcd94ea205558e63e45cfffefba8d.everydaytv.top/play-2-31-0.html
 中天新闻,video://http://d0dbe915091d400bd8ee7f27f0791303.everydaytv.top/play-3-168-0.html
 中天新闻2,video://http://99754106633f94d350db34d548d6091a.everydaytv.top/play-3-168-1.html
-无线新闻台,video://http://d0dbe915091d400bd8ee7f27f0791303.everydaytv.top/play-2-29-1.html
+无线新闻台,video://http://d0dbe915091d400bd8ee7f27f0791303.everydaytv.top/play-2-29-0.html
 无线新闻台2,video://http://d0dbe915091d400bd8ee7f27f0791303.everydaytv.top/play-2-29-3.html
 凤凰中文台,video://http://f1efcd94ea205558e63e45cfffefba8d.everydaytv.top/play-2-4-0.html
 凤凰资讯台,video://http://f1efcd94ea205558e63e45cfffefba8d.everydaytv.top/play-2-5-0.htm
