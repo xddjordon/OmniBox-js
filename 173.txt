@@ -154,13 +154,30 @@ GRTN教育频道,webview://https://www.gdtv.cn/tvChannelDetail/104
 广州南国都市,http://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=140110ae3d6c936a77f94c4f4d85b0d3&txTime=18d57929bd4
 
 港台免梯,#genre#
-凤凰中文,http://ali.hlspull.yximgs.com/live/qwt_fhzw.flv
-凤凰资讯,http://ali.hlspull.yximgs.com/live/qwt_fhzx.flv
-凤凰香港,http://ali.hlspull.yximgs.com/live/qwt_fhhk.flv
-中天新闻,http://ali.hlspull.yximgs.com/live/qwt_zhongtianxinwen.flv
-凤凰资讯720,http://203.205.191.53/qctv.fengshows.cn/live/0701pin72.m3u8
-凤凰香港720,http://203.205.191.53/qctv.fengshows.cn/live/0701phk72.m3u8
-凤凰中文720,http://162.62.120.19/qctv.fengshows.cn/live/0701pcc72.flv
+翡翠台,http://php.jdshipin.com:8880/smt.php?id=jade_twn
+华丽翡翠台,http://php.jdshipin.com:8880/smt.php?id=Tvbjade
+TVB星河,http://php.jdshipin.com:8880/smt.php?id=Xinhe
+明珠台,http://php.jdshipin.com:8880/smt.php?id=pearl_twn
+TVB Plus,http://php.jdshipin.com:8880/smt.php?id=j2_twn
+无线新闻,http://php.jdshipin.com:8880/smt.php?id=inews_twn
+TVB娱乐新闻台,http://php.jdshipin.com:8880/smt.php?id=Tvbentertainment
+ViuTV,http://php.jdshipin.com:8880/smt.php?id=viu1_twn
+ViuTVSix,http://php.jdshipin.com:8880/smt.php?id=viusix_twn
+RTHK31,http://php.jdshipin.com:8880/smt.php?id=rhk31_twn
+RTHK32,http://php.jdshipin.com:8880/smt.php?id=rhk32_twn
+千禧经典台,http://php.jdshipin.com:8880/smt.php?id=Tvbclassic
+美亚电影台,http://php.jdshipin.com:8880/smt.php?id=meiyamovie_twn
+天映频道,http://php.jdshipin.com:8880/smt.php?id=Celestial
+天映经典,http://php.jdshipin.com:8880/smt.php?id=Celestial2
+凤凰中文,http://php.jdshipin.com:8880/smt.php?id=phoenixtv_hd
+凤凰资讯,http://php.jdshipin.com:8880/smt.php?id=phoenixinfo_hd
+凤凰香港,http://php.jdshipin.com:8880/smt.php?id=hkphoenix_twn
+八度空间,http://php.jdshipin.com:8880/smt.php?id=TV8
+Astro AOD,http://php.jdshipin.com:8880/smt.php?id=Aodhd
+Astro AEC,http://php.jdshipin.com:8880/smt.php?id=AEC
+爱奇艺,http://php.jdshipin.com:8880/smt.php?id=Qiyi
+Astro QJ,http://php.jdshipin.com:8880/smt.php?id=Quanjia
+Astro欢喜台,http://php.jdshipin.com:8880/smt.php?id=Huahee
 华丽翡翠台,http://v2h.jdshipin.com/jade2/jade.stream/chunklist_w100.m3u8
 亚洲武侠,http://v2h.jdshipin.com/asia_action1/1asia_action.stream/chunklist_w101.m3u8
 TVB生活台,http://v2h.jdshipin.com/finance2/finance2.stream/chunklist_w102.m3u8
@@ -179,7 +196,7 @@ now新闻,video://http://99754106633f94d350db34d548d6091a.everydaytv.top/play-2-
 星河频道,video://http://f1efcd94ea205558e63e45cfffefba8d.everydaytv.top/play-2-31-0.html
 中天新闻,video://http://d0dbe915091d400bd8ee7f27f0791303.everydaytv.top/play-3-168-0.html
 中天新闻2,video://http://99754106633f94d350db34d548d6091a.everydaytv.top/play-3-168-1.html
-无线新闻台,video://http://d0dbe915091d400bd8ee7f27f0791303.everydaytv.top/play-2-29-0.html
+无线新闻台,video://http://a68c7fdd1bed6600da71182507b4eab9.everydaytv.top/play-2-29-0.html
 无线新闻台2,video://http://d0dbe915091d400bd8ee7f27f0791303.everydaytv.top/play-2-29-3.html
 凤凰中文台,video://http://f1efcd94ea205558e63e45cfffefba8d.everydaytv.top/play-2-4-0.html
 凤凰资讯台,video://http://f1efcd94ea205558e63e45cfffefba8d.everydaytv.top/play-2-5-0.htm
