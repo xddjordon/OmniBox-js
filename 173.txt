@@ -203,7 +203,7 @@ TVB娱乐新闻台,video://http://99754106633f94d350db34d548d6091a.everydaytv.to
 凤凰资讯台,video://http://f1efcd94ea205558e63e45cfffefba8d.everydaytv.top/play-2-5-0.htm
 凤凰香港台,video://http://99754106633f94d350db34d548d6091a.everydaytv.top/play-2-3-0.html
 ViuTV,video://http://d0dbe915091d400bd8ee7f27f0791303.everydaytv.top/play-2-25-0.html
-动物星球,video://http://99754106633f94d350db34d548d6091a.everydaytv.top/play-3-48-1.html
+動物星球,http://8.134.236.66:45678/simon/mqlive.php?id=220.134.197.148:1888/8513/1004
 judy,#genre#
 翡翠台,http://php.jdshipin.com/TVOD/iptv.php?id=fct
 翡翠台,http://php.jdshipin.com/TVOD/iptv.php?id=fct2
