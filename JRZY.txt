@@ -75,11 +75,14 @@ CCTV17农业农村,2http://120.196.232.124:8088/PLTV/651/224/3221227568/1.m3u8?H
 海南卫视1080,http://120.196.232.124:8088/PLTV/651/224/3221227582/1.m3u8?HlsProfileId=
 
 广东,#genre#
-广东珠江,https://cn-all-iptv.myukj.cn/Stable/v5.7.24.S/086/440000/00000/00A/1
-广东民生 HD,https://cn-all-iptv.myukj.cn/Stable/v5.7.24.S/086/440000/00000/00A/225
-广东新闻,https://cn-all-iptv.myukj.cn/Stable/v5.7.24.S/086/440000/00000/00A/173
-岭南戏曲 HD,https://cn-all-iptv.myukj.cn/Stable/v5.7.24.S/086/440000/00000/00A/122
-广东体育 HD,https://cn-all-iptv.myukj.cn/Stable/v5.7.24.S/086/440000/00000/00A/112
+广东民生(晚7点),http://live.iill.top/douyin/gdtvdvxc
+广东珠江(晚6点),http://live.iill.top/douyin/gdtvzjpd
+广东珠江㊀,http://push-rtmp-hs-spe-f5.douyincdn.com/live/guangdong_zj.flv
+广东新闻㊀,http://push-rtmp-hs-spe-f5.douyincdn.com/live/guangdong_xw.flv
+广东体育㊀,http://push-rtmp-hs-spe-f5.douyincdn.com/live/guangdong_ty.flv
+广东影视㊀,http://push-rtmp-hs-spe-f5.douyincdn.com/live/guangdong_ys.flv
+广东民生㊀,http://push-rtmp-hs-spe-f5.douyincdn.com/live/guangdong_ms.flv
+大湾区卫视㊀,http://push-rtmp-hs-spe-f5.douyincdn.com/live/guangdong_dwq.flv
 
 港澳台,#genre#
 粤语戏曲频道,http://tl.061833.xyz/tl/null-15 
