@@ -7,6 +7,7 @@
 "jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1753168489129/0722.png;md5;349a237778a3ce50218e6c8d3b3e474d"},
 {"key":"荐片","name":"➖荐片┃磁力","quickSearch":0,"searchable":1,"type":3,"api":"csp_Jianpian","style":{"type":"rect","ratio":1.333},
 "ext":""},
+"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1753168489129/0722.png;md5;349a237778a3ce50218e6c8d3b3e474d"},
 {"key":"追剧","name":"追剧┃App","type":3,"api":"csp_TTian","playerType":1,"ext":"daHR0cDovL3YubGt1eXMuY24=",
 "jar":"http://cdn.qiaoji8.com/fix250221.jar;md5;7c25913285b8e695fae08e05f9a3df83"},      
 { "key": "hipy_js_KTV歌厅[听]1", "name": "🎤KTV歌厅在线", "type": 3, "api": "http://kxrj.site:55/lib/drpy2.min.js", "searchable": 1, "quickSearch": 1, "filterable": 1, "order_num": 0, "ext": "http://kxrj.site:55/lib/js/KTV歌厅[听].js" },
