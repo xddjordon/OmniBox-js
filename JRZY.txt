@@ -1,4 +1,4 @@
-央视,#genre#
+电视,#genre#
 CCTV1,http://t.061899.xyz/tl/tl.php?id=cctv1 
 CCTV5,http://t.061899.xyz/tl/tl.php?id=cctv5 
 CCTV5+,http://t.061899.xyz/tl/tl.php?id=cctv5p 
