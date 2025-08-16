@@ -4,11 +4,11 @@ CCTV5,http://t.061899.xyz/tl/tl.php?id=cctv5
 CCTV5+,http://t.061899.xyz/tl/tl.php?id=cctv5p 
 CCTV13,http://t.061899.xyz/tl/tl.php?id=cctv13 
 CCTV16奥林,http://t.061899.xyz/tl/tl.php?id=cctv16
-cctv1,http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226737/1.m3u8
-cctv5,http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226731/1.m3u8
-cctv5+,http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226711/1.m3u8 
-cctv13,http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226717/1.m3u8
-cctv16奥林,http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226825/1.m3u8
+cctv1,http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv1 
+cctv5,http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv5 
+cctv5+,http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv5p 
+cctv13,http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv13 
+cctv16奥林,http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv16
 凤凰中文,http://php.jdshipin.com/TVOD/iptv.php?id=fhzw
 凤凰中文,http://php.jdshipin.com/TVOD/iptv.php?id=fhzw2
 凤凰资讯,http://php.jdshipin.com/TVOD/iptv.php?id=fhzx
