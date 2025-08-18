@@ -415,11 +415,10 @@ Astr剧集,http://php.jdshipin.com:8880/TVOD/iptv.php?id=aod
 TVB Plus,http://php.jdshipin.com:8880/TVOD/iptv.php?id=j2
 
 轮播,#genre#
-CHC动作电影,http://z.b.bkpcp.top/m.php?id=dzdy#http://goo.bkpcp.top/mg/dzdy
-CHC家庭影院,http://z.b.bkpcp.top/m.php?id=jtyy#http://goo.bkpcp.top/mg/jtyy
-CHC肥羊影迷电影,http://1.wcnm.qzz.io:35455/mgtv/952383261.m3u8
-CHC肥羊动作电影,http://1.wcnm.qzz.io:35455/mgtv/644368714.m3u8
-CHC肥羊家庭影院,http://1.wcnm.qzz.io:35455/mgtv/644368373.m3u8
+CHC影迷电影,http://115.120.210.199:35455/migu/952383261.m3u8?migutoken=ea0f1dbd634139cabf18e01dc3821a8b3ed1fa6912579a92355b31faa90da9a0585262dc19439ad69771c558296c341ced516d6f8176686673ed3900e192d084e1870865cb1f678ae8fc016a66
+CHC动作电影,http://115.120.210.199:35455/migu/644368714.m3u8?migutoken=1dede88341ea9306b0229c316de15eba362442b3a4755a5a9ef6c228909f5d1c21b4d7047c7191e4bf6df946aa2f2050ab1f3346cd58c9ecb9e9e255015f72cdc9f080206e59aabeb7dd7f199b
+CHC家庭影院,http://115.120.210.199:35455/migu/644368373.m3u8?migutoken=cba7dd0a983b3cdd236e03f668ac77663bab19971f6145846b523435fbf013b05d2ede7180f6e363475c066f8f76b99af3e0506499596e182afc6e28e3078e2c5c63f846d846cb9da8f66f8280
+高清大片,http://115.120.210.199:35455/migu/629943678.m3u8?migutoken=52f842cd929539c8e6d404e6bcbbc874d645dd4ce86270709a38ab9581806ebd94efb04d1d4454583f13469af99f27b5122a34cd53e19f295ae238fe8c1d78a7c926512b750575e56d98312967
 粤语电影,https://tv.315600.xyz/huya/11352894
 荒野求生,https://tv.315600.xyz/huya/593667
 李连杰功夫大片,https://tv.315600.xyz/huya/11342390
