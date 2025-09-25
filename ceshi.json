@@ -17,17 +17,7 @@
       "filterable": 0,
       "changeable": 0
     },
-    {
-            "key": "csp_Jianpian",
-            "name": "🥰荐片┃VOX",
-            "type": 3,
-            "api": "csp_Jianpian",
-            "searchable": 1,
-            "changeable": 1,
-            "ext": {
-                "filters": "./json/jianpian.json",
-                "sites": "https://api.ztcgi.com"
-            },
+  
 {"key":"巧技三","name":"巧技三┃QD4K","type":3,"api":"csp_Qiji","playerType":2,"ext":"7lj763gg0939791i5820839jhg498h93ljh9i353ihi73l2k5l5j48g4l21j035j01850ig6i904998l6j09g1j0g1l712hlg37g670ll5k39jl62jj329kl3ilj19",
 "jar":"http://cdn.qiaoji8.com/fix250711.jar;md5;54418536dc2a40da4e94437397895d01"},
 {"key":"kafeiys","name":"狂风┃APP","type":3,"api":"csp_Xdai","playerType":2,"ext":"7lj763gg402i7942422493i0g712948hk8k7i75hj59g6l73010l0lkhkj0h0g5i48i208k1il0gihj36j48k9j0g4gj04h6g233200hh2k593g471j368g73ill1i5ig9g790",
