@@ -1,12 +1,17 @@
 {
 "spider":"./ceshi.jar",
 "sites":[
-{"key":"糯米","name":"🍓糯米┃秒播","type":3,"api":"csp_NmyswvGuard","timeout":15,"searchable":1,"quickSearch":1,"changeable":1,
-"jar":"https://scrm-community.oss-cn-shenzhen.aliyuncs.com/miniso-vendor/20250910-576013-ea17b2ca8af149f6885ce0a49dd16e2f.jpg;md5;98ca59a872d6d4d89c8c7e2aafb4dae1"},
-{"key":"红豆","name":"🍊红豆┃多线","type":3,"api":"csp_AppSxGuard","timeout":15,"searchable":1,"quickSearch":1,"changeable":1,"ext":"rfOX1voDIQhH8epBwpmIsuS/sSCZ183jzSI6L432F1wEM1kc4mV87fQxIbwNi40y4T/RKJAUnj9z8A==",
-"jar":"https://scrm-community.oss-cn-shenzhen.aliyuncs.com/miniso-vendor/20250910-576013-ea17b2ca8af149f6885ce0a49dd16e2f.jpg;md5;98ca59a872d6d4d89c8c7e2aafb4dae1"},
+{
+         "key":"豆瓣首页",
+         "name":"豆瓣首页",
+         "type":4,
+         "api":"https://tvbot.ggff.net/douban",
+         "quickserch":0,
+         "searchable":0
+      },
 {"key":"巧技二","name":"巧技┃仅搜索","type":3,"api":"csp_qiao2","playerType":2,"ext":"7lj763gg402i79425739i7jghj118797l4hj840gi18633331l4708g2h7145403549g44l8ii56i187681hkjj3hhgh1ih3l32j250lk1k786lj20j468hk3hli4l46gig4i3g7g2722328j0136h01i7g5183k22k7gg3i72hk81gl8k9839kl7i0707",
 "jar":"http://cdn.qiaoji8.com/fix250711.jar;md5;54418536dc2a40da4e94437397895d01"},
+ 
  {
       "key": "py_DianYingTanTang",
       "name": "🫐电影天堂(T4)",
@@ -37,20 +42,42 @@
 {"key":"荐片","name":"➖荐片┃磁力","quickSearch":0,"searchable":1,"type":3,"api":"csp_Jianpian","style":{"type":"rect","ratio":1.333},
 "ext":"https://ev2089.zxbwv.com",
 "jar":"https://fly.qingyuji.cn/f/OwBPC3/logo.png;md5;673e105f447b397553abc81447497f6f"},
+{
+         "key":"荐片",
+         "name":"荐片",
+         "type":4,
+         "api":"https://tvbot.ggff.net/jianpian"
+      },
 {"key":"csp_Gz360","name":"🍉瓜子┃影视","type":3,"searchable":1,"quickSearch":0,"api":"csp_Gz360",
 "jar":"https://fly.qingyuji.cn/f/OwBPC3/logo.png;md5;673e105f447b397553abc81447497f6f"},
 {"key":"csp_Jpys","name":"🥇金牌┃影视","type":3,"searchable":1,"quickSearch":0,"api":"csp_Jpys",
 "jar":"https://fly.qingyuji.cn/f/OwBPC3/logo.png;md5;673e105f447b397553abc81447497f6f"},
 {"key":"巧技三","name":"巧技三┃QD4K","type":3,"api":"csp_Qiji","playerType":2,"ext":"7lj763gg0939791i5820839jhg498h93ljh9i353ihi73l2k5l5j48g4l21j035j01850ig6i904998l6j09g1j0g1l712hlg37g670ll5k39jl62jj329kl3ilj19",
 "jar":"http://cdn.qiaoji8.com/fix250711.jar;md5;54418536dc2a40da4e94437397895d01"},
-{"key":"kafeiys","name":"狂风┃APP","type":3,"api":"csp_Xdai","playerType":2,"ext":"7lj763gg402i7942422493i0g712948hk8k7i75hj59g6l73010l0lkhkj0h0g5i48i208k1il0gihj36j48k9j0g4gj04h6g233200hh2k593g471j368g73ill1i5ig9g790",
-"jar":"http://cdn.qiaoji8.com/fix250711.jar;md5;54418536dc2a40da4e94437397895d01"},
-{"key":"优质","name":"优质┃App","type":3,"api":"csp_Xdai","playerType":2,"ext":"7lj763gg402i7942503g83j2g04i8090khhh8451ik902l6l53510hg9gi410i5607974jhk994283883904gk88l3k549h1g87i754kkjh3jhki2g8724k064g85411gigljkl3g620",
-"jar":"http://cdn.qiaoji8.com/fix250711.jar;md5;54418536dc2a40da4e94437397895d01"},
-{"key":"追剧","name":"追剧┃App","type":3,"api":"csp_TTian","playerType":1,"ext":"daHR0cDovL3YubGt1eXMuY24=",
-"jar":"http://cdn.qiaoji8.com/fix250711.jar;md5;54418536dc2a40da4e94437397895d01"},     
-{"key":"yizys","name":"驿站┃App","type":3,"api":"csp_Xdai","playerType":2,"ext":"7lj763gg402i7942582ljiigh454jh9ig1ggi70ljhjk3977455343k5gi1508190gik13k1i01i949j614hkij5g0g404k3k9796k4gl2h3jhl527952jkg76g95k5ilkkkjhh8k261236896432i458hkk4i756kk2gg3i",
-"jar":"http://cdn.qiaoji8.com/fix250711.jar;md5;54418536dc2a40da4e94437397895d01"},   
+{
+         "key":"独播库",
+         "name":"独播库",
+         "type":4,
+         "api":"https://tvbot.ggff.net/duboku"
+      },
+       {
+         "key":"嗷呜金牌影院",
+         "name":"嗷呜金牌影院",
+         "type":3,
+         "api":"https://tvbot.dpdns.org/py_jinpai.py"
+      },
+      {
+         "key":"嗷呜剧爸爸",
+         "name":"嗷呜剧爸爸",
+         "type":4,
+         "api":"https://tvbot.ggff.net/jubaba"
+      },
+      {
+         "key":"恰逢永乐",
+         "name":"恰逢永乐",
+         "type":4,
+         "api":"https://tvbot.ggff.net/yongle"
+      }, 
 {"key":"苹果","name":"🍎苹果┃不卡","type":3,"api":"csp_LiteAppleGuard","timeout":15,"searchable":1,"quickSearch":1,"changeable":1,
 "jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/336c8cfd8f9a73ac/f0729.jpg;md5;2452e3a72453e1e2305e9b66eae38fe5"},
 {"key":"csp_Wwys","name":"👨农民┃1080P","type":3,"api":"csp_Wwys","ext":"https://www.wwgz.cn",
@@ -65,10 +92,6 @@
       "filterable": 0,
       "changeable": 0
     },
-{"key":"人人影院","name":"人人影院┃影视","type":3,"api":"csp_XBPQ","changeable":1,"ext":{"分类url":"https://renren.pro/list/{cateId}?page={catePg}","分类": "全部$all","搜索url":"https://renren.pro/search?wd={wd}"},
-"jar":"https://mirror.ghproxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/jar/XBPQ.jar;md5;4145467d49e0437dc43e8bbb79e3ff7d"},
-{"key":"木耳","name":"🪴木耳┃秒播","type":1,"api":"https://json02.heimuer.xyz/api.php/provide/vod","searchable":1,"filterable":1,"changeable":1,"timeout":20,"categories":["剧情片","动作片","冒险片","喜剧片","奇幻片","恐怖片","悬疑片","惊悚片","灾难片","爱情片","犯罪片","科幻片","歌舞片","战争片","经典片","动画电影","网络电影","其他片","国产剧","港剧","韩剧","日剧","泰剧","台剧","欧美剧","新马剧","其他剧","国产综艺","港台综艺","韩国综艺","日本综艺","欧美综艺","新马泰综艺","其他综艺","古装短剧","虐恋短剧","逆袭短剧","神豪短剧","重生短剧","复仇短剧","穿越短剧","甜宠短剧","强者短剧","欧美动漫","日本动漫","韩国动漫","国产动漫","港台动漫"],"header":{"user-agent":"Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/125.0.0.0Safari/537.36"},
-"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1732006787778/okpng.txt;md5;6a8570ff0af5af3a0d72ccdfda84e07e"},
 {"key":"360","name":"🛝360┃采集🛝","type":1,"api":"https://360zy.com/api.php/provide/vod?","searchable":1,"changeable":1,"categories":["动作片","喜剧片","爱情片","科幻片","恐怖片","剧情片","战争片","古装片","悬疑片","犯罪片","灾难片","国产剧","香港剧","韩国剧","欧美剧","台湾剧","日本剧","海外剧","泰国剧","大陆综艺","港台综艺","日韩综艺","欧美综艺","国产动漫","欧美动漫","日韩动漫","现代都市","脑洞悬疑","年代穿越","古装仙侠","女频恋爱","成长逆袭","反转爽剧"],
 "jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1731848960931/wex.txt;md5;ad89290b2827c73514863bf47d58d336"},
 {"key":"csp_AppXY","name":"🐸短剧┃影视","type":3,"searchable":1,"quickSearch":0,"api":"csp_AppXY","ext":"https://xvapp.xingya.com.cn",
