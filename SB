@@ -31,10 +31,14 @@ tvb外剧,http://hkenlive.uk/livehttpplay?channel_id=13022
 
 
 央视卫视高码,#genre#
+广东珠江1,rtmp://116.63.53.136/live/gdzj
+广东民生1,rtmp://116.63.53.136/live/gdms
+大湾区卫视1,rtmp://116.63.53.136/live/dwqws
 广东民生(晚7点),http://live.iill.top/douyin/gdtvdvxc
 广东珠江(晚6点),http://live.iill.top/douyin/gdtvzjpd
-广东珠江频道,http://bxtv.3a.ink/api.php?id=gdzj 
-广东体育频道,http://bxtv.3a.ink/api.php?id=gdty 
+广东珠江3,http://m.061899.xyz/mg/gdzj
+广东新闻,http://m.061899.xyz/mg/gdxw
+广东民生2,http://m.061899.xyz/mg/gdms
 广东珠江频道,http://atsj.tv.inf.ua/php/gd.php?id=gdzj 
 广东体育频道,http://atsj.tv.inf.ua/php/gd.php?id=gdty
 广东民生频道,http://atsj.tv.inf.ua/php/gd.php?id=gdms
@@ -436,6 +440,9 @@ CHC影迷电影,http://go.bkpcp.top/mg/ymdy
 CHC影迷电影,http://k.061899.xyz/m.php?id=ymdy
 CHC影迷电影,http://m.061899.xyz/mg/ymdy
 CHC影迷电影,http://t.061899.xyz/tl/dq.php?id=ymdy
+求索动物,http://ygbh.site/php/bfgd.php?id=287
+求索生活,http://ygbh.site/php/bfgd.php?id=288
+求索地理,http://ygbh.site/php/bfgd.php?id=286
 高清大片,http://115.120.210.199:35455/migu/629943678.m3u8?migutoken=52f842cd929539c8e6d404e6bcbbc874d645dd4ce86270709a38ab9581806ebd94efb04d1d4454583f13469af99f27b5122a34cd53e19f295ae238fe8c1d78a7c926512b750575e56d98312967
 粤语电影,https://tv.315600.xyz/huya/11352894
 荒野求生,https://tv.315600.xyz/huya/593667
@@ -733,6 +740,7 @@ RTHK33,https://rthktv33-live.akamaized.net/hls/live/2101641/RTHKTV33/stream03/st
 RTHK34,https://rthktv34-live.akamaized.net/hls/live/2101642/RTHKTV34/stream02/streamPlaylist.m3u8
 RTHK35,https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/stream02/streamPlaylist.m3u8
 新咪咕,#genre#
+新视觉HD,http://120.76.248.139/live/bfgd/4200000249.m3u8
 五星体育,https://zby.130519.xyz/PLTV/11/224/3221225732/index.m3u8
 五星体育,http://nn.7x9d.cn/xzc2.php?ua=TW96aWxsYS81LjAgKFdpbmRvd3MgTlQgNi4xOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTA2LjAuMC4wIFNhZmFyaS81MzcuMzY=&hls=aHR0cDovLzYxLjE2OS40Ny4xMDA6MTAwODEvaGxzLzQ4L2luZGV4Lm0zdTg
 咪咕视频1,http://36.155.98.21/gslbserv.itv.cmvideo.cn:80/3000000001000005308/1.m3u8?channel-id=FifastbLive&Contentid=3000000001000005308&livemode=1&stbId=790995DFA9F142B8B114EDA03A996C61
