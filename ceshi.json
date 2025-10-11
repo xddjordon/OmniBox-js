@@ -129,14 +129,11 @@
             "quickSearch": 1,
             "filterable": 0
         },
-        {
-            "key": "黑木耳克隆",
-            "name": "黑木耳克隆",
-            "type": 4,
-            "api": "http://zhangqun66.xyz/225.php",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 0
+      {
+            "key": "黑木影视",
+            "name": "黑木影视",
+            "type": 1,
+            "api": "https://heimuer.ggff.net/api.php/tvbox"
         },
         {
             "key": "金鹰克隆",
