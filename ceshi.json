@@ -15,12 +15,7 @@
       "filterable": 0,
       "changeable": 0
     },
-    {
-            "key": "黑木影视",
-            "name": "黑木影视",
-            "type": 1,
-            "api": "https://heimuer.ggff.net/api.php/tvbox"
-        },
+   
      {
             "key": "小苹果",
             "name": "小苹果",
