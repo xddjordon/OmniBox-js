@@ -32,8 +32,9 @@
          "type":4,
          "api":"https://newtv.ggff.net/guazi?token=NtKuzkIw"
       },
-{"key":"荐片","name":"🐭荐片┃P2P","type":3,"api":"csp_JPJGuard","timeout":15,"playerType":2,"searchable":1,"quickSearch":1,"changeable":0,
-"jar":"https://oss4liview.moji.com/thd_file/2025/10/21/6e1cb5ca0272a26690376b91d9e94da7.jpg;md5;ae66555429c1a4e321617ddbb1caa7f3"},
+{"key":"荐片","name":"➖荐片┃磁力","quickSearch":0,"searchable":1,"type":3,"api":"csp_Jianpian","style":{"type":"rect","ratio":1.333},
+"ext":"https://ev2089.zxbwv.com",
+"jar":"https://pan.qingyuji.cn/f/d/0m3jF8/1007.jpg;md5;7aa98f964ba2179786d6db2b1ad3426e"},
 {"key":"csp_Gz360","name":"🍉瓜子┃影视","type":3,"searchable":1,"quickSearch":0,"api":"csp_Gz360",
 "jar":"https://fly.qingyuji.cn/f/OwBPC3/logo.png;md5;673e105f447b397553abc81447497f6f"},
 {"key":"csp_Jpys","name":"🥇金牌┃影视","type":3,"searchable":1,"quickSearch":0,"api":"csp_Jpys",
