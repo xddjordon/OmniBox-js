@@ -27,11 +27,11 @@
             "changeable": 1
         },
         {
-            "key": "月佬瓜子影视",
-            "name": "月佬瓜子影视",
-            "type": 4,
-            "api": "https://tvbot.ggff.net/guazi"
-        },
+         "key":"月佬瓜子影视",
+         "name":"月佬瓜子影视",
+         "type":4,
+         "api":"https://newtv.ggff.net/guazi?token=NtKuzkIw"
+      },
 {"key":"荐片","name":"➖荐片┃磁力","quickSearch":0,"searchable":1,"type":3,"api":"csp_Jianpian","style":{"type":"rect","ratio":1.333},
 "ext":"https://ev2089.zxbwv.com",
 "jar":"https://fly.qingyuji.cn/f/OwBPC3/logo.png;md5;673e105f447b397553abc81447497f6f"},
