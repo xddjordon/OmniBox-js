@@ -16,7 +16,8 @@
 中天新闻720,http://5.44.249.130:5002/ts/8i2mwhruaecye9fa.ts 
 寰宇新闻,http://152.32.229.52:5050/litv-longturn14/index.m3u8?proxy=true
 寰宇新闻,http://166.108.228.188:1234/litv-longturn14/index.m3u8?proxy=true
-寰宇新闻台,https://smt.passwdword.xyz/Smart.php?id=huanyuxinwen_twn
+寰宇新闻sm,https://smt.passwdword.xyz/Smart.php?id=huanyuxinwen_twn
+HOY TV sm,https://smt.passwdword.xyz/Smart.php?id=hoycaijing_twn
 hoy78,http://hls.168.us.kg/u/78/master.m3u8
 无线新闻,http://php.jdshipin.com/TVOD/iptv.php?id=wxxwt
 无线新闻2,http://t.061899.xyz/tl/js/js.php?id=tvbwxxwt
@@ -30,8 +31,11 @@ VIUTVsix, https://yang-1989.eu.org/live/ViuTVsix
 无线功夫粤标,http://php.jdshipin.com/PLTV/iptv.php?id=yzwx 
 千禧经典台, http://php.jdshipin.com/TVOD/iptv.php?id=tvbc
 TVB娱乐新闻台,http://php.jdshipin.com/smt.php?id=Tvbentertainment
-
+Natgeo_HDsm,https://smt.passwdword.xyz/Smart.php?id=natgeohd_twn
+动物星球sm,https://smt.passwdword.xyz/Smart.php?id=animalplanet_twn
+Discovery Asia sm,https://smt.passwdword.xyz/Smart.php?id=discoverytwn_twn
 央视卫视高码,#genre#
+珠江台sm,https://smt.passwdword.xyz/Smart.php?id=zhujiang
 广东珠江1,rtmp://116.63.53.136/live/gdzj
 广东民生1,rtmp://116.63.53.136/live/gdms
 大湾区卫视1,rtmp://116.63.53.136/live/dwqws
