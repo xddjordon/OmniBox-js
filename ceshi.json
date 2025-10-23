@@ -56,8 +56,8 @@
          "api":"https://tvbot.dpdns.org/py_jinpai.py"
       },
        {
-         "key":"大神荐片",
-         "name":"大神荐片",
+         "key":"荐片",
+         "name":"荐片",
          "type":4,
          "api":"https://newtv.ggff.net/jianpian?token=NtKuzkIw"
       },
