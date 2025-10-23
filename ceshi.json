@@ -47,7 +47,7 @@
          "key":"独播库",
          "name":"独播库",
          "type":4,
-         "api":"https://tvbot.ggff.net/duboku"
+         "api":"https://newtv.ggff.net/duboku?token=NtKuzkIw"
       },
        {
          "key":"嗷呜金牌影院",
@@ -55,17 +55,23 @@
          "type":3,
          "api":"https://tvbot.dpdns.org/py_jinpai.py"
       },
-      {
+       {
+         "key":"大神荐片",
+         "name":"大神荐片",
+         "type":4,
+         "api":"https://newtv.ggff.net/jianpian?token=NtKuzkIw"
+      },
+        {
          "key":"嗷呜剧爸爸",
          "name":"嗷呜剧爸爸",
          "type":4,
-         "api":"https://tvbot.ggff.net/jubaba"
+         "api":"https://newtv.ggff.net/jubaba?token=NtKuzkIw"
       },
-      {
+       {
          "key":"恰逢永乐",
          "name":"恰逢永乐",
          "type":4,
-         "api":"https://tvbot.ggff.net/yongle"
+         "api":"https://newtv.ggff.net/yongle?token=NtKuzkIw"
       },
       {
             "key": "哔哩php",
