@@ -15,7 +15,34 @@
       "filterable": 0,
       "changeable": 0
     },
-   
+   {
+      "key": "腾讯视频",
+      "name": "腾讯｜视频",
+      "type": 3,
+      "api": "https://9877.kstore.space/TVBox/JS/drpy2.min.js",
+      "ext": "https://9877.kstore.space/TVBox/Moive/js/TXSP.js"
+    },
+    {
+      "key": "优酷视频",
+      "name": "优酷｜视频",
+      "type": 3,
+      "api": "https://9877.kstore.space/TVBox/JS/drpy2.min.js",
+      "ext": "https://9877.kstore.space/TVBox/Moive/js/YKSP.js"
+    },
+    {
+      "key": "芒果视频",
+      "name": "芒果｜视频",
+      "type": 3,
+      "api": "https://9877.kstore.space/TVBox/JS/drpy2.min.js",
+      "ext": "https://9877.kstore.space/TVBox/Moive/js/MGSP.js"
+    },
+    {
+      "key": "爱奇艺",
+      "name": "爱奇艺｜视频",
+      "type": 3,
+      "api": "https://9877.kstore.space/TVBox/JS/drpy2.min.js",
+      "ext": "https://9877.kstore.space/TVBox/Moive/js/AQY.js"
+    },
      {
             "key": "小苹果",
             "name": "小苹果",
