@@ -22,6 +22,61 @@
       "api": "https://9877.kstore.space/TVBox/JS/drpy2.min.js",
       "ext": "https://9877.kstore.space/TVBox/Moive/js/TXSP.js"
     },
+      {
+      "key": "优酷视频",
+      "name": "优酷｜视频",
+      "type": 3,
+      "api": "https://9877.kstore.space/TVBox/JS/drpy2.min.js",
+      "ext": "https://9877.kstore.space/TVBox/Moive/js/YKSP.js"
+    },
+    {
+      "key": "芒果视频",
+      "name": "芒果｜视频",
+      "type": 3,
+      "api": "https://9877.kstore.space/TVBox/JS/drpy2.min.js",
+      "ext": "https://9877.kstore.space/TVBox/Moive/js/MGSP.js"
+    },
+    {
+      "key": "爱奇艺",
+      "name": "爱奇艺｜视频",
+      "type": 3,
+      "api": "https://9877.kstore.space/TVBox/JS/drpy2.min.js",
+      "ext": "https://9877.kstore.space/TVBox/Moive/js/AQY.js"
+    },
+     {
+      "key": "瓜子影视",
+      "name": "瓜子｜影视",
+      "type": 3,
+      "api": "csp_Gz360",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "荐片",
+      "name": "荐片｜磁力",
+      "api": "csp_Jianpian",
+      "type": 3,
+      "ext": "https://api.ztcgi.com"
+    }
+     {
+      "key": "美剧迷",
+      "name": "美剧迷｜磁力",
+      "type": 3,
+      "api": "csp_MeijuMi",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "美剧天堂",
+      "name": "美剧天堂｜磁力",
+      "type": 3,
+      "api": "csp_MeijuTT",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
      {
             "key": "小苹果",
             "name": "小苹果",
