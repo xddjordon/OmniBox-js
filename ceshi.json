@@ -15,14 +15,13 @@
       "filterable": 0,
       "changeable": 0
     },
- {
-            "key": "csp_Guazi",
-            "name": "😳瓜子┃优质",
-            "type": 3,
-            "api": "csp_Guazi",
-            "searchable": 1,
-            "changeable": 1,
-            "jar":"./jar/vox.jar;md5;803c818781dfbc82351f079aa5c24575"},
+  {
+      "key": "腾讯视频",
+      "name": "腾讯｜视频",
+      "type": 3,
+      "api": "https://9877.kstore.space/TVBox/JS/drpy2.min.js",
+      "ext": "https://9877.kstore.space/TVBox/Moive/js/TXSP.js"
+    },
      {
             "key": "小苹果",
             "name": "小苹果",
