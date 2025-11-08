@@ -54,6 +54,32 @@
     ,
     "jar":"https://www.lequxiang.com.cn/down.php/bb43a074ba1be0190965df248239f86b.txt;md5;bb43a074ba1be0190965df248239f86b"},
      {
+      "key": "荐片",
+      "name": "荐片｜磁力",
+      "api": "csp_Jianpian",
+      "type": 3,
+      "ext": "https://api.ztcgi.com",
+    "jar":"https://www.lequxiang.com.cn/down.php/bb43a074ba1be0190965df248239f86b.txt;md5;bb43a074ba1be0190965df248239f86b"},
+     {
+      "key": "美剧迷",
+      "name": "美剧迷｜磁力",
+      "type": 3,
+      "api": "csp_MeijuMi",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    , "jar":"https://www.lequxiang.com.cn/down.php/bb43a074ba1be0190965df248239f86b.txt;md5;bb43a074ba1be0190965df248239f86b"},
+     
+    {
+      "key": "美剧天堂",
+      "name": "美剧天堂｜磁力",
+      "type": 3,
+      "api": "csp_MeijuTT",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1 , 
+      "jar":"https://www.lequxiang.com.cn/down.php/bb43a074ba1be0190965df248239f86b.txt;md5;bb43a074ba1be0190965df248239f86b"},
+     {
             "key": "小苹果",
             "name": "小苹果",
             "type": 4,
