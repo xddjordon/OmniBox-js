@@ -11,8 +11,7 @@
 凤凰中文,http://r.jdshipin.com/cCCzW
 凤凰资讯,http://r.jdshipin.com/0Rp07
 凤凰香港,http://r.jdshipin.com/yDoTN
-中天新聞台,https://smt.858.qzz.io/Smart.php?id=ctinews
-中天新聞台2,http://tlive24.uk/livehttpplay?channel_id=20163
+中天新聞台,http://smtp.tcxlife.com:8080/live/yifatv-ztxw01.m3u8
 寰宇新闻,http://152.32.229.52:5050/litv-longturn14/index.m3u8?proxy=true
 寰宇新闻,http://166.108.228.188:1234/litv-longturn14/index.m3u8?proxy=true
 寰宇新闻sm,https://smt.passwdword.xyz/Smart.php?id=huanyuxinwen_twn
@@ -21,10 +20,13 @@ HOY TV sm,https://smt.passwdword.xyz/Smart.php?id=hoycaijing_twn
 寰宇闽南频晴,P2p://starvod.xyz:19806/afe7794ac5bf40ba96830dd97318be8c.ts
 HOY TV sm2,https://smt.858.qzz.io/Smart.php?id=hoycaijing_twn
 hoy78,http://hls.168.us.kg/u/78/master.m3u8
+风云有线新闻,http://iptv.4666888.xyz/iptv2A.php?id=HOY78
 无线新闻,http://php.jdshipin.com/TVOD/iptv.php?id=wxxwt
 无线新闻2,http://t.061899.xyz/tl/js/js.php?id=tvbwxxwt
 Now新闻频道,http://cdn.163189.xyz/163189/now
-NOW新闻台,https://yang-1989.eu.org/live/now-332 
+Now,http://hls.168.us.kg/u/331/master.m3u8
+NOW新闻台,https://yang-1989.eu.org/live/now-332
+NowSports,http://hls.168.us.kg/u/630/master.m3u8 
 NOW财经台,https://yang-1989.eu.org/live/now-333 
 VIUTV,https://yang-1989.eu.org/live/ViuTV 
 VIUTVsix, https://yang-1989.eu.org/live/ViuTVsix 
@@ -37,26 +39,19 @@ Natgeo_HDsm,https://smt.passwdword.xyz/Smart.php?id=natgeohd_twn
 动物星球sm,https://smt.passwdword.xyz/Smart.php?id=animalplanet_twn
 Discovery Asia sm,https://smt.passwdword.xyz/Smart.php?id=discoverytwn_twn
 央视卫视高码,#genre#
-珠江台sm,https://smt.passwdword.xyz/Smart.php?id=zhujiang
-广东珠江1,rtmp://116.63.53.136/live/gdzj
-广东民生1,rtmp://116.63.53.136/live/gdms
-大湾区卫视1,rtmp://116.63.53.136/live/dwqws
 广东民生(晚7点),http://live.iill.top/douyin/gdtvdvxc
 广东珠江(晚6点),http://live.iill.top/douyin/gdtvzjpd
 广东珠江3,http://m.061899.xyz/mg/gdzj
 广东新闻,http://m.061899.xyz/mg/gdxw
 广东民生2,http://m.061899.xyz/mg/gdms
-广东珠江频道,http://atsj.tv.inf.ua/php/gd.php?id=gdzj 
-广东体育频道,http://atsj.tv.inf.ua/php/gd.php?id=gdty
-广东民生频道,http://atsj.tv.inf.ua/php/gd.php?id=gdms
+广东珠江1,http://go.bkpcp.top/mg/gdzj
+广东体育1,http://go.bkpcp.top/mg/gdty
+广东民生1,http://go.bkpcp.top/mg/gdms
+广东新闻1,http://go.bkpcp.top/mg/gdxw
 广东体育,http://tvtj1.jxwltx.com:8003/live2915.m3u8
 广东民生,http://tvtj1.jxwltx.com:8003/dfws.m3u8
 广东新闻,http://tvtj1.jxwltx.com:8003/live2825.m3u8
 广东珠江,http://tvtj1.jxwltx.com:8003/live2897.m3u8
-广东珠江秒,http://nn.7x9d.cn/xzc2.php?ua=TW96aWxsYS81LjAgKFdpbmRvd3MgTlQgNi4xOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTA2LjAuMC4wIFNhZmFyaS81MzcuMzY=&hls=aHR0cDovL3R2dGoxLmp4d2x0eC5jb206ODAwMy9saXZlMjg5Ny5tM3U4
-广东新闻秒,http://nn.7x9d.cn/xzc2.php?ua=TW96aWxsYS81LjAgKFdpbmRvd3MgTlQgNi4xOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTA2LjAuMC4wIFNhZmFyaS81MzcuMzY=&hls=aHR0cDovL3R2dGoxLmp4d2x0eC5jb206ODAwMy9saXZlMjgyNS5tM3U4
-广东民生秒,http://nn.7x9d.cn/xzc2.php?ua=TW96aWxsYS81LjAgKFdpbmRvd3MgTlQgNi4xOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTA2LjAuMC4wIFNhZmFyaS81MzcuMzY=&hls=aHR0cDovL3R2dGoxLmp4d2x0eC5jb206ODAwMy9kZndzLm0zdTg=
-广东体育秒,http://nn.7x9d.cn/xzc2.php?ua=TW96aWxsYS81LjAgKFdpbmRvd3MgTlQgNi4xOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTA2LjAuMC4wIFNhZmFyaS81MzcuMzY=&hls=aHR0cDovL3R2dGoxLmp4d2x0eC5jb206ODAwMy9saXZlMjkxNS5tM3U4
 CCTV-01高码,http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv1 
 CCTV-02高码,http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv2 
 CCTV-03高码,http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv3 
