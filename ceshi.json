@@ -45,33 +45,33 @@
       "quickSearch": 1,
       "filterable": 1
     ,"jar":"https://www.lequxiang.com.cn/down.php/bb43a074ba1be0190965df248239f86b.txt;md5;bb43a074ba1be0190965df248239f86b"},
-  {
+      {
       "key": "腾讯视频",
       "name": "腾讯｜视频",
       "type": 3,
-      "api": "https://9877.kstore.space/TVBox/JS/drpy2.min.js",
-      "ext": "https://9877.kstore.space/TVBox/Moive/js/TXSP.js"
+      "api": "https://wget.la/raw.githubusercontent.com/PizazzGY/NewTVBox/main/js/drpy2.min.js",
+      "ext": "https://wget.la/raw.githubusercontent.com/PizazzGY/NewTVBox/main/movie/js/TXSP.js"
     },
-      {
+    {
       "key": "优酷视频",
       "name": "优酷｜视频",
       "type": 3,
-      "api": "https://9877.kstore.space/TVBox/JS/drpy2.min.js",
-      "ext": "https://9877.kstore.space/TVBox/Moive/js/YKSP.js"
+      "api": "https://wget.la/raw.githubusercontent.com/PizazzGY/NewTVBox/main/js/drpy2.min.js",
+      "ext": "https://wget.la/raw.githubusercontent.com/PizazzGY/NewTVBox/main/movie/js/YKSP.js"
     },
     {
       "key": "芒果视频",
       "name": "芒果｜视频",
       "type": 3,
-      "api": "https://9877.kstore.space/TVBox/JS/drpy2.min.js",
-      "ext": "https://9877.kstore.space/TVBox/Moive/js/MGSP.js"
+      "api": "https://wget.la/raw.githubusercontent.com/PizazzGY/NewTVBox/main/js/drpy2.min.js",
+      "ext": "https://wget.la/raw.githubusercontent.com/PizazzGY/NewTVBox/main/movie/js/MGSP.js"
     },
     {
       "key": "爱奇艺",
       "name": "爱奇艺｜视频",
       "type": 3,
-      "api": "https://9877.kstore.space/TVBox/JS/drpy2.min.js",
-      "ext": "https://9877.kstore.space/TVBox/Moive/js/AQY.js"
+      "api": "https://wget.la/raw.githubusercontent.com/PizazzGY/NewTVBox/main/js/drpy2.min.js",
+      "ext": "https://wget.la/raw.githubusercontent.com/PizazzGY/NewTVBox/main/movie/js/AQY.js"
     },
       {
       "key": "瓜子影视",
