@@ -11,16 +11,12 @@
 凤凰中文,http://r.jdshipin.com/cCCzW
 凤凰资讯,http://r.jdshipin.com/0Rp07
 凤凰香港,http://r.jdshipin.com/yDoTN
-中天新聞台,http://smtp.tcxlife.com:8080/live/yifatv-ztxw01.m3u8
-寰宇新闻,http://152.32.229.52:5050/litv-longturn14/index.m3u8?proxy=true
-寰宇新闻,http://166.108.228.188:1234/litv-longturn14/index.m3u8?proxy=true
-寰宇新闻sm,https://smt.passwdword.xyz/Smart.php?id=huanyuxinwen_twn
-寰宇新闻sm2,https://smt.858.qzz.io/Smart.php?id=huanyuxinwen_twn
-HOY TV sm,https://smt.passwdword.xyz/Smart.php?id=hoycaijing_twn
+中天新闻sm,https://tzh911.qzz.io/play-smt.php?id=ctinews
+寰宇新闻sm,https://tzh911.qzz.io/play-smt.php?id=huanyuxinwen_twn
 寰宇闽南频晴,P2p://starvod.xyz:19806/afe7794ac5bf40ba96830dd97318be8c.ts
-HOY TV sm2,https://smt.858.qzz.io/Smart.php?id=hoycaijing_twn
+HOY TV sm1,https://tzh911.qzz.io/play-smt.php?id=hoycaijing_twn
 hoy78,http://hls.168.us.kg/u/78/master.m3u8
-风云有线新闻,http://iptv.4666888.xyz/iptv2A.php?id=HOY78
+风云有线新闻,http://iptv.4666888.xyz/iptv2A.php?id=31
 无线新闻,http://php.jdshipin.com/TVOD/iptv.php?id=wxxwt
 无线新闻2,http://t.061899.xyz/tl/js/js.php?id=tvbwxxwt
 Now新闻频道,http://cdn.163189.xyz/163189/now
