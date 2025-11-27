@@ -625,6 +625,9 @@ RTHK33,https://rthktv33-live.akamaized.net/hls/live/2101641/RTHKTV33/stream03/st
 RTHK34,https://rthktv34-live.akamaized.net/hls/live/2101642/RTHKTV34/stream02/streamPlaylist.m3u8
 RTHK35,https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/stream02/streamPlaylist.m3u8
 新咪咕,#genre#
+NOW英超1,http://line.gofast-tv.me:80/play/live.php?mac=00:1A:79:D9:72:46&stream=1032487&extension=ts&play_token=2psC6GVPo6
+NOW英超2,http://lunar.pm:8080/melodyg/uQnLQnTkRj/117457
+NOW英超3,http://109.61.81.147:1935/cdn7/767/mpegts?token=1d8c18a3d377f5418d2501aa54082b60
 新视觉HD,http://120.76.248.139/live/bfgd/4200000249.m3u8
 小果新视觉,http://115.223.9.56:2380/hw1live.rxip.sc96655.com.huan.tv/live/ycxsjH265_4000.m3u8?E=1&U=1&A=1&K=1&P=1&S=1
 小果新视觉hd,http://47.108.29.179:8888/edge-cache02.live3.omd.sc96655.com/live/ycxsjH265_4000.m3u8
