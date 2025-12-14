@@ -85,15 +85,7 @@
       "api": "https://wget.la/raw.githubusercontent.com/PizazzGY/NewTVBox/main/js/drpy2.min.js",
       "ext": "https://wget.la/raw.githubusercontent.com/PizazzGY/NewTVBox/main/movie/js/AQY.js"
     },
-      {
-      "key": "瓜子影视",
-      "name": "瓜子｜影视",
-      "type": 3,
-      "api": "csp_Gz360",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    ,
+  {"key":"csp_Guazi","name":"😳瓜子┃优质","type":3,"api":"csp_Guazi","searchable":1,"changeable":1,
     "jar":"http://rihou.cc:88/jar/vox.jar;md5;0959b13026115271a43018264ddeaf79"},
      {
       "key": "荐片",
