@@ -87,13 +87,9 @@
     },
   {"key":"csp_Guazi","name":"😳瓜子┃优质","type":3,"api":"csp_Guazi","searchable":1,"changeable":1,
     "jar":"http://rihou.cc:88/jar/vox.jar;md5;0959b13026115271a43018264ddeaf79"},
-     {
-      "key": "荐片",
-      "name": "荐片｜磁力",
-      "api": "csp_Jianpian",
-      "type": 3,
-      "ext": "https://api.ztcgi.com",
-    "jar":"https://www.lequxiang.com.cn/down.php/bb43a074ba1be0190965df248239f86b.txt;md5;bb43a074ba1be0190965df248239f86b"},
+     {"key":"csp_Jianpian","name":"🥺荐片┃VOX","type":3,"api":"csp_Jianpian","searchable":1,"changeable":1,"ext":{"filters":"http://rihou.cc:88/json/jianpian.json",
+"sites":"https://api.ztcgi.com"},
+    "jar":"https://pan.qingyuji.cn/f/d/0m3jF8/1007.jpg;md5;7aa98f964ba2179786d6db2b1ad3426e"},
      {
       "key": "美剧迷",
       "name": "美剧迷｜磁力",
