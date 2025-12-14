@@ -1,4 +1,4 @@
-港台douyin测试,#genre#
+港台测试,#genre#
 凤凰中文,http://php.jdshipin.com/TVOD/iptv.php?id=fhzw
 凤凰中文,http://php.jdshipin.com/TVOD/iptv.php?id=fhzw2
 凤凰资讯,http://php.jdshipin.com/TVOD/iptv.php?id=fhzx
@@ -11,12 +11,21 @@
 凤凰中文,http://r.jdshipin.com/cCCzW
 凤凰资讯,http://r.jdshipin.com/0Rp07
 凤凰香港,http://r.jdshipin.com/yDoTN
-中天新闻4G,http://211.23.125.95:50007/4gtv-4gtv009/index.m3u8?proxy=true
-寰宇新聞4G,http://211.23.125.95:50007/litv-longturn14/index.m3u8?proxy=true
-中天新闻sm,https://tzh911.qzz.io/play-smt.php?id=ctinews
-寰宇新闻sm,https://tzh911.qzz.io/play-smt.php?id=huanyuxinwen_twn
+有线新闻欣赏,http://rihou.cc:555/tv/[FY]有线新闻
+有线新闻欣赏,http://rihou.cc:555/tv/[Mt]有线新闻
+无线新闻欣赏,rtmp://nowast.net/live/yifatv-wxxw01
+无线新闻欣赏,http://rihou.cc:555/tv/[Pd]无线新闻
+无线新闻欣赏,http://rihou.cc:555/tv/[Mt]无线新闻
+无线新闻欣赏,http://rihou.cc:555/tv/[SZ]无线新闻
+无线新闻欣赏,http://rihou.cc:555/tv/[Bx]无线新闻
+Now新闻欣赏,http://rihou.cc:555/tv/[Cx]Now新闻
+Now新闻欣赏,http://rihou.cc:555/tv/[Mt]Now新闻
+中天新闻欣赏,http://rihou.cc:555/tv/[Hk]中天新聞
+中天新闻欣赏,http://rihou.cc:555/tv/[SZ]中天新闻
+中天新闻欣赏,http://rihou.cc:555/tv/[Hk]中天新闻
+中天新闻欣赏,http://rihou.cc:555/tv/[Bx]中天新闻
+寰宇新闻欣赏,http://rihou.cc:555/tv/[Hk]寰宇新闻
 寰宇闽南频晴,P2p://starvod.xyz:19806/afe7794ac5bf40ba96830dd97318be8c.ts
-HOY TV sm1,https://tzh911.qzz.io/play-smt.php?id=hoycaijing_twn
 hoy78,http://hls.168.us.kg/u/78/master.m3u8
 风云有线新闻,http://iptv.4666888.xyz/iptv2A.php?id=31
 无线新闻,http://php.jdshipin.com/TVOD/iptv.php?id=wxxwt
@@ -33,9 +42,8 @@ VIUTVsix, https://yang-1989.eu.org/live/ViuTVsix
 无线功夫粤标,http://php.jdshipin.com/PLTV/iptv.php?id=yzwx 
 千禧经典台, http://php.jdshipin.com/TVOD/iptv.php?id=tvbc
 TVB娱乐新闻台,http://php.jdshipin.com/smt.php?id=Tvbentertainment
-Natgeo_HDsm,https://smt.passwdword.xyz/Smart.php?id=natgeohd_twn
-动物星球sm,https://smt.passwdword.xyz/Smart.php?id=animalplanet_twn
-Discovery Asia sm,https://smt.passwdword.xyz/Smart.php?id=discoverytwn_twn
+
+
 央视卫视高码,#genre#
 广东珠江标清,https://gx.484947.xyz/PLTV/77777777/224/3221225717/index.m3u8?servicetype=1&&IASHttpSessionId=RR778520250111113355399717&ispcode=1108
 广东珠江3,http://m.061899.xyz/mg/gdzj
