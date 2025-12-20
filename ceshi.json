@@ -30,6 +30,16 @@
          "type":4,
          "api":"https://newtv.ggff.net/jianpian?token=NtKuzkIw"
       },
+      {
+  "key": "xiaohongyingshi",
+  "name": "小红影视",
+  "type": 4,
+  "api": "https://learnpython.ggff.net/xiaohongyingshi",
+   "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0,
+      "changeable": 0
+},
     {
       "key": "py_64832281816dd9a7b7c506233d457a5d",
       "name": "🍎官方采集(T4)",
