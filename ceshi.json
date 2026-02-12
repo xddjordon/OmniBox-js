@@ -26,6 +26,20 @@
          "type":4,
          "api":"https://newtv.ggff.net/guazi?token=NtKuzkIw"
       },
+        {
+            "name": "🥔瓜子|秒播",
+            "key": "Guazi",
+            "type": 3,
+            "api": "csp_GuaziAmns",
+            "searchable": 1,
+            "filterable": 1,
+            "quickSearch": 1,
+            "changeable": 1,
+            "ext": {
+                "sites": "",
+                "filters": "./json/guazi.json"
+            }
+        },
       {
          "key":"荐片",
          "name":"荐片",
