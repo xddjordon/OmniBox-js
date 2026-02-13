@@ -26,26 +26,25 @@
          "type":4,
          "api":"https://newtv.ggff.net/guazi?token=NtKuzkIw"
       },
-      {
-            "name": "🥇金牌|秒播",
-            "key": "JinPai",
+       {
+            "key": "py_非凡资源无广",
+            "name": "🍎 非凡资源无广 (T3)",
             "type": 3,
-            "api": "csp_JinPaiAmns",
+            "api": "https://gcore.jsdelivr.net/gh/doubebly/TVlogo/py/采集去广模板.py",
             "searchable": 1,
-            "filterable": 1,
-            "quickSearch": 1,
-            "changeable": 1
+            "quickSearch": 0,
+            "filterable": 0,
+            "changeable": 0,
+            "ext": {
+                "url": "http://ffzy.tv/api.php/provide/vod/from/ffm3u8/at/json/",
+                "a": [
+                    1,
+                    2,
+                    3
+                ]
+            }
         },
-         {
-            "name": "🎪伊外|秒播",
-            "key": "YIys",
-            "type": 3,
-            "api": "csp_YIysAmns",
-            "searchable": 1,
-            "filterable": 1,
-            "quickSearch": 1,
-            "changeable": 1
-        },
+
       {
          "key":"荐片",
          "name":"荐片",
@@ -62,16 +61,16 @@
       "filterable": 0,
       "changeable": 0
 },
-    {
-      "key": "py_64832281816dd9a7b7c506233d457a5d",
-      "name": "🍎官方采集(T4)",
-      "type": 4,
-      "api": "https://py.doube.eu.org/v2/spider?site=64832281816dd9a7b7c506233d457a5d",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0,
-      "changeable": 0
-    },
+         {
+            "key": "py_官方采集789",
+            "name": "🍎 官方采集789 (T4)",
+            "type": 4,
+            "api": "../v2/spider?site=006849a2c19a6be413be5017be468c63",
+            "searchable": 1,
+            "quickSearch": 0,
+            "filterable": 0,
+            "changeable": 0
+        },
     {
       "key": "py_9037cfae7c64405111e0e364401adb60",
       "name": "🍎小苹果(T4)",
