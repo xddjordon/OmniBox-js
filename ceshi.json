@@ -26,19 +26,25 @@
          "type":4,
          "api":"https://newtv.ggff.net/guazi?token=NtKuzkIw"
       },
-        {
-            "name": "🥔瓜子|秒播",
-            "key": "Guazi",
+      {
+            "name": "🥇金牌|秒播",
+            "key": "JinPai",
             "type": 3,
-            "api": "csp_GuaziAmns",
+            "api": "csp_JinPaiAmns",
             "searchable": 1,
             "filterable": 1,
             "quickSearch": 1,
-            "changeable": 1,
-            "ext": {
-                "sites": "",
-                "filters": "./json/guazi.json"
-            }
+            "changeable": 1
+        },
+         {
+            "name": "🎪伊外|秒播",
+            "key": "YIys",
+            "type": 3,
+            "api": "csp_YIysAmns",
+            "searchable": 1,
+            "filterable": 1,
+            "quickSearch": 1,
+            "changeable": 1
         },
       {
          "key":"荐片",
@@ -149,12 +155,6 @@
             "changeable": 1
         },
    
-        {
-         "key":"月佬瓜子影视",
-         "name":"月佬瓜子影视",
-         "type":4,
-         "api":"https://newtv.ggff.net/guazi?token=NtKuzkIw"
-      },
 {"key":"荐片","name":"➖荐片┃磁力","quickSearch":0,"searchable":1,"type":3,"api":"csp_Jianpian","style":{"type":"rect","ratio":1.333},
 "ext":"https://ev2089.zxbwv.com",
 "jar":"https://pan.qingyuji.cn/f/d/0m3jF8/1007.jpg;md5;7aa98f964ba2179786d6db2b1ad3426e"},
