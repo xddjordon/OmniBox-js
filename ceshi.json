@@ -40,12 +40,7 @@
         },
     {"key":"py_界影视","name":"🍎界影视(T3)","type":3,"api":"https://gh-proxy.com/https://raw.githubusercontent.com/doube-ba/TVlogo/refs/heads/main/py/界影视.py","searchable":1,"quickSearch":0,"filterable":0,"changeable":0},
 {"key":"py_非凡资源无广","name":"🍎非凡资源无广(T3)","type":3,"api":"https://gh-proxy.com/https://raw.githubusercontent.com/doube-ba/TVlogo/refs/heads/main/py/采集去广模板.py","searchable":1,"quickSearch":0,"filterable":0,"changeable":0,"ext":{"url":"http://ffzy.tv/api.php/provide/vod/from/ffm3u8/at/json/","a":[1,2,3]}},
-   {
-         "key":"月佬瓜子影视",
-         "name":"月佬瓜子影视",
-         "type":4,
-         "api":"https://newtv.ggff.net/guazi?token=NtKuzkIw"
-      },
+   
        {
             "key": "py_非凡资源无广",
             "name": "🍎 非凡资源无广 (T3)",
@@ -100,27 +95,39 @@
       "quickSearch": 1,
       "filterable": 1
     ,"jar":"https://www.lequxiang.com.cn/down.php/bb43a074ba1be0190965df248239f86b.txt;md5;bb43a074ba1be0190965df248239f86b"},
-      {
-      "key": "腾讯视频",
-      "name": "腾讯｜视频",
-      "type": 3,
-      "api": "https://wget.la/raw.githubusercontent.com/PizazzGY/NewTVBox/main/js/drpy2.min.js",
-      "ext": "https://wget.la/raw.githubusercontent.com/PizazzGY/NewTVBox/main/movie/js/TXSP.js"
-    },
-    {
-      "key": "优酷视频",
-      "name": "优酷｜视频",
-      "type": 3,
-      "api": "https://wget.la/raw.githubusercontent.com/PizazzGY/NewTVBox/main/js/drpy2.min.js",
-      "ext": "https://wget.la/raw.githubusercontent.com/PizazzGY/NewTVBox/main/movie/js/YKSP.js"
-    },
-    {
-      "key": "芒果视频",
-      "name": "芒果｜视频",
-      "type": 3,
-      "api": "https://wget.la/raw.githubusercontent.com/PizazzGY/NewTVBox/main/js/drpy2.min.js",
-      "ext": "https://wget.la/raw.githubusercontent.com/PizazzGY/NewTVBox/main/movie/js/MGSP.js"
-    },
+       {
+            "key": "腾讯弹幕",
+            "name": "🦄腾讯视频｜追剧",
+            "jar": "https://gitee.com/yiwu369/6758/raw/master/jar/spider.jar",
+            "type": 3,
+            "api": "https://gitee.com/yiwu369/6758/raw/master/JS/drpy2.min.js",
+            "searchable": 1,
+            "quickSearch": 0,
+            "changeable": 1,
+            "ext": "https://gitee.com/yiwu369/6758/raw/master/JS/腾讯弹幕.js"
+        },
+          {
+            "key": "优酷弹幕",
+            "name": "🦄优酷视频｜追剧",
+            "jar": "https://gitee.com/yiwu369/6758/raw/master/jar/spider.jar",
+            "type": 3,
+            "api": "https://gitee.com/yiwu369/6758/raw/master/JS/drpy2.min.js",
+            "searchable": 1,
+            "quickSearch": 0,
+            "changeable": 1,
+            "ext": "https://gitee.com/yiwu369/6758/raw/master/JS/优酷弹幕.js"
+        },
+  {
+            "key": "芒果弹幕",
+            "name": "🦄芒果视频｜追剧",
+            "jar": "https://gitee.com/yiwu369/6758/raw/master/jar/spider.jar",
+            "type": 3,
+            "api": "https://gitee.com/yiwu369/6758/raw/master/JS/drpy2.min.js",
+            "searchable": 1,
+            "quickSearch": 0,
+            "changeable": 1,
+            "ext": "https://gitee.com/yiwu369/6758/raw/master/JS/芒果弹幕.js"
+        },
     {
       "key": "爱奇艺",
       "name": "爱奇艺｜视频",
