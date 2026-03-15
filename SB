@@ -15,8 +15,7 @@ Plus综合频流,http://tl.061833.xyz/tl/pluse
 天映经典频流,http://tl.061833.xyz/tl/null-1
 国家地理频流,http://tl.061833.xyz/tl/lovenaturehd  
 美亚电影频流,http://tl.061833.xyz/tl/null-5
-中天新闻欣赏,http://rihou.cc:555/tv/[Hv]中天新聞
-中天新闻欣赏,http://rihou.cc:555/tv/[SZ]中天新闻
+中天新闻测试,rtmp://demo2.anj365.com/live/xiangjiaoge-ztxw
 中天新闻欣赏,http://rihou.cc:555/tv/[Bx]中天新闻
 寰宇新闻欣赏,http://rihou.cc:555/tv/[Hk]寰宇新闻
 寰宇新闻测试,http://49.232.143.177:80/jj.php?id=6622491c5ef170ca7d0f01e694f72f37&l=0&a=qqo
@@ -28,6 +27,7 @@ Now星影台,http://huhu11.a1.luyouxia.net:26894/play/电视家/电视家.php?id
 Now爆谷台,http://huhu11.a1.luyouxia.net:26894/play/电视家/电视家.php?id=20089
 Now英超1,http://huhu11.a1.luyouxia.net:26894/play/电视家/电视家.php?id=20092
 HOY78电视家,http://huhu11.a1.luyouxia.net:26894/play/电视家/电视家.php?id=20079
+HOY 78,http://pull-vivek.speedws.com/live/aaahoy78.flv
 hoy78,http://hls.168.us.kg/u/78/master.m3u8
 风云有线新闻,http://iptv.4666888.xyz/iptv2A.php?id=31
 无线新闻,http://php.jdshipin.com/TVOD/iptv.php?id=wxxwt
@@ -51,7 +51,7 @@ TVB-獎門人,http://iptv.4666888.xyz/iptv2A.php?id=31
 央视卫视高码,#genre#
 广东珠江标清,https://gx.484947.xyz/PLTV/77777777/224/3221225717/index.m3u8?servicetype=1&&IASHttpSessionId=RR778520250111113355399717&ispcode=1108
 风云珠江,http://iptv.4666888.xyz/iptv2A.php?id=19
-广东珠江74,http://74.91.26.218:82/live/gdzj.m3u8
+广东公共酒店,http://183.62.8.58:50085/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
 广东民生720p,http://111.170.156.74:3344/广东地方/gdtv.php?id=48
 广东民生高清,http://www.8888866.xyz:10000/udp/239.77.0.225:5146
 广东民生高清,http://hongzhijiaoyu.net:8188/udp/239.77.0.225:5146
@@ -64,8 +64,6 @@ TVB-獎門人,http://iptv.4666888.xyz/iptv2A.php?id=31
 广东体育1,http://go.bkpcp.top/mg/gdty
 广东民生1,http://go.bkpcp.top/mg/gdms
 广东新闻1,http://go.bkpcp.top/mg/gdxw
-广东民生HK,http://bak.dou.ddns-ip.net/api.php?n=HKTV&id=0nDvv6&tk=v5dL1EsTe78V
-广东珠江HK,http://bak.dou.ddns-ip.net/api.php?n=HKTV&id=YyYBdt&tk=v5dL1EsTe78V
 
 CCTV-01高码,http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv1 
 CCTV-02高码,http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv2 
@@ -585,6 +583,8 @@ CHC影迷电影,http://t.061899.xyz/tl/dq.php?id=ymdy
 国内动作电影,https://judy.livednow.dpdns.org/yy/1382736804
 
 体育咪咕,#genre#
+新视觉HD,http://gat.bkpcp.top/ymg.php?id=mlzq
+新视觉HD2,http://t.061899.xyz/tl/dq.php?id=mlzq
 赛事睛彩竞技,http://cdn6.bkpcp.top/itv/yditv.php?Contentid=3000000020000011528
 赛事睛彩竞技,http://cdn6.bkpcp.top/itv/yditv.php?Contentid=3000000020000011530
 赛事睛彩竞技,http://cdn6.bkpcp.top/itv/yditv.php?Contentid=3000000010000004193
