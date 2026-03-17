@@ -1,17 +1,16 @@
 {
 "spider":"./ceshi.jar",
 "sites":[
- {
-            "name": "💬嗷嗚|彈幕|豆瓣",
-            "key": "GoConfig",
+     {
+            "name": "🍑糖心|秒播",
+            "key": "TnewGr",
             "type": 3,
-            "api": "csp_GoConfigAmns",
-            "indexs": 1,
-            "searchable": 0,
-            "filterable": 0,
-            "quickSearch": 0,
-            "changeable": 0,
-            "ext": "./json/douban.json",
+            "api": "csp_TnewGrAmns",
+            "searchable": 1,
+            "filterable": 1,
+            "quickSearch": 1,
+            "changeable": 1
+        ,
                     "jar": "http://cnb.cool/aooooowuuuuu/FreeSpider/-/git/raw/main/bfdb--cvdvds.png"
        
         },
