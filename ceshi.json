@@ -5,8 +5,7 @@
        {
             "key": "豆瓣",
             "name": "🤓wilson",
-            "jar":"./bfdb--cvdvds.png;md5;7f87f4a9f3d418ec3895f69286fb3443",
-            "type": 3,
+            "jar":"http://oss4liview.moji.com/thd_file/2026/01/26/0e8629c873fea38d04bc58cbeb28c3c5.jpg;md5;127ea82cb8bf8a82f0cf64da66e39b60",
             "api": "csp_AweSomeGuard",
             "searchable": 0,
             "changeable": 1,
@@ -14,20 +13,21 @@
                 "sp": "Douban"
               }
         },
-         {
-            "name": "🥔瓜子|秒播",
-            "key": "Guazi",
-             "jar": "http://cnb.cool/aooooowuuuuu/FreeSpider/-/git/raw/main/bfdb--cvdvds.png",
+                {
+            "key": "瓜子",
+            "name": "🍉瓜子┃弹幕",
             "type": 3,
-            "api": "csp_GuaziAmns",
+            "jar":"http://oss4liview.moji.com/thd_file/2026/01/26/0e8629c873fea38d04bc58cbeb28c3c5.jpg;md5;127ea82cb8bf8a82f0cf64da66e39b60",
+            "api": "csp_AweSomeGuard",
             "searchable": 1,
-            "filterable": 1,
             "quickSearch": 1,
             "changeable": 1,
+            "filterable": 1,
             "ext": {
-                "sites": "",
-                "filters": "./json/guazi.json"
-            }
+                "sp": "Guazi",
+                "danmu": true
+            },
+            "timeout": 10
         },
      {
             "name": "🍑糖心|秒播",
