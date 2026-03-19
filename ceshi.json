@@ -30,6 +30,21 @@
             },
             "timeout": 10
         },
+         {
+            "name": "🥔瓜子|秒播",
+            "key": "Guazi",
+            "type": 3,
+            "jar": "http://cnb.cool/aooooowuuuuu/FreeSpider/-/git/raw/main/bfdb--cvdvds.png",
+            "api": "csp_GuaziAmns",
+            "searchable": 1,
+            "filterable": 1,
+            "quickSearch": 1,
+            "changeable": 1,
+            "ext": {
+                "sites": "",
+                "filters": "./json/guazi.json"
+            }
+        },
      {
             "name": "🍑糖心|秒播",
             "key": "TnewGr",
