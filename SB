@@ -2,6 +2,9 @@
 凤凰中文,http://r.jdshipin.com/cCCzW
 凤凰资讯,http://r.jdshipin.com/0Rp07
 凤凰香港,http://r.jdshipin.com/yDoTN
+凤凰卫视,http://api.kkhk.itv888.vip:8080/streams/vny1wblsnch/index.m3u8
+凤凰资讯2,http://api.kkhk.itv888.vip:8080/streams/wzt3qbit80m/index.m3u8
+凤凰香港2,http://api.kkhk.itv888.vip:8080/streams/mty4v56ud39/index.m3u8
 凤凰中文台,https://cdn6.163189.xyz/163189/fhzw
 凤凰资讯台,https://cdn6.163189.xyz/163189/fhzx
 凤凰香港台,https://cdn6.163189.xyz/163189/fhhk
@@ -15,7 +18,7 @@ Plus综合频流,http://tl.061833.xyz/tl/pluse
 天映经典频流,http://tl.061833.xyz/tl/null-1
 国家地理频流,http://tl.061833.xyz/tl/lovenaturehd  
 美亚电影频流,http://tl.061833.xyz/tl/null-5
-中天新闻测试,rtmp://demo2.anj365.com/live/xiangjiaoge-ztxw
+中天新闻秒开,rtmp://demo2.anj365.com/live/xiangjiaoge-ztxw
 中天新闻欣赏,http://rihou.cc:555/tv/[Bx]中天新闻
 寰宇新闻欣赏,http://rihou.cc:555/tv/[Hk]寰宇新闻
 寰宇新闻测试,http://49.232.143.177:80/jj.php?id=6622491c5ef170ca7d0f01e694f72f37&l=0&a=qqo
@@ -50,7 +53,8 @@ TVB-獎門人,http://iptv.4666888.xyz/iptv2A.php?id=31
 
 央视卫视高码,#genre#
 广东珠江标清,https://gx.484947.xyz/PLTV/77777777/224/3221225717/index.m3u8?servicetype=1&&IASHttpSessionId=RR778520250111113355399717&ispcode=1108
-风云珠江,http://iptv.4666888.xyz/iptv2A.php?id=19
+广东珠江荔枝,https://gd.luzong.cc.cd/gdzj
+广东民生(荔枝),https://gd.luzong.cc.cd/gdgg
 广东公共酒店,http://183.62.8.58:50085/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
 广东民生720p,http://111.170.156.74:3344/广东地方/gdtv.php?id=48
 广东民生高清,http://www.8888866.xyz:10000/udp/239.77.0.225:5146
@@ -457,6 +461,7 @@ NOW新闻,http://bxtv.3a.ink/api.php?id=now
 中天新聞台,http://bxtv.3a.ink/api.php?id=ztxw
 
 轮播,#genre#
+重温经典,http://api.kkhk.itv888.vip:8080/streams/214856d804c/index.m3u8
 CHC家庭影院,http://go.bkpcp.top/mg/jtyy
 CHC家庭影院,http://k.061899.xyz/m.php?id=jtyy
 CHC家庭影院,http://m.061899.xyz/mg/jtyy
@@ -469,6 +474,9 @@ CHC影迷电影,http://go.bkpcp.top/mg/ymdy
 CHC影迷电影,http://k.061899.xyz/m.php?id=ymdy
 CHC影迷电影,http://m.061899.xyz/mg/ymdy
 CHC影迷电影,http://t.061899.xyz/tl/dq.php?id=ymdy
+CHC家庭影院2,http://api.kkhk.itv888.vip:8080/streams/qja633ty8n/index.m3u8
+CHC动作电影2,http://api.kkhk.itv888.vip:8080/streams/tbqrnwqrilg/index.m3u8
+CHC影迷电影2,http://api.kkhk.itv888.vip:8080/streams/narc71xn3d/index.m3u8
 求索动物,http://ygbh.site/php/bfgd.php?id=287
 求索生活,http://ygbh.site/php/bfgd.php?id=288
 求索地理,http://ygbh.site/php/bfgd.php?id=286
@@ -565,12 +573,12 @@ CHC影迷电影,http://t.061899.xyz/tl/dq.php?id=ymdy
 
 
 
-纪录,http://222.186.39.21:35466/douyu/454867
-纪录2,http://222.186.39.21:35466/douyu/4837387
-贝,http://222.186.39.21:35466/douyu/9252708
-粤语,http://222.186.39.21:35466/douyu/6588759
-粤语2,http://222.186.39.21:35466/douyu/6478650
-大自然纪录片,http://222.186.39.21:35466/douyu/4837387
+纪录,https://live.iill.top/douyu/454867
+纪录2,https://live.iill.top/douyu/4837387
+贝,https://live.iill.top/douyu/9252708
+粤语,https://live.iill.top/douyu/6588759
+粤语2,https://live.iill.top/douyu/6478650
+大自然纪录片,https://live.iill.top/douyu/4837387
 
 德,https://isus.cc/php/huya.php?id=16289380
 德英文,https://isus.cc/php/huya.php?id=21059578
