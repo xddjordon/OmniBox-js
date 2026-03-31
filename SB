@@ -16,6 +16,7 @@
 凤凰香港Pdtv,http://rihou.cc:555/tv/[Pd]凤凰香港
 有线新闻Pdtv,http://rihou.cc:555/tv/[Pd]有线新闻
 无线新闻Pdtv,http://rihou.cc:555/tv/[Pd]无线新闻
+中天新闻秒开,rtmp://demo2.anj365.com/live/xiangjiaoge-ztxw
 寰宇新闻测试2,http://huhu11.a1.luyouxia.net:26894/play/HK-MY/proxy.php?id=globalnews
 中天新闻测试,http://huhu11.a1.luyouxia.net:26894/play/HK-MY/proxy.php?id=ctinewshd
 中天新闻电视家,http://huhu11.a1.luyouxia.net:26894/play/电视家/电视家.php?id=20173
@@ -24,21 +25,17 @@ Now星影台,http://huhu11.a1.luyouxia.net:26894/play/电视家/电视家.php?id
 Now爆谷台,http://huhu11.a1.luyouxia.net:26894/play/电视家/电视家.php?id=20089
 Now英超1,http://huhu11.a1.luyouxia.net:26894/play/电视家/电视家.php?id=20092
 HOY78电视家,http://huhu11.a1.luyouxia.net:26894/play/电视家/电视家.php?id=20079
-无线新闻,http://php.jdshipin.com/TVOD/iptv.php?id=wxxwt
-无线新闻2,http://t.061899.xyz/tl/js/js.php?id=tvbwxxwt
+無綫新聞台,https://cdn6.163189.xyz/163189/wxxw
+娛樂新聞台,https://cdn6.163189.xyz/163189/ylxw
+功夫台,https://cdn6.163189.xyz/163189/yzwx
 Now新闻频道,http://cdn.163189.xyz/163189/now
-Now,http://hls.168.us.kg/u/331/master.m3u8
-NOW新闻台,https://yang-1989.eu.org/live/now-332
-NowSports,http://hls.168.us.kg/u/630/master.m3u8 
-NOW财经台,https://yang-1989.eu.org/live/now-333 
-VIUTV,https://yang-1989.eu.org/live/ViuTV 
-VIUTVsix, https://yang-1989.eu.org/live/ViuTVsix 
-翡翠剧集台,https://6.cdn.loc.cc/163189.php?id=tvbd
-无线星河粤标,http://php.jdshipin.com/PLTV/iptv.php?id=xinghe 
-无线功夫粤标,http://php.jdshipin.com/PLTV/iptv.php?id=yzwx 
-千禧经典台, http://php.jdshipin.com/TVOD/iptv.php?id=tvbc
-TVB娱乐新闻台,http://php.jdshipin.com/smt.php?id=Tvbentertainment
-TVB-獎門人,http://iptv.4666888.xyz/iptv2A.php?id=31
+VIUTV,https://cdn10.163189.xyz/stream/163189/viu/
+VIUTVSIX,https://cdn10.163189.xyz/stream/163189/viu6/
+TVB星河,http://o11.163189.xyz/stream/live/tvbxh/
+TVB星河,https://cdn10.163189.xyz/stream/163189/xinghe/
+千禧经典台,http://o11.163189.xyz/stream/live/tvbc/
+TVB PLUS,http://o11.163189.xyz/stream/tvb/tvbp/
+
 
 
 
@@ -468,9 +465,10 @@ CHC影迷电影,http://t.061899.xyz/tl/dq.php?id=ymdy
 CHC家庭影院2,http://api.kkhk.itv888.vip:8080/streams/qja633ty8n/index.m3u8
 CHC动作电影2,http://api.kkhk.itv888.vip:8080/streams/tbqrnwqrilg/index.m3u8
 CHC影迷电影2,http://api.kkhk.itv888.vip:8080/streams/narc71xn3d/index.m3u8
-求索动物,http://ygbh.site/php/bfgd.php?id=287
-求索生活,http://ygbh.site/php/bfgd.php?id=288
-求索地理,http://ygbh.site/php/bfgd.php?id=286
+求索纪录,http://111.56.90.5/000000000000/6000000002000032052/1.m3u8 
+求索生活,http://111.56.90.5/000000000000/6000000002000003382/1.m3u8 
+求索科学,http://111.56.90.5/000000000000/6000000002000032344/1.m3u8 
+求索动物,http://111.56.90.5/000000000000/6000000002000010046/1.m3u8
 高清大片,http://115.120.210.199:35455/migu/629943678.m3u8?migutoken=52f842cd929539c8e6d404e6bcbbc874d645dd4ce86270709a38ab9581806ebd94efb04d1d4454583f13469af99f27b5122a34cd53e19f295ae238fe8c1d78a7c926512b750575e56d98312967
 粤语电影,video://https://www.huya.com/11352894
 荒野求生,video://https://www.huya.com/593667
