@@ -26,16 +26,37 @@
                 ]
             }
         },
-      {
-            "name": "🦄伊外｜追剧",
-            "key": "YIys",
+          {
+            "key": "糯米",
+            "name": "🍓糯米┃弹幕",
             "type": 3,
-            "api": "csp_YIysAmns",
+            "jar":"http://oss4liview.moji.com/thd_file/2026/01/26/0e8629c873fea38d04bc58cbeb28c3c5.jpg;md5;127ea82cb8bf8a82f0cf64da66e39b60",
+            "api": "csp_AweSomeGuard",
             "searchable": 1,
-            "filterable": 1,
             "quickSearch": 1,
             "changeable": 1,
-            "jar": "http://cnb.cool/aooooowuuuuu/FreeSpider/-/git/raw/main/bfdb--cvdvds.png"
+            "filterable": 1,
+            "ext": {
+                "sp": "Nmys",
+                "danmu": true
+            },
+            "timeout": 10
+        },
+           {
+            "key": "文才",
+            "name": "🌺文才┃弹幕",
+            "type": 3,
+              "jar":"http://oss4liview.moji.com/thd_file/2026/01/26/0e8629c873fea38d04bc58cbeb28c3c5.jpg;md5;127ea82cb8bf8a82f0cf64da66e39b60",
+            "api": "csp_AweSomeGuard",
+            "searchable": 1,
+            "quickSearch": 1,
+            "changeable": 1,
+            "filterable": 1,
+            "ext": {
+                "sp": "Jpys",
+                "danmu": true
+            },
+            "timeout": 10
         },
          {
          "key":"嗷呜金牌影院",
