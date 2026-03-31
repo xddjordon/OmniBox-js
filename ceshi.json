@@ -31,20 +31,11 @@
             "timeout": 10
         },
          {
-            "name": "🥔瓜子|秒播",
-            "key": "Guazi",
-            "type": 3,
-            "jar": "http://bfdb--cvdvds.png;md5;7f87f4a9f3d418ec3895f69286fb3443",
-            "api": "csp_GuaziAmns",
-            "searchable": 1,
-            "filterable": 1,
-            "quickSearch": 1,
-            "changeable": 1,
-            "ext": {
-                "sites": "",
-                "filters": "./json/guazi.json"
-            }
-        },
+         "key":"月佬瓜子影视",
+         "name":"月佬瓜子影视",
+         "type":4,
+         "api":"https://newtv.ggff.net/guazi?token=NtKuzkIw"
+      },
      {
             "name": "🍑糖心|秒播",
             "key": "TnewGr",
