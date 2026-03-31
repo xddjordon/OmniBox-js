@@ -36,18 +36,21 @@
          "type":4,
          "api":"https://newtv.ggff.net/guazi?token=NtKuzkIw"
       },
-     {
-            "name": "🍑糖心|秒播",
-            "key": "TnewGr",
+      {
+            "key": "糯米",
+            "name": "🍓糯米┃弹幕",
             "type": 3,
-            "api": "csp_TnewGrAmns",
+            "jar":"http://oss4liview.moji.com/thd_file/2026/01/26/0e8629c873fea38d04bc58cbeb28c3c5.jpg;md5;127ea82cb8bf8a82f0cf64da66e39b60",
+            "api": "csp_AweSomeGuard",
             "searchable": 1,
-            "filterable": 1,
             "quickSearch": 1,
-            "changeable": 1
-        ,
-                   "jar":"http://bfdb--cvdvds.png;md5;5e8cd4f162bf9978c648a5d93e66034e"
-       
+            "changeable": 1,
+            "filterable": 1,
+            "ext": {
+                "sp": "Nmys",
+                "danmu": true
+            },
+            "timeout": 10
         },
 {"key":"巧技二","name":"巧技┃仅搜索","type":3,"api":"csp_qiao2","playerType":2,"ext":"7lj763gg402i7942412h849jg1558j9jl8g19213il86316k465719lik158491h179312h4934183ig2l05g9",
 "jar":"http://cdn.qiaoji8.com/fix250711.jar;md5;54418536dc2a40da4e94437397895d01"},
@@ -63,26 +66,20 @@
             "changeable": 0
         },
       {
-            "name": "🦄金牌｜追剧",
-            "key": "JinPai",
+            "key": "文才",
+            "name": "🌺文才┃弹幕",
             "type": 3,
-            "api": "csp_JinPaiAmns",
+              "jar":"http://oss4liview.moji.com/thd_file/2026/01/26/0e8629c873fea38d04bc58cbeb28c3c5.jpg;md5;127ea82cb8bf8a82f0cf64da66e39b60",
+            "api": "csp_AweSomeGuard",
             "searchable": 1,
-            "filterable": 1,
             "quickSearch": 1,
             "changeable": 1,
-            "jar": "http://cnb.cool/aooooowuuuuu/FreeSpider/-/git/raw/main/bfdb--cvdvds.png"
-        },
-         {
-            "name": "🦄伊外｜追剧",
-            "key": "YIys",
-            "type": 3,
-            "api": "csp_YIysAmns",
-            "searchable": 1,
             "filterable": 1,
-            "quickSearch": 1,
-            "changeable": 1,
-            "jar": "http://cnb.cool/aooooowuuuuu/FreeSpider/-/git/raw/main/bfdb--cvdvds.png"
+            "ext": {
+                "sp": "Jpys",
+                "danmu": true
+            },
+            "timeout": 10
         },
     {"key":"py_界影视","name":"🍎界影视(T3)","type":3,"api":"https://gh-proxy.com/https://raw.githubusercontent.com/doube-ba/TVlogo/refs/heads/main/py/界影视.py","searchable":1,"quickSearch":0,"filterable":0,"changeable":0},
 {"key":"py_非凡资源无广","name":"🍎非凡资源无广(T3)","type":3,"api":"https://gh-proxy.com/https://raw.githubusercontent.com/doube-ba/TVlogo/refs/heads/main/py/采集去广模板.py","searchable":1,"quickSearch":0,"filterable":0,"changeable":0,"ext":{"url":"http://ffzy.tv/api.php/provide/vod/from/ffm3u8/at/json/","a":[1,2,3]}},
