@@ -11,9 +11,9 @@
 凤凰中文台,https://cdn6.163189.xyz/163189/fhzw
 凤凰资讯台,https://cdn6.163189.xyz/163189/fhzx
 凤凰香港台,https://cdn6.163189.xyz/163189/fhhk
-凤凰中文Pdtv,http://rihou.cc:555/tv/[Pd]凤凰中文
-凤凰资讯Pdtv,http://rihou.cc:555/tv/[Pd]凤凰资讯
-凤凰香港Pdtv,http://rihou.cc:555/tv/[Pd]凤凰香港
+凤凰卫视中文台,http://115.44.140.170:18180/TV00000000000000000008@HHZT
+凤凰卫视资讯台,http://115.44.140.170:18180/TV00000000000000000009@HHZT
+凤凰卫视香港台,http://115.44.140.170:18180/TV00000000000000000024@HHZT
 有线新闻Pdtv,http://rihou.cc:555/tv/[Pd]有线新闻
 无线新闻Pdtv,http://rihou.cc:555/tv/[Pd]无线新闻
 中天新闻秒开,rtmp://demo2.anj365.com/live/xiangjiaoge-ztxw
@@ -45,6 +45,9 @@ LOVE NATURE,http://huhu11.a1.luyouxia.net:26894/playplay/电视家/电视家.php
 TVB-獎門人电视家,http://huhu11.a1.luyouxia.net:26894/playplay/电视家/电视家.php?id=20138
 TVB星河(粤)电视家,http://huhu11.a1.luyouxia.net:26894/playplay/电视家/电视家.php?id=20101
 TVB功夫(粤)电视家,http://huhu11.a1.luyouxia.net:26894/playplay/电视家/电视家.php?id=20103
+法国FTV,https://1722840738.rsc.cdn77.org/manifest.m3u8
+法国时尚,https://ftv1.b-cdn.net/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8
+法国fashion,https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-6490c01f3b3ce9e1aaad95be/?X-Plex-Token=LaJ4zAWLyADt-3moyHdZ
 
 
 
